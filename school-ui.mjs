@@ -23,6 +23,7 @@ export function createSchoolUI({main,esc,btn,page,getState,getJobs,getJob,getSta
   const stage=getStage(),s=school();
   main.innerHTML=page(stage==="p12"?"がっこうで まなぶ":"学校・探究学習","調べる、聞く、体験する、発表する。自分の言葉で学びを記録しよう。")+
   '<section class="school-hero'+(hasVisual("module-school")?"":" school-hero-text-only")+'"><div><div class="eyebrow">CAREER LEARNING / SCHOOL</div><h2>探究の学びを、次の一歩へ。</h2><p>学年別の教材を選び、研究の結果や自分の変化をまとめよう。</p><div class="row">'+link("#school-passport","成長の記録を見る","primary adv-action-link")+link("#school-lessons","先生向け指導案","school-secondary-link")+'</div></div>'+visualMarkup("module-school",{className:"school-hero-visual"})+'</section>'+
+  '<a class="classroom-school-feature" href="#school-future"><div class="eyebrow">TEACHER KIT / 2040</div><h2>未来のキャリア授業パッケージ</h2><p>5段階・指導案10本・白紙教材15種・見取り資料。AI時代の仕事と未来職業を探究しよう。</p><span>先生向け教材を開く →</span></a>'+
   '<section><h2>教材を選ぶ</h2><div class="grid school-tile-grid">'+WORK_TYPES.map(t=>'<a class="tile school-tile" href="#school-new/'+t.id+'"><div class="school-symbol" aria-hidden="true">'+esc(t.symbol)+'</div><div><h2>'+esc(infoTitle(t,stage))+'</h2><p>'+esc(t.description)+'</p></div></a>').join("")+'</div></section>'+
   '<section class="card"><div class="row space"><div><h2>配布教材・指導案</h2><p>学年別の白紙教材は記録を作らずにA4印刷できます。</p></div>'+link("#school-materials","白紙教材を選ぶ →","learning-link")+'</div>'+link("#school-lessons","45分・50分の授業案（10本） →","learning-link")+'</section>'+
   '<section><div class="row space"><h2>最近の学習記録（'+s.records.length+' / '+MAX_RECORDS+'）</h2>'+link("#school-records","すべて見る →")+'</div><div class="grid">'+(s.records.slice(-6).reverse().map(recordCard).join("")||'<p class="muted">まだ記録はありません。教材を選んで始めよう。</p>')+'</div></section>'+
@@ -87,7 +88,7 @@ export function createSchoolUI({main,esc,btn,page,getState,getJobs,getJob,getSta
  function lessonsPage(){
   const st=lessonStage||getStage();main.innerHTML=back()+page("先生向け｜授業案","生活科・社会科・総合・特別活動・探究などに活用できる授業例。児童生徒の実態に合わせて調整してください。")+
   '<div class="row school-stage-buttons">'+SCHOOL_STAGES.map(s=>button(esc(s.name),"lesson-stage",'data-id="'+s.id+'"'+selected(st===s.id))).join("")+'</div><div class="grid">'+lessonForStage(st).map(l=>'<article class="card"><span class="eyebrow">'+esc(stageLabel(l.stage))+' · '+lessonMinutes(l)+'分</span><h2>'+esc(l.title)+'</h2><p>'+esc(l.goal)+'</p>'+link("#school-lesson/"+l.id,"指導案を開く →","learning-link")+'</article>').join("")+'</div>'+
-  '<section class="card"><h2>授業での配慮</h2><p>職業や興味を順位付けしない。アプリの回答数を評定に使わない。必要に応じて読み上げ、紙、ペア活動、選択式の回答などを用意する。共有端末や取材時の個人情報に配慮する。</p><a href="'+MEXT_PASSPORT+'" target="_blank" rel="noopener noreferrer">文部科学省の参考資料（外部） ↗</a></section>';
+  '<section class="card"><h2>未来のキャリア授業</h2><p>仕事会議と未来職業クリエイターを使った2時間の単元。</p>'+link("#school-future/"+st,"学年別パッケージを開く →","learning-link")+'</section><section class="card"><h2>授業での配慮</h2><p>職業や興味を順位付けしない。アプリの回答数を評定に使わない。必要に応じて読み上げ、紙、ペア活動、選択式の回答などを用意する。共有端末や取材時の個人情報に配慮する。</p><a href="'+MEXT_PASSPORT+'" target="_blank" rel="noopener noreferrer">文部科学省の参考資料（外部） ↗</a></section>';
  }
  function lessonPage(id){
   const l=LESSONS.find(x=>x.id===id);if(!l)return missing();
