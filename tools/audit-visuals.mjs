@@ -16,6 +16,9 @@ export function assetInfo(buffer,spec){
  if(buffer.length>spec.maxBytes)throw Error("Asset too large");
  return {width,height,bytes:buffer.length,sha256:createHash("sha256").update(buffer).digest("hex")};
 }
+export const BASE_VISUAL_CHECKS=["subject","quality","text-and-logo","appropriateness"];
+export const DEEP_VISUAL_CHECKS=[...BASE_VISUAL_CHECKS,"tools","safety","anatomy","stereotypes"];
+export const visualChecks=a=>a?.id?.startsWith("deep-")?DEEP_VISUAL_CHECKS:BASE_VISUAL_CHECKS;
 export function auditVisuals(root=ROOT){
  const rows=readManifest(root),issues=[],seen=new Set(),hashes=new Set(),summary={total:rows.length,pending:0,staged:0,approved:0};
  for(const a of rows){
@@ -29,7 +32,7 @@ export function auditVisuals(root=ROOT){
    if(!a.asset||Object.keys(info).some(k=>a.asset[k]!==info[k]))issues.push(a.id+": asset metadata mismatch");
    if(hashes.has(info.sha256))issues.push(a.id+": duplicate image bytes");hashes.add(info.sha256);
    if(!a.generationId)issues.push(a.id+": missing generation identifier");
-   if(a.status==="approved"&&(!a.review?.reviewer||!a.review?.date||!a.review?.passed||!a.review?.checks?.includes("subject")||!a.review?.checks?.includes("quality")||!a.review?.checks?.includes("text-and-logo")||!a.review?.checks?.includes("appropriateness")))issues.push(a.id+": missing documented human/visual review");
+   if(a.status==="approved"&&(!a.review?.reviewer||!a.review?.date||!a.review?.passed||!visualChecks(a).every(k=>Array.isArray(a.review?.checks)&&a.review.checks.includes(k))))issues.push(a.id+": missing documented human/visual review");
   }catch(e){issues.push(a.id+": "+e.message);}
  }
  return {summary,issues};

@@ -5,8 +5,8 @@ import {VISUAL_ASSETS} from "../visual-manifest.mjs";
 import {visualAsset,visualMarkup,hasVisual} from "../visuals.mjs";
 import {landmark} from "../town-art.mjs";
 import {auditVisuals} from "../tools/audit-visuals.mjs";
-test("31 GPT Images slots have unique stable IDs and correct file paths",()=>{
- assert.equal(VISUAL_ASSETS.length,31);assert.equal(new Set(VISUAL_ASSETS.map(a=>a.id)).size,31);
+test("159 GPT Images slots have unique stable IDs and correct file paths",()=>{
+ assert.equal(VISUAL_ASSETS.length,159);assert.equal(new Set(VISUAL_ASSETS.map(a=>a.id)).size,159);
  for(const a of VISUAL_ASSETS){assert.equal(a.generator,"GPT Images");assert.equal(a.path,"assets/visuals/"+a.id+".webp");assert.ok(a.prompt);assert.equal(visualAsset(a.id),a);assert.equal(hasVisual(a.id),a.status==="approved");if(a.status!=="approved")assert.equal(visualMarkup(a.id),"");else assert.match(visualMarkup(a.id),/<img /);}
  assert.equal(visualMarkup("unknown"),"");
 });

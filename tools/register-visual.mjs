@@ -11,6 +11,7 @@ if(!id||!input||!generationId||(approve&&(!reviewer||!date||!args.includes("--vi
 }
 if(approve&&!/^\d{4}-\d{2}-\d{2}$/.test(date))throw Error("Invalid review date");
 const rows=readManifest(),a=rows.find(r=>r.id===id);if(!a)throw Error("Unknown visual id");
+if(a.id.startsWith("deep-"))throw Error("Deep visual assets require the batch importer and its complete review checklist.");
 const data=fs.readFileSync(input),info=assetInfo(data,a.spec);
 if(rows.some(r=>r.id!==id&&r.asset?.sha256===info.sha256))throw Error("Duplicate image bytes");
 if(a.status==="approved"&&a.asset?.sha256!==info.sha256&&!args.includes("--replace"))throw Error("Use --replace after reviewing the new artwork");

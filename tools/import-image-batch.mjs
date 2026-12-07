@@ -2,7 +2,7 @@ import fs from "node:fs";
 import path from "node:path";
 import {createHash} from "node:crypto";
 import {fileURLToPath,pathToFileURL} from "node:url";
-import {assetInfo,readManifest,auditVisuals} from "./audit-visuals.mjs";
+import {assetInfo,readManifest,auditVisuals,visualChecks} from "./audit-visuals.mjs";
 import {auditImages} from "./audit-images.mjs";
 
 export const ROOT=path.resolve(path.dirname(fileURLToPath(import.meta.url)),"..");
@@ -28,10 +28,10 @@ function safeOutput(root,relative){
  }
  return p;
 }
-function checkReview(item){
+function checkReview(item,record){
  const r=item.review;
  if(!r||r.status!=="passed"||typeof r.reviewer!=="string"||!r.reviewer.trim()||!validDate(r.reviewedAt))throw Error(item.id+": documented visual review required for approval");
- const keys=item.kind==="job"?JOB_CHECKS:VISUAL_CHECKS;
+ const keys=item.kind==="job"?JOB_CHECKS:visualChecks(record);
  if(!keys.every(k=>r.checks?.[k]===true))throw Error(item.id+": incomplete review checklist");
  return {status:"passed",reviewer:r.reviewer.trim().slice(0,100),reviewedAt:r.reviewedAt,checks:Object.fromEntries(keys.map(k=>[k,true]))};
 }
@@ -64,7 +64,7 @@ export function planImageBatch(root,batchDir,{approve=false,replace=false,verify
   if(other&&other!==key)throw Error("Duplicate image "+key+" / "+other);
   if(existing&&existing!==info.sha256&&!replace)throw Error("Replacement needs --replace: "+key);
   if(record.status==="approved"&&existing!==info.sha256&&!approve)throw Error("Approved image replacement requires a new approval: "+key);
-  const review=approve?checkReview(item):null;
+  const review=approve?checkReview(item,record):null;
   if(record.status==="approved"&&existing===info.sha256){results.push({kind:item.kind,id:item.id,status:"unchanged"});continue;}
   if(existing&&existing!==info.sha256)hashes.delete(existing);
   hashes.set(info.sha256,key);
@@ -75,7 +75,7 @@ export function planImageBatch(root,batchDir,{approve=false,replace=false,verify
    if(review)record.visualReview=review;else delete record.visualReview;
   }else{
    record.asset=info;
-   if(review)record.review={reviewer:review.reviewer,date:review.reviewedAt,passed:true,checks:VISUAL_CHECKS};else delete record.review;
+   if(review)record.review={reviewer:review.reviewer,date:review.reviewedAt,passed:true,checks:Object.keys(review.checks)};else delete record.review;
   }
   writes.push({path:safeOutput(root,relative),content});
   results.push({kind:item.kind,id:item.id,status,...info});

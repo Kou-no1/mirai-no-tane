@@ -30,3 +30,7 @@ ZIPを展開したフォルダに batch.json と images/job/<職業ID>.webp ま�
 
 ## Phase 9A 高精細原版と学習用画像の分離
 重点16職業の詳細教材と48道具を画像制作の優先対象にする。制作時には原版を別保管し、実寸法と生成IDを記録、公開用WebPは既存台帳の規格で変換する。高精細版の教材販売用ファイル・権利・使用条件・掲載の承認は別管理。拡大観察は既存公開用の画像を表示し、未制作素材は掲載しない。道具用画像を登録する場合は専用の実ファイル台帳と審査ルールを追加してから公開する。
+
+
+## Phase 9B 職場・場面・道具の128制作枠
+`visual-manifest.mjs` の `deep-place-*`、`deep-scene-*`、`deep-tool-*` を使用する。専用の `deep` メタデータを持つ枠の承認は一括登録で行い、従来の目視チェックに加え tools / safety / anatomy / stereotypes を必須にする。`node tools/export-deep-art.mjs <repo外の出力先>` で制作指示と確認用TSVを出せる。非公開原版はリポジトリ外に保管し、公開用WebPのZIPに混入させない。詳しくは docs/phase9b-visual.md。
