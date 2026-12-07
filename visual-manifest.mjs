@@ -380,5 +380,75 @@ export const VISUAL_ASSETS = [
       "maxBytes": 550000
     },
     "prompt": "児童生徒向け上質な職業図鑑アプリの精細なデジタルイラスト。将来の暮らしや学ぶ計画をノートに整理する若い人と明るい生活空間。自然光、読みやすい構図、温かく落ち着いた色彩、子どもっぽすぎない写実寄りの絵。文字、UI、ロゴ、透かしなし。3:2構図。"
+  },
+  {
+    "id": "module-future",
+    "label": "未来のしごと図鑑",
+    "path": "assets/visuals/module-future.webp",
+    "status": "pending",
+    "generator": "GPT Images",
+    "spec": {
+      "aspectRatio": "3:2",
+      "minWidth": 1200,
+      "minHeight": 800,
+      "maxBytes": 550000
+    },
+    "prompt": "児童生徒向けの精細な写実寄りの職業図鑑イラスト。一枚の自然な風景。近未来の日本の街で、子どもと若者が人々の仕事や安全な支援ロボットのある学び・暮らしを観察する、一続きの街の風景。自然光、人物と道具の正確な描写。文字、ロゴ、透かし、コラージュ、UIなし。3:2構図。"
+  },
+  {
+    "id": "future-series-human",
+    "label": "人の力が求められる仕事",
+    "path": "assets/visuals/future-series-human.webp",
+    "status": "pending",
+    "generator": "GPT Images",
+    "spec": {
+      "aspectRatio": "4:3",
+      "minWidth": 960,
+      "minHeight": 720,
+      "maxBytes": 550000
+    },
+    "prompt": "児童生徒向けの精細な写実寄りの職業図鑑イラスト。一枚の自然な風景。明るい地域の福祉施設で支援を受ける人の希望を丁寧に聞く職員、日常の信頼関係と人の温かさ。自然光、人物と道具の正確な描写。文字、ロゴ、透かし、コラージュ、UIなし。4:3構図。"
+  },
+  {
+    "id": "future-series-build",
+    "label": "AI社会をつくる仕事",
+    "path": "assets/visuals/future-series-build.webp",
+    "status": "pending",
+    "generator": "GPT Images",
+    "spec": {
+      "aspectRatio": "4:3",
+      "minWidth": 960,
+      "minHeight": 720,
+      "maxBytes": 550000
+    },
+    "prompt": "児童生徒向けの精細な写実寄りの職業図鑑イラスト。一枚の自然な風景。安全に管理された現代の技術施設でデータと計算機設備を確認する技術者、正確な機器描写。自然光、人物と道具の正確な描写。文字、ロゴ、透かし、コラージュ、UIなし。4:3構図。"
+  },
+  {
+    "id": "future-series-evolve",
+    "label": "AIとともに進化する仕事",
+    "path": "assets/visuals/future-series-evolve.webp",
+    "status": "pending",
+    "generator": "GPT Images",
+    "spec": {
+      "aspectRatio": "4:3",
+      "minWidth": 960,
+      "minHeight": 720,
+      "maxBytes": 550000
+    },
+    "prompt": "児童生徒向けの精細な写実寄りの職業図鑑イラスト。一枚の自然な風景。設計スタジオで複数の建築案を模型と端末で比べながら協働する設計者。自然光、人物と道具の正確な描写。文字、ロゴ、透かし、コラージュ、UIなし。4:3構図。"
+  },
+  {
+    "id": "future-series-imagine",
+    "label": "2040年の未来職業図鑑",
+    "path": "assets/visuals/future-series-imagine.webp",
+    "status": "pending",
+    "generator": "GPT Images",
+    "spec": {
+      "aspectRatio": "4:3",
+      "minWidth": 960,
+      "minHeight": 720,
+      "maxBytes": 550000
+    },
+    "prompt": "児童生徒向けの精細な写実寄りの職業図鑑イラスト。一枚の自然な風景。架空の2040年、住民が安心して暮らせる公園と生活支援ロボットのある近未来の公共空間。現実の製品と誤解させない想像図。自然光、人物と道具の正確な描写。文字、ロゴ、透かし、コラージュ、UIなし。4:3構図。"
   }
 ];
