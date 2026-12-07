@@ -69,3 +69,7 @@
  body.school-print .print-slide h2{font-size:20pt}
  body.school-print .print-slide .slide-body{font-size:14pt}
 }
+
+/* Use an explicit named page size only for school print views. */
+@page school-a4 { size: A4 portrait; margin: 12mm; }
+@media print { body.school-print #main { page: school-a4; } }
