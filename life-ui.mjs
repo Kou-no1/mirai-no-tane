@@ -1,3 +1,4 @@
+import {visualMarkup,hasVisual} from "./visuals.mjs";
 import {LIFE_SOURCES,QUALIFICATIONS,RIGHTS_CASES} from "./life-data.mjs";
 import {MONTH_FIELDS,STUDY_FIELDS,cleanBudget,monthlyResult,studyResult,setBudget,setReflection,saveBudget,answerRight,searchQualifications,qualificationTypeLabel} from "./life-state.mjs";
 export function createLifeUI({main,esc,btn,page,getState,getJob,saveLife,go,render,say,storageOK,missing}){
@@ -7,7 +8,7 @@ export function createLifeUI({main,esc,btn,page,getState,getJob,saveLife,go,rend
  function sourceCard(ids){return '<div class="life-sources">'+ids.map(id=>{const s=source(id);return s?'<div><a href="'+esc(s.url)+'" target="_blank" rel="noopener noreferrer">'+esc(s.title)+' ↗</a><p class="muted">'+esc(s.scope)+'｜確認日 '+esc(s.checked)+'</p></div>':""}).join("")+'</div>';}
  function hub(){
  main.innerHTML=page("未来の生活設計","仕事を選ぶことは、これからの暮らし方を考えることでもある。資格・進学資金・お金・働く人の権利を学ぼう。")+
- '<section class="path-hero"><div><div class="eyebrow">LIFE DESIGN / FUTURE EXPLORER</div><h2>未来の自分の生活を考える</h2><p>働き方や学び方を選ぶために必要な知識を、具体的な場面から学ぶ。</p>'+link("#life-monthly","生活費をシミュレーションする","primary adv-action-link")+'</div><svg viewBox="0 0 180 130" class="path-hero-art" aria-hidden="true"><rect x="20" y="12" width="140" height="106" rx="13" fill="#e9e8dc"/><path d="M40 40h100M40 59h72M40 79h52M40 99h36" stroke="#54788b" stroke-width="7" stroke-linecap="round"/><circle cx="136" cy="96" r="19" fill="#e0bd81"/><path d="M129 96l5 5 10-12" stroke="#18374b" stroke-width="3" fill="none"/></svg></section>'+
+ '<section class="path-hero'+(hasVisual("hero-life")?"":" path-hero-text-only")+'"><div><div class="eyebrow">LIFE DESIGN / FUTURE EXPLORER</div><h2>未来の自分の生活を考える</h2><p>働き方や学び方を選ぶために必要な知識を、具体的な場面から学ぶ。</p>'+link("#life-monthly","生活費をシミュレーションする","primary adv-action-link")+'</div>'+visualMarkup("hero-life",{className:"path-hero-art",eager:true})+'</section>'+
  '<div class="grid">'+[["qualifications","資格図鑑",QUALIFICATIONS.length+"項目・必要な免許と知識を示す試験の違い。","証"],["monthly","給料・生活費","架空の給与と支出で毎月の暮らしを試算。","円"],["study","進学資金","学費・給付・貸与・不足額・返済を考える。","学"],["rights","働く人の権利","身近な場面から、労働条件や相談先を学ぶ。","守"],["history","生活設計の記録","試した条件や自分の考えを振り返る。","記"],["sources","公式資料","制度を自分で確認するための資料一覧。","本"]].map(([id,t,d,icon])=>'<a class="card path-module" href="#life-'+id+'"><span class="path-symbol" aria-hidden="true">'+icon+'</span><h3>'+t+'</h3><p>'+esc(d)+'</p></a>').join("")+'</div><section class="card"><h2>学習用のシミュレーションについて</h2><p>金額は架空の教材設定です。実際の給与・税額・保険料・家計・奨学金の採用や返還額を予測しません。家庭の実際の収入や個人情報を入力する必要はありません。制度の判断は公式資料と相談先で確認しましょう。</p>'+link("#path","進路の地図へ →","learning-link")+'</section>';
  }
  function qualifications(){

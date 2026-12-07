@@ -1,3 +1,4 @@
+import {visualMarkup,hasVisual} from "./visuals.mjs";
 import {SCHOOL_STAGES,GRADES,PERIODS,WORK_TYPES,LESSONS,MEXT_PASSPORT,formFields} from "./school-data.mjs";
 import {MAX_RECORDS,MAX_FIELD,createSchoolRecord,editSchoolField,editSchoolMeta,removeSchoolRecord,importNote,schoolRecordTitle,recordFields,slideCards,gradeLabel,passportTimeline,lessonMinutes,lessonForStage,blankWorksheet} from "./school.mjs";
 const link=(href,body,cls="")=>'<a class="'+cls+'" href="'+href+'">'+body+'</a>';
@@ -21,7 +22,7 @@ export function createSchoolUI({main,esc,btn,page,getState,getJobs,getJob,getSta
  function hub(){
   const stage=getStage(),s=school();
   main.innerHTML=page(stage==="p12"?"がっこうで まなぶ":"学校・探究学習","調べる、聞く、体験する、発表する。自分の言葉で学びを記録しよう。")+
-  '<section class="school-hero"><div><div class="eyebrow">CAREER LEARNING / SCHOOL</div><h2>探究の学びを、次の一歩へ。</h2><p>学年別の教材を選び、研究の結果や自分の変化をまとめよう。</p><div class="row">'+link("#school-passport","成長の記録を見る","primary adv-action-link")+link("#school-lessons","先生向け指導案","school-secondary-link")+'</div></div><div class="school-hero-mark" aria-hidden="true">▤</div></section>'+
+  '<section class="school-hero'+(hasVisual("module-school")?"":" school-hero-text-only")+'"><div><div class="eyebrow">CAREER LEARNING / SCHOOL</div><h2>探究の学びを、次の一歩へ。</h2><p>学年別の教材を選び、研究の結果や自分の変化をまとめよう。</p><div class="row">'+link("#school-passport","成長の記録を見る","primary adv-action-link")+link("#school-lessons","先生向け指導案","school-secondary-link")+'</div></div>'+visualMarkup("module-school",{className:"school-hero-visual"})+'</section>'+
   '<section><h2>教材を選ぶ</h2><div class="grid school-tile-grid">'+WORK_TYPES.map(t=>'<a class="tile school-tile" href="#school-new/'+t.id+'"><div class="school-symbol" aria-hidden="true">'+esc(t.symbol)+'</div><div><h2>'+esc(infoTitle(t,stage))+'</h2><p>'+esc(t.description)+'</p></div></a>').join("")+'</div></section>'+
   '<section class="card"><div class="row space"><div><h2>配布教材・指導案</h2><p>学年別の白紙教材は記録を作らずにA4印刷できます。</p></div>'+link("#school-materials","白紙教材を選ぶ →","learning-link")+'</div>'+link("#school-lessons","45分・50分の授業案（10本） →","learning-link")+'</section>'+
   '<section><div class="row space"><h2>最近の学習記録（'+s.records.length+' / '+MAX_RECORDS+'）</h2>'+link("#school-records","すべて見る →")+'</div><div class="grid">'+(s.records.slice(-6).reverse().map(recordCard).join("")||'<p class="muted">まだ記録はありません。教材を選んで始めよう。</p>')+'</div></section>'+
