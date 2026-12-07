@@ -7998,5 +7998,3205 @@
       "maxBytes": 450000,
       "requiresVisualReview": true
     }
+  },
+  {
+    "id": "ophthalmologist",
+    "output": "assets/jobs/ophthalmologist.webp",
+    "status": "pending",
+    "prompt": "日本の児童生徒向け上質な職業図鑑。職業：眼科医。働く場所：病院・眼科診療所。作業例：診察、検査結果の確認、治療方針の説明。道具：眼科検査機器・診療記録。精細な写実寄りエディトリアルイラスト、横4:3。安全装備、機器の構造、作業姿勢を正確に。人物を職業や性別で固定化しない。文字、ロゴ、透かしなし。実在人物の肖像ではない。",
+    "priority": 5,
+    "category": "health",
+    "requirements": {
+      "format": "webp",
+      "minWidth": 960,
+      "minHeight": 720,
+      "aspectRatio": "4:3",
+      "maxBytes": 450000,
+      "requiresVisualReview": true
+    }
+  },
+  {
+    "id": "dermatologist",
+    "output": "assets/jobs/dermatologist.webp",
+    "status": "pending",
+    "prompt": "日本の児童生徒向け上質な職業図鑑。職業：皮膚科医。働く場所：病院・診療所。作業例：診察、検査の検討、治療説明。道具：観察器具・診療記録。精細な写実寄りエディトリアルイラスト、横4:3。安全装備、機器の構造、作業姿勢を正確に。人物を職業や性別で固定化しない。文字、ロゴ、透かしなし。実在人物の肖像ではない。",
+    "priority": 5,
+    "category": "health",
+    "requirements": {
+      "format": "webp",
+      "minWidth": 960,
+      "minHeight": 720,
+      "aspectRatio": "4:3",
+      "maxBytes": 450000,
+      "requiresVisualReview": true
+    }
+  },
+  {
+    "id": "otolaryngologist",
+    "output": "assets/jobs/otolaryngologist.webp",
+    "status": "pending",
+    "prompt": "日本の児童生徒向け上質な職業図鑑。職業：耳鼻咽喉科医。働く場所：病院・診療所。作業例：診察、検査結果の確認、治療計画。道具：内視鏡などの診療器具・記録。精細な写実寄りエディトリアルイラスト、横4:3。安全装備、機器の構造、作業姿勢を正確に。人物を職業や性別で固定化しない。文字、ロゴ、透かしなし。実在人物の肖像ではない。",
+    "priority": 5,
+    "category": "health",
+    "requirements": {
+      "format": "webp",
+      "minWidth": 960,
+      "minHeight": 720,
+      "aspectRatio": "4:3",
+      "maxBytes": 450000,
+      "requiresVisualReview": true
+    }
+  },
+  {
+    "id": "rehabilitation-doctor",
+    "output": "assets/jobs/rehabilitation-doctor.webp",
+    "status": "pending",
+    "prompt": "日本の児童生徒向け上質な職業図鑑。職業：リハビリテーション科医。働く場所：病院。作業例：状態評価、目標設定、専門職との連携。道具：診療記録・評価資料。精細な写実寄りエディトリアルイラスト、横4:3。安全装備、機器の構造、作業姿勢を正確に。人物を職業や性別で固定化しない。文字、ロゴ、透かしなし。実在人物の肖像ではない。",
+    "priority": 5,
+    "category": "health",
+    "requirements": {
+      "format": "webp",
+      "minWidth": 960,
+      "minHeight": 720,
+      "aspectRatio": "4:3",
+      "maxBytes": 450000,
+      "requiresVisualReview": true
+    }
+  },
+  {
+    "id": "emergency-doctor",
+    "output": "assets/jobs/emergency-doctor.webp",
+    "status": "pending",
+    "prompt": "日本の児童生徒向け上質な職業図鑑。職業：救急科医。働く場所：救急医療施設。作業例：状態評価、診療、関係職種との連携。道具：生体情報モニター・診療記録。精細な写実寄りエディトリアルイラスト、横4:3。安全装備、機器の構造、作業姿勢を正確に。人物を職業や性別で固定化しない。文字、ロゴ、透かしなし。実在人物の肖像ではない。",
+    "priority": 5,
+    "category": "health",
+    "requirements": {
+      "format": "webp",
+      "minWidth": 960,
+      "minHeight": 720,
+      "aspectRatio": "4:3",
+      "maxBytes": 450000,
+      "requiresVisualReview": true
+    }
+  },
+  {
+    "id": "pathologist",
+    "output": "assets/jobs/pathologist.webp",
+    "status": "pending",
+    "prompt": "日本の児童生徒向け上質な職業図鑑。職業：病理医。働く場所：病院・検査施設。作業例：標本確認、所見の検討、報告。道具：顕微鏡・標本。精細な写実寄りエディトリアルイラスト、横4:3。安全装備、機器の構造、作業姿勢を正確に。人物を職業や性別で固定化しない。文字、ロゴ、透かしなし。実在人物の肖像ではない。",
+    "priority": 5,
+    "category": "health",
+    "requirements": {
+      "format": "webp",
+      "minWidth": 960,
+      "minHeight": 720,
+      "aspectRatio": "4:3",
+      "maxBytes": 450000,
+      "requiresVisualReview": true
+    }
+  },
+  {
+    "id": "hospital-pharmacy-tech",
+    "output": "assets/jobs/hospital-pharmacy-tech.webp",
+    "status": "pending",
+    "prompt": "日本の児童生徒向け上質な職業図鑑。職業：病院薬剤部補助職員。働く場所：病院。作業例：在庫確認、物品整理、記録。道具：管理端末・物品棚。精細な写実寄りエディトリアルイラスト、横4:3。安全装備、機器の構造、作業姿勢を正確に。人物を職業や性別で固定化しない。文字、ロゴ、透かしなし。実在人物の肖像ではない。",
+    "priority": 5,
+    "category": "health",
+    "requirements": {
+      "format": "webp",
+      "minWidth": 960,
+      "minHeight": 720,
+      "aspectRatio": "4:3",
+      "maxBytes": 450000,
+      "requiresVisualReview": true
+    }
+  },
+  {
+    "id": "home-care-nurse",
+    "output": "assets/jobs/home-care-nurse.webp",
+    "status": "pending",
+    "prompt": "日本の児童生徒向け上質な職業図鑑。職業：訪問看護師。働く場所：訪問看護事業所・利用者宅。作業例：訪問、健康状態の確認、連携。道具：看護用具・記録。精細な写実寄りエディトリアルイラスト、横4:3。安全装備、機器の構造、作業姿勢を正確に。人物を職業や性別で固定化しない。文字、ロゴ、透かしなし。実在人物の肖像ではない。",
+    "priority": 5,
+    "category": "health",
+    "requirements": {
+      "format": "webp",
+      "minWidth": 960,
+      "minHeight": 720,
+      "aspectRatio": "4:3",
+      "maxBytes": 450000,
+      "requiresVisualReview": true
+    }
+  },
+  {
+    "id": "hospital-meal-planner",
+    "output": "assets/jobs/hospital-meal-planner.webp",
+    "status": "pending",
+    "prompt": "日本の児童生徒向け上質な職業図鑑。職業：病院給食管理担当者。働く場所：病院・給食施設。作業例：献立等の確認、衛生管理、調理部門との連携。道具：献立表・衛生記録。精細な写実寄りエディトリアルイラスト、横4:3。安全装備、機器の構造、作業姿勢を正確に。人物を職業や性別で固定化しない。文字、ロゴ、透かしなし。実在人物の肖像ではない。",
+    "priority": 5,
+    "category": "health",
+    "requirements": {
+      "format": "webp",
+      "minWidth": 960,
+      "minHeight": 720,
+      "aspectRatio": "4:3",
+      "maxBytes": 450000,
+      "requiresVisualReview": true
+    }
+  },
+  {
+    "id": "medical-equipment-maintenance",
+    "output": "assets/jobs/medical-equipment-maintenance.webp",
+    "status": "pending",
+    "prompt": "日本の児童生徒向け上質な職業図鑑。職業：医療機器保守担当者。働く場所：医療機器企業・施設。作業例：機器点検、故障の確認、保守記録。道具：点検工具・機器資料。精細な写実寄りエディトリアルイラスト、横4:3。安全装備、機器の構造、作業姿勢を正確に。人物を職業や性別で固定化しない。文字、ロゴ、透かしなし。実在人物の肖像ではない。",
+    "priority": 5,
+    "category": "health",
+    "requirements": {
+      "format": "webp",
+      "minWidth": 960,
+      "minHeight": 720,
+      "aspectRatio": "4:3",
+      "maxBytes": 450000,
+      "requiresVisualReview": true
+    }
+  },
+  {
+    "id": "paleontologist",
+    "output": "assets/jobs/paleontologist.webp",
+    "status": "pending",
+    "prompt": "日本の児童生徒向け上質な職業図鑑。職業：古生物学研究者。働く場所：大学・博物館。作業例：化石の観察、地層との照合、研究発表。道具：化石標本・顕微鏡。精細な写実寄りエディトリアルイラスト、横4:3。安全装備、機器の構造、作業姿勢を正確に。人物を職業や性別で固定化しない。文字、ロゴ、透かしなし。実在人物の肖像ではない。",
+    "priority": 5,
+    "category": "science",
+    "requirements": {
+      "format": "webp",
+      "minWidth": 960,
+      "minHeight": 720,
+      "aspectRatio": "4:3",
+      "maxBytes": 450000,
+      "requiresVisualReview": true
+    }
+  },
+  {
+    "id": "mineralogist",
+    "output": "assets/jobs/mineralogist.webp",
+    "status": "pending",
+    "prompt": "日本の児童生徒向け上質な職業図鑑。職業：鉱物学研究者。働く場所：大学・研究所。作業例：標本観察、成分分析、結果整理。道具：鉱物標本・分析装置。精細な写実寄りエディトリアルイラスト、横4:3。安全装備、機器の構造、作業姿勢を正確に。人物を職業や性別で固定化しない。文字、ロゴ、透かしなし。実在人物の肖像ではない。",
+    "priority": 5,
+    "category": "science",
+    "requirements": {
+      "format": "webp",
+      "minWidth": 960,
+      "minHeight": 720,
+      "aspectRatio": "4:3",
+      "maxBytes": 450000,
+      "requiresVisualReview": true
+    }
+  },
+  {
+    "id": "microbiologist",
+    "output": "assets/jobs/microbiologist.webp",
+    "status": "pending",
+    "prompt": "日本の児童生徒向け上質な職業図鑑。職業：微生物学研究者。働く場所：研究施設。作業例：観察、研究データ整理、成果報告。道具：顕微鏡・研究記録。精細な写実寄りエディトリアルイラスト、横4:3。安全装備、機器の構造、作業姿勢を正確に。人物を職業や性別で固定化しない。文字、ロゴ、透かしなし。実在人物の肖像ではない。",
+    "priority": 5,
+    "category": "science",
+    "requirements": {
+      "format": "webp",
+      "minWidth": 960,
+      "minHeight": 720,
+      "aspectRatio": "4:3",
+      "maxBytes": 450000,
+      "requiresVisualReview": true
+    }
+  },
+  {
+    "id": "neuroscientist",
+    "output": "assets/jobs/neuroscientist.webp",
+    "status": "pending",
+    "prompt": "日本の児童生徒向け上質な職業図鑑。職業：神経科学研究者。働く場所：大学・研究所。作業例：研究計画、観察データ解析、発表。道具：計測装置・解析ソフト。精細な写実寄りエディトリアルイラスト、横4:3。安全装備、機器の構造、作業姿勢を正確に。人物を職業や性別で固定化しない。文字、ロゴ、透かしなし。実在人物の肖像ではない。",
+    "priority": 5,
+    "category": "science",
+    "requirements": {
+      "format": "webp",
+      "minWidth": 960,
+      "minHeight": 720,
+      "aspectRatio": "4:3",
+      "maxBytes": 450000,
+      "requiresVisualReview": true
+    }
+  },
+  {
+    "id": "hydrologist",
+    "output": "assets/jobs/hydrologist.webp",
+    "status": "pending",
+    "prompt": "日本の児童生徒向け上質な職業図鑑。職業：水文学研究者。働く場所：大学・研究機関。作業例：観測、流量等の分析、モデル検討。道具：水文データ・測定器。精細な写実寄りエディトリアルイラスト、横4:3。安全装備、機器の構造、作業姿勢を正確に。人物を職業や性別で固定化しない。文字、ロゴ、透かしなし。実在人物の肖像ではない。",
+    "priority": 5,
+    "category": "science",
+    "requirements": {
+      "format": "webp",
+      "minWidth": 960,
+      "minHeight": 720,
+      "aspectRatio": "4:3",
+      "maxBytes": 450000,
+      "requiresVisualReview": true
+    }
+  },
+  {
+    "id": "demographer",
+    "output": "assets/jobs/demographer.webp",
+    "status": "pending",
+    "prompt": "日本の児童生徒向け上質な職業図鑑。職業：人口学研究者。働く場所：大学・研究機関。作業例：統計整理、推計、結果報告。道具：統計資料・分析ソフト。精細な写実寄りエディトリアルイラスト、横4:3。安全装備、機器の構造、作業姿勢を正確に。人物を職業や性別で固定化しない。文字、ロゴ、透かしなし。実在人物の肖像ではない。",
+    "priority": 5,
+    "category": "science",
+    "requirements": {
+      "format": "webp",
+      "minWidth": 960,
+      "minHeight": 720,
+      "aspectRatio": "4:3",
+      "maxBytes": 450000,
+      "requiresVisualReview": true
+    }
+  },
+  {
+    "id": "sociologist",
+    "output": "assets/jobs/sociologist.webp",
+    "status": "pending",
+    "prompt": "日本の児童生徒向け上質な職業図鑑。職業：社会学研究者。働く場所：大学・研究所。作業例：資料調査、聞き取りや分析、発表。道具：調査記録・統計資料。精細な写実寄りエディトリアルイラスト、横4:3。安全装備、機器の構造、作業姿勢を正確に。人物を職業や性別で固定化しない。文字、ロゴ、透かしなし。実在人物の肖像ではない。",
+    "priority": 5,
+    "category": "science",
+    "requirements": {
+      "format": "webp",
+      "minWidth": 960,
+      "minHeight": 720,
+      "aspectRatio": "4:3",
+      "maxBytes": 450000,
+      "requiresVisualReview": true
+    }
+  },
+  {
+    "id": "anthropologist",
+    "output": "assets/jobs/anthropologist.webp",
+    "status": "pending",
+    "prompt": "日本の児童生徒向け上質な職業図鑑。職業：文化人類学研究者。働く場所：大学・研究所。作業例：資料調査、現地調査、分析。道具：調査ノート・資料。精細な写実寄りエディトリアルイラスト、横4:3。安全装備、機器の構造、作業姿勢を正確に。人物を職業や性別で固定化しない。文字、ロゴ、透かしなし。実在人物の肖像ではない。",
+    "priority": 5,
+    "category": "science",
+    "requirements": {
+      "format": "webp",
+      "minWidth": 960,
+      "minHeight": 720,
+      "aspectRatio": "4:3",
+      "maxBytes": 450000,
+      "requiresVisualReview": true
+    }
+  },
+  {
+    "id": "science-communicator",
+    "output": "assets/jobs/science-communicator.webp",
+    "status": "pending",
+    "prompt": "日本の児童生徒向け上質な職業図鑑。職業：科学コミュニケーター。働く場所：科学館・研究機関。作業例：資料確認、企画、対話活動。道具：展示教材・説明資料。精細な写実寄りエディトリアルイラスト、横4:3。安全装備、機器の構造、作業姿勢を正確に。人物を職業や性別で固定化しない。文字、ロゴ、透かしなし。実在人物の肖像ではない。",
+    "priority": 5,
+    "category": "science",
+    "requirements": {
+      "format": "webp",
+      "minWidth": 960,
+      "minHeight": 720,
+      "aspectRatio": "4:3",
+      "maxBytes": 450000,
+      "requiresVisualReview": true
+    }
+  },
+  {
+    "id": "research-ethics-support",
+    "output": "assets/jobs/research-ethics-support.webp",
+    "status": "pending",
+    "prompt": "日本の児童生徒向け上質な職業図鑑。職業：研究倫理事務担当者。働く場所：大学・研究施設。作業例：書類確認、審査日程調整、記録。道具：研究申請資料・管理台帳。精細な写実寄りエディトリアルイラスト、横4:3。安全装備、機器の構造、作業姿勢を正確に。人物を職業や性別で固定化しない。文字、ロゴ、透かしなし。実在人物の肖像ではない。",
+    "priority": 5,
+    "category": "science",
+    "requirements": {
+      "format": "webp",
+      "minWidth": 960,
+      "minHeight": 720,
+      "aspectRatio": "4:3",
+      "maxBytes": 450000,
+      "requiresVisualReview": true
+    }
+  },
+  {
+    "id": "backend-developer",
+    "output": "assets/jobs/backend-developer.webp",
+    "status": "pending",
+    "prompt": "日本の児童生徒向け上質な職業図鑑。職業：バックエンド開発者。働く場所：IT企業。作業例：処理設計、実装、動作検証。道具：開発環境・テストツール。精細な写実寄りエディトリアルイラスト、横4:3。安全装備、機器の構造、作業姿勢を正確に。人物を職業や性別で固定化しない。文字、ロゴ、透かしなし。実在人物の肖像ではない。",
+    "priority": 5,
+    "category": "digital",
+    "requirements": {
+      "format": "webp",
+      "minWidth": 960,
+      "minHeight": 720,
+      "aspectRatio": "4:3",
+      "maxBytes": 450000,
+      "requiresVisualReview": true
+    }
+  },
+  {
+    "id": "sre-engineer",
+    "output": "assets/jobs/sre-engineer.webp",
+    "status": "pending",
+    "prompt": "日本の児童生徒向け上質な職業図鑑。職業：サービス信頼性技術者。働く場所：IT企業。作業例：運用状況分析、改善設計、障害振り返り。道具：監視システム・開発ツール。精細な写実寄りエディトリアルイラスト、横4:3。安全装備、機器の構造、作業姿勢を正確に。人物を職業や性別で固定化しない。文字、ロゴ、透かしなし。実在人物の肖像ではない。",
+    "priority": 5,
+    "category": "digital",
+    "requirements": {
+      "format": "webp",
+      "minWidth": 960,
+      "minHeight": 720,
+      "aspectRatio": "4:3",
+      "maxBytes": 450000,
+      "requiresVisualReview": true
+    }
+  },
+  {
+    "id": "software-architect",
+    "output": "assets/jobs/software-architect.webp",
+    "status": "pending",
+    "prompt": "日本の児童生徒向け上質な職業図鑑。職業：ソフトウェア設計責任者。働く場所：開発企業。作業例：要件整理、構造設計、設計確認。道具：設計資料・開発ツール。精細な写実寄りエディトリアルイラスト、横4:3。安全装備、機器の構造、作業姿勢を正確に。人物を職業や性別で固定化しない。文字、ロゴ、透かしなし。実在人物の肖像ではない。",
+    "priority": 5,
+    "category": "digital",
+    "requirements": {
+      "format": "webp",
+      "minWidth": 960,
+      "minHeight": 720,
+      "aspectRatio": "4:3",
+      "maxBytes": 450000,
+      "requiresVisualReview": true
+    }
+  },
+  {
+    "id": "game-level-designer",
+    "output": "assets/jobs/game-level-designer.webp",
+    "status": "pending",
+    "prompt": "日本の児童生徒向け上質な職業図鑑。職業：ゲームレベルデザイナー。働く場所：ゲーム制作会社。作業例：マップ設計、試遊、難易度調整。道具：ゲーム編集ツール・試作品。精細な写実寄りエディトリアルイラスト、横4:3。安全装備、機器の構造、作業姿勢を正確に。人物を職業や性別で固定化しない。文字、ロゴ、透かしなし。実在人物の肖像ではない。",
+    "priority": 5,
+    "category": "digital",
+    "requirements": {
+      "format": "webp",
+      "minWidth": 960,
+      "minHeight": 720,
+      "aspectRatio": "4:3",
+      "maxBytes": 450000,
+      "requiresVisualReview": true
+    }
+  },
+  {
+    "id": "game-tester",
+    "output": "assets/jobs/game-tester.webp",
+    "status": "pending",
+    "prompt": "日本の児童生徒向け上質な職業図鑑。職業：ゲームテスター。働く場所：ゲーム制作会社。作業例：試遊、再現条件の記録、報告。道具：検証端末・記録ツール。精細な写実寄りエディトリアルイラスト、横4:3。安全装備、機器の構造、作業姿勢を正確に。人物を職業や性別で固定化しない。文字、ロゴ、透かしなし。実在人物の肖像ではない。",
+    "priority": 5,
+    "category": "digital",
+    "requirements": {
+      "format": "webp",
+      "minWidth": 960,
+      "minHeight": 720,
+      "aspectRatio": "4:3",
+      "maxBytes": 450000,
+      "requiresVisualReview": true
+    }
+  },
+  {
+    "id": "computer-vision",
+    "output": "assets/jobs/computer-vision.webp",
+    "status": "pending",
+    "prompt": "日本の児童生徒向け上質な職業図鑑。職業：画像認識技術者。働く場所：IT企業・研究所。作業例：データ整理、認識処理開発、評価。道具：画像データ・開発端末。精細な写実寄りエディトリアルイラスト、横4:3。安全装備、機器の構造、作業姿勢を正確に。人物を職業や性別で固定化しない。文字、ロゴ、透かしなし。実在人物の肖像ではない。",
+    "priority": 5,
+    "category": "digital",
+    "requirements": {
+      "format": "webp",
+      "minWidth": 960,
+      "minHeight": 720,
+      "aspectRatio": "4:3",
+      "maxBytes": 450000,
+      "requiresVisualReview": true
+    }
+  },
+  {
+    "id": "digital-forensics",
+    "output": "assets/jobs/digital-forensics.webp",
+    "status": "pending",
+    "prompt": "日本の児童生徒向け上質な職業図鑑。職業：デジタル証拠分析担当者。働く場所：調査機関・企業。作業例：資料保全、分析、結果報告。道具：分析ソフト・記録台帳。精細な写実寄りエディトリアルイラスト、横4:3。安全装備、機器の構造、作業姿勢を正確に。人物を職業や性別で固定化しない。文字、ロゴ、透かしなし。実在人物の肖像ではない。",
+    "priority": 5,
+    "category": "digital",
+    "requirements": {
+      "format": "webp",
+      "minWidth": 960,
+      "minHeight": 720,
+      "aspectRatio": "4:3",
+      "maxBytes": 450000,
+      "requiresVisualReview": true
+    }
+  },
+  {
+    "id": "it-auditor",
+    "output": "assets/jobs/it-auditor.webp",
+    "status": "pending",
+    "prompt": "日本の児童生徒向け上質な職業図鑑。職業：情報システム監査担当者。働く場所：監査組織・企業。作業例：資料確認、聞き取り、改善報告。道具：監査資料・チェック表。精細な写実寄りエディトリアルイラスト、横4:3。安全装備、機器の構造、作業姿勢を正確に。人物を職業や性別で固定化しない。文字、ロゴ、透かしなし。実在人物の肖像ではない。",
+    "priority": 5,
+    "category": "digital",
+    "requirements": {
+      "format": "webp",
+      "minWidth": 960,
+      "minHeight": 720,
+      "aspectRatio": "4:3",
+      "maxBytes": 450000,
+      "requiresVisualReview": true
+    }
+  },
+  {
+    "id": "web-content-manager",
+    "output": "assets/jobs/web-content-manager.webp",
+    "status": "pending",
+    "prompt": "日本の児童生徒向け上質な職業図鑑。職業：Webコンテンツ管理担当者。働く場所：企業・制作組織。作業例：原稿確認、登録、公開後の確認。道具：コンテンツ管理システム。精細な写実寄りエディトリアルイラスト、横4:3。安全装備、機器の構造、作業姿勢を正確に。人物を職業や性別で固定化しない。文字、ロゴ、透かしなし。実在人物の肖像ではない。",
+    "priority": 5,
+    "category": "digital",
+    "requirements": {
+      "format": "webp",
+      "minWidth": 960,
+      "minHeight": 720,
+      "aspectRatio": "4:3",
+      "maxBytes": 450000,
+      "requiresVisualReview": true
+    }
+  },
+  {
+    "id": "it-procurement",
+    "output": "assets/jobs/it-procurement.webp",
+    "status": "pending",
+    "prompt": "日本の児童生徒向け上質な職業図鑑。職業：IT資産管理担当者。働く場所：企業・公共機関。作業例：台帳整理、契約確認、更新調整。道具：資産管理システム・契約資料。精細な写実寄りエディトリアルイラスト、横4:3。安全装備、機器の構造、作業姿勢を正確に。人物を職業や性別で固定化しない。文字、ロゴ、透かしなし。実在人物の肖像ではない。",
+    "priority": 5,
+    "category": "digital",
+    "requirements": {
+      "format": "webp",
+      "minWidth": 960,
+      "minHeight": 720,
+      "aspectRatio": "4:3",
+      "maxBytes": 450000,
+      "requiresVisualReview": true
+    }
+  },
+  {
+    "id": "nursery-manager",
+    "output": "assets/jobs/nursery-manager.webp",
+    "status": "pending",
+    "prompt": "日本の児童生徒向け上質な職業図鑑。職業：保育施設運営責任者。働く場所：保育施設。作業例：運営計画、職員との連携、安全確認。道具：運営資料・記録。精細な写実寄りエディトリアルイラスト、横4:3。安全装備、機器の構造、作業姿勢を正確に。人物を職業や性別で固定化しない。文字、ロゴ、透かしなし。実在人物の肖像ではない。",
+    "priority": 5,
+    "category": "education",
+    "requirements": {
+      "format": "webp",
+      "minWidth": 960,
+      "minHeight": 720,
+      "aspectRatio": "4:3",
+      "maxBytes": 450000,
+      "requiresVisualReview": true
+    }
+  },
+  {
+    "id": "school-ict-support",
+    "output": "assets/jobs/school-ict-support.webp",
+    "status": "pending",
+    "prompt": "日本の児童生徒向け上質な職業図鑑。職業：学校ICT支援員。働く場所：学校。作業例：機器確認、操作支援、教材準備協力。道具：学習端末・操作資料。精細な写実寄りエディトリアルイラスト、横4:3。安全装備、機器の構造、作業姿勢を正確に。人物を職業や性別で固定化しない。文字、ロゴ、透かしなし。実在人物の肖像ではない。",
+    "priority": 5,
+    "category": "education",
+    "requirements": {
+      "format": "webp",
+      "minWidth": 960,
+      "minHeight": 720,
+      "aspectRatio": "4:3",
+      "maxBytes": 450000,
+      "requiresVisualReview": true
+    }
+  },
+  {
+    "id": "school-social-worker",
+    "output": "assets/jobs/school-social-worker.webp",
+    "status": "pending",
+    "prompt": "日本の児童生徒向け上質な職業図鑑。職業：スクールソーシャルワーカー。働く場所：学校・教育機関。作業例：相談、支援調整、関係機関連携。道具：相談記録・制度資料。精細な写実寄りエディトリアルイラスト、横4:3。安全装備、機器の構造、作業姿勢を正確に。人物を職業や性別で固定化しない。文字、ロゴ、透かしなし。実在人物の肖像ではない。",
+    "priority": 5,
+    "category": "education",
+    "requirements": {
+      "format": "webp",
+      "minWidth": 960,
+      "minHeight": 720,
+      "aspectRatio": "4:3",
+      "maxBytes": 450000,
+      "requiresVisualReview": true
+    }
+  },
+  {
+    "id": "education-consultant",
+    "output": "assets/jobs/education-consultant.webp",
+    "status": "pending",
+    "prompt": "日本の児童生徒向け上質な職業図鑑。職業：教育相談担当者。働く場所：教育相談施設。作業例：相談、情報整理、支援機関との連携。道具：相談記録・教材。精細な写実寄りエディトリアルイラスト、横4:3。安全装備、機器の構造、作業姿勢を正確に。人物を職業や性別で固定化しない。文字、ロゴ、透かしなし。実在人物の肖像ではない。",
+    "priority": 5,
+    "category": "education",
+    "requirements": {
+      "format": "webp",
+      "minWidth": 960,
+      "minHeight": 720,
+      "aspectRatio": "4:3",
+      "maxBytes": 450000,
+      "requiresVisualReview": true
+    }
+  },
+  {
+    "id": "educational-researcher",
+    "output": "assets/jobs/educational-researcher.webp",
+    "status": "pending",
+    "prompt": "日本の児童生徒向け上質な職業図鑑。職業：教育学研究者。働く場所：大学・研究所。作業例：資料調査、研究設計、結果分析。道具：研究資料・分析ソフト。精細な写実寄りエディトリアルイラスト、横4:3。安全装備、機器の構造、作業姿勢を正確に。人物を職業や性別で固定化しない。文字、ロゴ、透かしなし。実在人物の肖像ではない。",
+    "priority": 5,
+    "category": "education",
+    "requirements": {
+      "format": "webp",
+      "minWidth": 960,
+      "minHeight": 720,
+      "aspectRatio": "4:3",
+      "maxBytes": 450000,
+      "requiresVisualReview": true
+    }
+  },
+  {
+    "id": "learning-designer",
+    "output": "assets/jobs/learning-designer.webp",
+    "status": "pending",
+    "prompt": "日本の児童生徒向け上質な職業図鑑。職業：学習設計担当者。働く場所：教育関連企業・研修組織。作業例：学習課題整理、教材設計、利用結果確認。道具：教材資料・制作ツール。精細な写実寄りエディトリアルイラスト、横4:3。安全装備、機器の構造、作業姿勢を正確に。人物を職業や性別で固定化しない。文字、ロゴ、透かしなし。実在人物の肖像ではない。",
+    "priority": 5,
+    "category": "education",
+    "requirements": {
+      "format": "webp",
+      "minWidth": 960,
+      "minHeight": 720,
+      "aspectRatio": "4:3",
+      "maxBytes": 450000,
+      "requiresVisualReview": true
+    }
+  },
+  {
+    "id": "adult-education",
+    "output": "assets/jobs/adult-education.webp",
+    "status": "pending",
+    "prompt": "日本の児童生徒向け上質な職業図鑑。職業：社会教育主事。働く場所：教育委員会など。作業例：活動調査、助言、事業連携。道具：社会教育資料・活動記録。精細な写実寄りエディトリアルイラスト、横4:3。安全装備、機器の構造、作業姿勢を正確に。人物を職業や性別で固定化しない。文字、ロゴ、透かしなし。実在人物の肖像ではない。",
+    "priority": 5,
+    "category": "education",
+    "requirements": {
+      "format": "webp",
+      "minWidth": 960,
+      "minHeight": 720,
+      "aspectRatio": "4:3",
+      "maxBytes": 450000,
+      "requiresVisualReview": true
+    }
+  },
+  {
+    "id": "public-hall-staff",
+    "output": "assets/jobs/public-hall-staff.webp",
+    "status": "pending",
+    "prompt": "日本の児童生徒向け上質な職業図鑑。職業：公民館職員。働く場所：公民館。作業例：講座準備、施設管理、利用者対応。道具：講座資料・施設記録。精細な写実寄りエディトリアルイラスト、横4:3。安全装備、機器の構造、作業姿勢を正確に。人物を職業や性別で固定化しない。文字、ロゴ、透かしなし。実在人物の肖像ではない。",
+    "priority": 5,
+    "category": "education",
+    "requirements": {
+      "format": "webp",
+      "minWidth": 960,
+      "minHeight": 720,
+      "aspectRatio": "4:3",
+      "maxBytes": 450000,
+      "requiresVisualReview": true
+    }
+  },
+  {
+    "id": "correspondence-tutor",
+    "output": "assets/jobs/correspondence-tutor.webp",
+    "status": "pending",
+    "prompt": "日本の児童生徒向け上質な職業図鑑。職業：通信教育学習支援担当者。働く場所：通信教育機関。作業例：課題確認、質問対応、学習計画支援。道具：学習システム・教材。精細な写実寄りエディトリアルイラスト、横4:3。安全装備、機器の構造、作業姿勢を正確に。人物を職業や性別で固定化しない。文字、ロゴ、透かしなし。実在人物の肖像ではない。",
+    "priority": 5,
+    "category": "education",
+    "requirements": {
+      "format": "webp",
+      "minWidth": 960,
+      "minHeight": 720,
+      "aspectRatio": "4:3",
+      "maxBytes": 450000,
+      "requiresVisualReview": true
+    }
+  },
+  {
+    "id": "exam-material-editor",
+    "output": "assets/jobs/exam-material-editor.webp",
+    "status": "pending",
+    "prompt": "日本の児童生徒向け上質な職業図鑑。職業：学力調査教材編集担当者。働く場所：教材会社・研究機関。作業例：出題検討、内容校正、利用確認。道具：問題原稿・編集資料。精細な写実寄りエディトリアルイラスト、横4:3。安全装備、機器の構造、作業姿勢を正確に。人物を職業や性別で固定化しない。文字、ロゴ、透かしなし。実在人物の肖像ではない。",
+    "priority": 5,
+    "category": "education",
+    "requirements": {
+      "format": "webp",
+      "minWidth": 960,
+      "minHeight": 720,
+      "aspectRatio": "4:3",
+      "maxBytes": 450000,
+      "requiresVisualReview": true
+    }
+  },
+  {
+    "id": "wood-carver",
+    "output": "assets/jobs/wood-carver.webp",
+    "status": "pending",
+    "prompt": "日本の児童生徒向け上質な職業図鑑。職業：木彫職人。働く場所：工房。作業例：木材選定、造形、仕上げ。道具：彫刻用具・木材。精細な写実寄りエディトリアルイラスト、横4:3。安全装備、機器の構造、作業姿勢を正確に。人物を職業や性別で固定化しない。文字、ロゴ、透かしなし。実在人物の肖像ではない。",
+    "priority": 5,
+    "category": "art",
+    "requirements": {
+      "format": "webp",
+      "minWidth": 960,
+      "minHeight": 720,
+      "aspectRatio": "4:3",
+      "maxBytes": 450000,
+      "requiresVisualReview": true
+    }
+  },
+  {
+    "id": "bamboo-craft",
+    "output": "assets/jobs/bamboo-craft.webp",
+    "status": "pending",
+    "prompt": "日本の児童生徒向け上質な職業図鑑。職業：竹細工職人。働く場所：工房。作業例：材料準備、編み組み、仕上げ。道具：竹材・加工用具。精細な写実寄りエディトリアルイラスト、横4:3。安全装備、機器の構造、作業姿勢を正確に。人物を職業や性別で固定化しない。文字、ロゴ、透かしなし。実在人物の肖像ではない。",
+    "priority": 5,
+    "category": "art",
+    "requirements": {
+      "format": "webp",
+      "minWidth": 960,
+      "minHeight": 720,
+      "aspectRatio": "4:3",
+      "maxBytes": 450000,
+      "requiresVisualReview": true
+    }
+  },
+  {
+    "id": "kimono-dyer",
+    "output": "assets/jobs/kimono-dyer.webp",
+    "status": "pending",
+    "prompt": "日本の児童生徒向け上質な職業図鑑。職業：染色職人。働く場所：染色工房。作業例：材料確認、染色、仕上げ。道具：染色設備・布。精細な写実寄りエディトリアルイラスト、横4:3。安全装備、機器の構造、作業姿勢を正確に。人物を職業や性別で固定化しない。文字、ロゴ、透かしなし。実在人物の肖像ではない。",
+    "priority": 5,
+    "category": "art",
+    "requirements": {
+      "format": "webp",
+      "minWidth": 960,
+      "minHeight": 720,
+      "aspectRatio": "4:3",
+      "maxBytes": 450000,
+      "requiresVisualReview": true
+    }
+  },
+  {
+    "id": "embroidery-artisan",
+    "output": "assets/jobs/embroidery-artisan.webp",
+    "status": "pending",
+    "prompt": "日本の児童生徒向け上質な職業図鑑。職業：刺繍職人。働く場所：工房。作業例：図案確認、刺繍、仕上げ。道具：刺繍用具・糸。精細な写実寄りエディトリアルイラスト、横4:3。安全装備、機器の構造、作業姿勢を正確に。人物を職業や性別で固定化しない。文字、ロゴ、透かしなし。実在人物の肖像ではない。",
+    "priority": 5,
+    "category": "art",
+    "requirements": {
+      "format": "webp",
+      "minWidth": 960,
+      "minHeight": 720,
+      "aspectRatio": "4:3",
+      "maxBytes": 450000,
+      "requiresVisualReview": true
+    }
+  },
+  {
+    "id": "paper-artisan",
+    "output": "assets/jobs/paper-artisan.webp",
+    "status": "pending",
+    "prompt": "日本の児童生徒向け上質な職業図鑑。職業：和紙職人。働く場所：和紙工房。作業例：原料準備、紙すき、乾燥。道具：すき用具・繊維原料。精細な写実寄りエディトリアルイラスト、横4:3。安全装備、機器の構造、作業姿勢を正確に。人物を職業や性別で固定化しない。文字、ロゴ、透かしなし。実在人物の肖像ではない。",
+    "priority": 5,
+    "category": "art",
+    "requirements": {
+      "format": "webp",
+      "minWidth": 960,
+      "minHeight": 720,
+      "aspectRatio": "4:3",
+      "maxBytes": 450000,
+      "requiresVisualReview": true
+    }
+  },
+  {
+    "id": "makeup-artist",
+    "output": "assets/jobs/makeup-artist.webp",
+    "status": "pending",
+    "prompt": "日本の児童生徒向け上質な職業図鑑。職業：舞台メイク担当者。働く場所：劇場・撮影現場。作業例：役の確認、化粧計画、施術。道具：化粧用具・資料。精細な写実寄りエディトリアルイラスト、横4:3。安全装備、機器の構造、作業姿勢を正確に。人物を職業や性別で固定化しない。文字、ロゴ、透かしなし。実在人物の肖像ではない。",
+    "priority": 5,
+    "category": "art",
+    "requirements": {
+      "format": "webp",
+      "minWidth": 960,
+      "minHeight": 720,
+      "aspectRatio": "4:3",
+      "maxBytes": 450000,
+      "requiresVisualReview": true
+    }
+  },
+  {
+    "id": "art-director",
+    "output": "assets/jobs/art-director.webp",
+    "status": "pending",
+    "prompt": "日本の児童生徒向け上質な職業図鑑。職業：アートディレクター。働く場所：制作会社・企業。作業例：企画理解、表現方針決定、制作確認。道具：デザイン資料・試作品。精細な写実寄りエディトリアルイラスト、横4:3。安全装備、機器の構造、作業姿勢を正確に。人物を職業や性別で固定化しない。文字、ロゴ、透かしなし。実在人物の肖像ではない。",
+    "priority": 5,
+    "category": "art",
+    "requirements": {
+      "format": "webp",
+      "minWidth": 960,
+      "minHeight": 720,
+      "aspectRatio": "4:3",
+      "maxBytes": 450000,
+      "requiresVisualReview": true
+    }
+  },
+  {
+    "id": "character-designer",
+    "output": "assets/jobs/character-designer.webp",
+    "status": "pending",
+    "prompt": "日本の児童生徒向け上質な職業図鑑。職業：キャラクターデザイナー。働く場所：制作会社・工房。作業例：設定確認、デザイン、修正。道具：画材・作画ソフト。精細な写実寄りエディトリアルイラスト、横4:3。安全装備、機器の構造、作業姿勢を正確に。人物を職業や性別で固定化しない。文字、ロゴ、透かしなし。実在人物の肖像ではない。",
+    "priority": 5,
+    "category": "art",
+    "requirements": {
+      "format": "webp",
+      "minWidth": 960,
+      "minHeight": 720,
+      "aspectRatio": "4:3",
+      "maxBytes": 450000,
+      "requiresVisualReview": true
+    }
+  },
+  {
+    "id": "animation-background",
+    "output": "assets/jobs/animation-background.webp",
+    "status": "pending",
+    "prompt": "日本の児童生徒向け上質な職業図鑑。職業：アニメ背景美術担当者。働く場所：アニメ制作会社。作業例：資料調査、背景制作、画面確認。道具：作画ソフト・参考資料。精細な写実寄りエディトリアルイラスト、横4:3。安全装備、機器の構造、作業姿勢を正確に。人物を職業や性別で固定化しない。文字、ロゴ、透かしなし。実在人物の肖像ではない。",
+    "priority": 5,
+    "category": "art",
+    "requirements": {
+      "format": "webp",
+      "minWidth": 960,
+      "minHeight": 720,
+      "aspectRatio": "4:3",
+      "maxBytes": 450000,
+      "requiresVisualReview": true
+    }
+  },
+  {
+    "id": "garden-designer",
+    "output": "assets/jobs/garden-designer.webp",
+    "status": "pending",
+    "prompt": "日本の児童生徒向け上質な職業図鑑。職業：庭園デザイナー。働く場所：造園会社・設計事務所。作業例：要望確認、植栽計画、図面作成。道具：植物資料・図面。精細な写実寄りエディトリアルイラスト、横4:3。安全装備、機器の構造、作業姿勢を正確に。人物を職業や性別で固定化しない。文字、ロゴ、透かしなし。実在人物の肖像ではない。",
+    "priority": 5,
+    "category": "art",
+    "requirements": {
+      "format": "webp",
+      "minWidth": 960,
+      "minHeight": 720,
+      "aspectRatio": "4:3",
+      "maxBytes": 450000,
+      "requiresVisualReview": true
+    }
+  },
+  {
+    "id": "composer",
+    "output": "assets/jobs/composer.webp",
+    "status": "pending",
+    "prompt": "日本の児童生徒向け上質な職業図鑑。職業：作曲家。働く場所：制作場所・スタジオ。作業例：構想、作曲、試聴と修正。道具：楽器・楽譜制作ソフト。精細な写実寄りエディトリアルイラスト、横4:3。安全装備、機器の構造、作業姿勢を正確に。人物を職業や性別で固定化しない。文字、ロゴ、透かしなし。実在人物の肖像ではない。",
+    "priority": 5,
+    "category": "media",
+    "requirements": {
+      "format": "webp",
+      "minWidth": 960,
+      "minHeight": 720,
+      "aspectRatio": "4:3",
+      "maxBytes": 450000,
+      "requiresVisualReview": true
+    }
+  },
+  {
+    "id": "arranger",
+    "output": "assets/jobs/arranger.webp",
+    "status": "pending",
+    "prompt": "日本の児童生徒向け上質な職業図鑑。職業：編曲家。働く場所：音楽制作現場。作業例：楽曲分析、編曲、演奏確認。道具：楽譜・制作ソフト。精細な写実寄りエディトリアルイラスト、横4:3。安全装備、機器の構造、作業姿勢を正確に。人物を職業や性別で固定化しない。文字、ロゴ、透かしなし。実在人物の肖像ではない。",
+    "priority": 5,
+    "category": "media",
+    "requirements": {
+      "format": "webp",
+      "minWidth": 960,
+      "minHeight": 720,
+      "aspectRatio": "4:3",
+      "maxBytes": 450000,
+      "requiresVisualReview": true
+    }
+  },
+  {
+    "id": "music-producer",
+    "output": "assets/jobs/music-producer.webp",
+    "status": "pending",
+    "prompt": "日本の児童生徒向け上質な職業図鑑。職業：音楽制作プロデューサー。働く場所：音楽制作会社。作業例：企画、制作者との連携、作品確認。道具：企画資料・音源。精細な写実寄りエディトリアルイラスト、横4:3。安全装備、機器の構造、作業姿勢を正確に。人物を職業や性別で固定化しない。文字、ロゴ、透かしなし。実在人物の肖像ではない。",
+    "priority": 5,
+    "category": "media",
+    "requirements": {
+      "format": "webp",
+      "minWidth": 960,
+      "minHeight": 720,
+      "aspectRatio": "4:3",
+      "maxBytes": 450000,
+      "requiresVisualReview": true
+    }
+  },
+  {
+    "id": "radio-presenter",
+    "output": "assets/jobs/radio-presenter.webp",
+    "status": "pending",
+    "prompt": "日本の児童生徒向け上質な職業図鑑。職業：ラジオパーソナリティ。働く場所：放送局・スタジオ。作業例：話題準備、進行、放送。道具：マイク・台本。精細な写実寄りエディトリアルイラスト、横4:3。安全装備、機器の構造、作業姿勢を正確に。人物を職業や性別で固定化しない。文字、ロゴ、透かしなし。実在人物の肖像ではない。",
+    "priority": 5,
+    "category": "media",
+    "requirements": {
+      "format": "webp",
+      "minWidth": 960,
+      "minHeight": 720,
+      "aspectRatio": "4:3",
+      "maxBytes": 450000,
+      "requiresVisualReview": true
+    }
+  },
+  {
+    "id": "illustrated-book-editor",
+    "output": "assets/jobs/illustrated-book-editor.webp",
+    "status": "pending",
+    "prompt": "日本の児童生徒向け上質な職業図鑑。職業：絵本編集担当者。働く場所：出版社。作業例：企画、原稿や絵の確認、制作調整。道具：原稿・見本。精細な写実寄りエディトリアルイラスト、横4:3。安全装備、機器の構造、作業姿勢を正確に。人物を職業や性別で固定化しない。文字、ロゴ、透かしなし。実在人物の肖像ではない。",
+    "priority": 5,
+    "category": "media",
+    "requirements": {
+      "format": "webp",
+      "minWidth": 960,
+      "minHeight": 720,
+      "aspectRatio": "4:3",
+      "maxBytes": 450000,
+      "requiresVisualReview": true
+    }
+  },
+  {
+    "id": "sports-commentator",
+    "output": "assets/jobs/sports-commentator.webp",
+    "status": "pending",
+    "prompt": "日本の児童生徒向け上質な職業図鑑。職業：スポーツ実況担当者。働く場所：競技会場・放送局。作業例：資料準備、実況、情報確認。道具：マイク・競技資料。精細な写実寄りエディトリアルイラスト、横4:3。安全装備、機器の構造、作業姿勢を正確に。人物を職業や性別で固定化しない。文字、ロゴ、透かしなし。実在人物の肖像ではない。",
+    "priority": 5,
+    "category": "media",
+    "requirements": {
+      "format": "webp",
+      "minWidth": 960,
+      "minHeight": 720,
+      "aspectRatio": "4:3",
+      "maxBytes": 450000,
+      "requiresVisualReview": true
+    }
+  },
+  {
+    "id": "video-caption-access",
+    "output": "assets/jobs/video-caption-access.webp",
+    "status": "pending",
+    "prompt": "日本の児童生徒向け上質な職業図鑑。職業：音声解説制作担当者。働く場所：映像制作組織。作業例：映像確認、解説原稿作成、収録確認。道具：映像資料・原稿。精細な写実寄りエディトリアルイラスト、横4:3。安全装備、機器の構造、作業姿勢を正確に。人物を職業や性別で固定化しない。文字、ロゴ、透かしなし。実在人物の肖像ではない。",
+    "priority": 5,
+    "category": "media",
+    "requirements": {
+      "format": "webp",
+      "minWidth": 960,
+      "minHeight": 720,
+      "aspectRatio": "4:3",
+      "maxBytes": 450000,
+      "requiresVisualReview": true
+    }
+  },
+  {
+    "id": "live-stream-director",
+    "output": "assets/jobs/live-stream-director.webp",
+    "status": "pending",
+    "prompt": "日本の児童生徒向け上質な職業図鑑。職業：ライブ配信技術担当者。働く場所：イベント会場・配信施設。作業例：配信準備、動作確認、進行監視。道具：配信機器・管理端末。精細な写実寄りエディトリアルイラスト、横4:3。安全装備、機器の構造、作業姿勢を正確に。人物を職業や性別で固定化しない。文字、ロゴ、透かしなし。実在人物の肖像ではない。",
+    "priority": 5,
+    "category": "media",
+    "requirements": {
+      "format": "webp",
+      "minWidth": 960,
+      "minHeight": 720,
+      "aspectRatio": "4:3",
+      "maxBytes": 450000,
+      "requiresVisualReview": true
+    }
+  },
+  {
+    "id": "film-set-designer",
+    "output": "assets/jobs/film-set-designer.webp",
+    "status": "pending",
+    "prompt": "日本の児童生徒向け上質な職業図鑑。職業：映像美術セット設計担当者。働く場所：撮影現場・制作会社。作業例：場面確認、設計、設置調整。道具：図面・模型。精細な写実寄りエディトリアルイラスト、横4:3。安全装備、機器の構造、作業姿勢を正確に。人物を職業や性別で固定化しない。文字、ロゴ、透かしなし。実在人物の肖像ではない。",
+    "priority": 5,
+    "category": "media",
+    "requirements": {
+      "format": "webp",
+      "minWidth": 960,
+      "minHeight": 720,
+      "aspectRatio": "4:3",
+      "maxBytes": 450000,
+      "requiresVisualReview": true
+    }
+  },
+  {
+    "id": "copyright-clearance",
+    "output": "assets/jobs/copyright-clearance.webp",
+    "status": "pending",
+    "prompt": "日本の児童生徒向け上質な職業図鑑。職業：著作物利用許諾担当者。働く場所：出版社・制作会社。作業例：利用条件確認、権利者との調整、記録。道具：契約資料・権利台帳。精細な写実寄りエディトリアルイラスト、横4:3。安全装備、機器の構造、作業姿勢を正確に。人物を職業や性別で固定化しない。文字、ロゴ、透かしなし。実在人物の肖像ではない。",
+    "priority": 5,
+    "category": "media",
+    "requirements": {
+      "format": "webp",
+      "minWidth": 960,
+      "minHeight": 720,
+      "aspectRatio": "4:3",
+      "maxBytes": 450000,
+      "requiresVisualReview": true
+    }
+  },
+  {
+    "id": "soba-chef",
+    "output": "assets/jobs/soba-chef.webp",
+    "status": "pending",
+    "prompt": "日本の児童生徒向け上質な職業図鑑。職業：そば職人。働く場所：そば店。作業例：材料確認、麺の準備、調理。道具：調理用具・計量器。精細な写実寄りエディトリアルイラスト、横4:3。安全装備、機器の構造、作業姿勢を正確に。人物を職業や性別で固定化しない。文字、ロゴ、透かしなし。実在人物の肖像ではない。",
+    "priority": 5,
+    "category": "food",
+    "requirements": {
+      "format": "webp",
+      "minWidth": 960,
+      "minHeight": 720,
+      "aspectRatio": "4:3",
+      "maxBytes": 450000,
+      "requiresVisualReview": true
+    }
+  },
+  {
+    "id": "tempura-chef",
+    "output": "assets/jobs/tempura-chef.webp",
+    "status": "pending",
+    "prompt": "日本の児童生徒向け上質な職業図鑑。職業：天ぷら調理担当者。働く場所：飲食店。作業例：仕込み、調理、品質確認。道具：調理器具・温度計。精細な写実寄りエディトリアルイラスト、横4:3。安全装備、機器の構造、作業姿勢を正確に。人物を職業や性別で固定化しない。文字、ロゴ、透かしなし。実在人物の肖像ではない。",
+    "priority": 5,
+    "category": "food",
+    "requirements": {
+      "format": "webp",
+      "minWidth": 960,
+      "minHeight": 720,
+      "aspectRatio": "4:3",
+      "maxBytes": 450000,
+      "requiresVisualReview": true
+    }
+  },
+  {
+    "id": "jam-producer",
+    "output": "assets/jobs/jam-producer.webp",
+    "status": "pending",
+    "prompt": "日本の児童生徒向け上質な職業図鑑。職業：ジャム製造担当者。働く場所：食品工房・工場。作業例：原料確認、加工、包装確認。道具：製造設備・計量器。精細な写実寄りエディトリアルイラスト、横4:3。安全装備、機器の構造、作業姿勢を正確に。人物を職業や性別で固定化しない。文字、ロゴ、透かしなし。実在人物の肖像ではない。",
+    "priority": 5,
+    "category": "food",
+    "requirements": {
+      "format": "webp",
+      "minWidth": 960,
+      "minHeight": 720,
+      "aspectRatio": "4:3",
+      "maxBytes": 450000,
+      "requiresVisualReview": true
+    }
+  },
+  {
+    "id": "soy-sauce-maker",
+    "output": "assets/jobs/soy-sauce-maker.webp",
+    "status": "pending",
+    "prompt": "日本の児童生徒向け上質な職業図鑑。職業：しょうゆ製造担当者。働く場所：醸造施設。作業例：原料確認、発酵工程管理、品質確認。道具：製造設備・記録。精細な写実寄りエディトリアルイラスト、横4:3。安全装備、機器の構造、作業姿勢を正確に。人物を職業や性別で固定化しない。文字、ロゴ、透かしなし。実在人物の肖像ではない。",
+    "priority": 5,
+    "category": "food",
+    "requirements": {
+      "format": "webp",
+      "minWidth": 960,
+      "minHeight": 720,
+      "aspectRatio": "4:3",
+      "maxBytes": 450000,
+      "requiresVisualReview": true
+    }
+  },
+  {
+    "id": "dried-food-maker",
+    "output": "assets/jobs/dried-food-maker.webp",
+    "status": "pending",
+    "prompt": "日本の児童生徒向け上質な職業図鑑。職業：乾燥食品製造担当者。働く場所：食品工場。作業例：原料準備、乾燥管理、検品。道具：乾燥設備・測定器。精細な写実寄りエディトリアルイラスト、横4:3。安全装備、機器の構造、作業姿勢を正確に。人物を職業や性別で固定化しない。文字、ロゴ、透かしなし。実在人物の肖像ではない。",
+    "priority": 5,
+    "category": "food",
+    "requirements": {
+      "format": "webp",
+      "minWidth": 960,
+      "minHeight": 720,
+      "aspectRatio": "4:3",
+      "maxBytes": 450000,
+      "requiresVisualReview": true
+    }
+  },
+  {
+    "id": "frozen-food-worker",
+    "output": "assets/jobs/frozen-food-worker.webp",
+    "status": "pending",
+    "prompt": "日本の児童生徒向け上質な職業図鑑。職業：冷凍食品製造担当者。働く場所：食品工場。作業例：原料確認、製造工程管理、温度確認。道具：冷凍設備・温度記録。精細な写実寄りエディトリアルイラスト、横4:3。安全装備、機器の構造、作業姿勢を正確に。人物を職業や性別で固定化しない。文字、ロゴ、透かしなし。実在人物の肖像ではない。",
+    "priority": 5,
+    "category": "food",
+    "requirements": {
+      "format": "webp",
+      "minWidth": 960,
+      "minHeight": 720,
+      "aspectRatio": "4:3",
+      "maxBytes": 450000,
+      "requiresVisualReview": true
+    }
+  },
+  {
+    "id": "catering-coordinator",
+    "output": "assets/jobs/catering-coordinator.webp",
+    "status": "pending",
+    "prompt": "日本の児童生徒向け上質な職業図鑑。職業：ケータリング運営担当者。働く場所：給食・飲食サービス会社。作業例：注文確認、提供計画、運搬と会場調整。道具：注文資料・運搬設備。精細な写実寄りエディトリアルイラスト、横4:3。安全装備、機器の構造、作業姿勢を正確に。人物を職業や性別で固定化しない。文字、ロゴ、透かしなし。実在人物の肖像ではない。",
+    "priority": 5,
+    "category": "food",
+    "requirements": {
+      "format": "webp",
+      "minWidth": 960,
+      "minHeight": 720,
+      "aspectRatio": "4:3",
+      "maxBytes": 450000,
+      "requiresVisualReview": true
+    }
+  },
+  {
+    "id": "food-labeling",
+    "output": "assets/jobs/food-labeling.webp",
+    "status": "pending",
+    "prompt": "日本の児童生徒向け上質な職業図鑑。職業：食品表示確認担当者。働く場所：食品企業。作業例：原料情報整理、表示案確認、変更管理。道具：原料規格書・表示資料。精細な写実寄りエディトリアルイラスト、横4:3。安全装備、機器の構造、作業姿勢を正確に。人物を職業や性別で固定化しない。文字、ロゴ、透かしなし。実在人物の肖像ではない。",
+    "priority": 5,
+    "category": "food",
+    "requirements": {
+      "format": "webp",
+      "minWidth": 960,
+      "minHeight": 720,
+      "aspectRatio": "4:3",
+      "maxBytes": 450000,
+      "requiresVisualReview": true
+    }
+  },
+  {
+    "id": "food-process-engineer",
+    "output": "assets/jobs/food-process-engineer.webp",
+    "status": "pending",
+    "prompt": "日本の児童生徒向け上質な職業図鑑。職業：食品製造工程設計担当者。働く場所：食品企業・設備会社。作業例：製造条件検討、試験、工程改善。道具：工程資料・試験設備。精細な写実寄りエディトリアルイラスト、横4:3。安全装備、機器の構造、作業姿勢を正確に。人物を職業や性別で固定化しない。文字、ロゴ、透かしなし。実在人物の肖像ではない。",
+    "priority": 5,
+    "category": "food",
+    "requirements": {
+      "format": "webp",
+      "minWidth": 960,
+      "minHeight": 720,
+      "aspectRatio": "4:3",
+      "maxBytes": 450000,
+      "requiresVisualReview": true
+    }
+  },
+  {
+    "id": "food-photographer",
+    "output": "assets/jobs/food-photographer.webp",
+    "status": "pending",
+    "prompt": "日本の児童生徒向け上質な職業図鑑。職業：料理写真撮影担当者。働く場所：スタジオ・飲食施設。作業例：構図検討、撮影、画像確認。道具：カメラ・照明。精細な写実寄りエディトリアルイラスト、横4:3。安全装備、機器の構造、作業姿勢を正確に。人物を職業や性別で固定化しない。文字、ロゴ、透かしなし。実在人物の肖像ではない。",
+    "priority": 5,
+    "category": "food",
+    "requirements": {
+      "format": "webp",
+      "minWidth": 960,
+      "minHeight": 720,
+      "aspectRatio": "4:3",
+      "maxBytes": 450000,
+      "requiresVisualReview": true
+    }
+  },
+  {
+    "id": "tea-grower",
+    "output": "assets/jobs/tea-grower.webp",
+    "status": "pending",
+    "prompt": "日本の児童生徒向け上質な職業図鑑。職業：茶栽培農家。働く場所：茶畑。作業例：栽培管理、生育確認、収穫。道具：栽培用具・管理記録。精細な写実寄りエディトリアルイラスト、横4:3。安全装備、機器の構造、作業姿勢を正確に。人物を職業や性別で固定化しない。文字、ロゴ、透かしなし。実在人物の肖像ではない。",
+    "priority": 5,
+    "category": "nature",
+    "requirements": {
+      "format": "webp",
+      "minWidth": 960,
+      "minHeight": 720,
+      "aspectRatio": "4:3",
+      "maxBytes": 450000,
+      "requiresVisualReview": true
+    }
+  },
+  {
+    "id": "flower-grower",
+    "output": "assets/jobs/flower-grower.webp",
+    "status": "pending",
+    "prompt": "日本の児童生徒向け上質な職業図鑑。職業：花き栽培農家。働く場所：農場・温室。作業例：育苗、環境管理、出荷。道具：栽培設備・記録。精細な写実寄りエディトリアルイラスト、横4:3。安全装備、機器の構造、作業姿勢を正確に。人物を職業や性別で固定化しない。文字、ロゴ、透かしなし。実在人物の肖像ではない。",
+    "priority": 5,
+    "category": "nature",
+    "requirements": {
+      "format": "webp",
+      "minWidth": 960,
+      "minHeight": 720,
+      "aspectRatio": "4:3",
+      "maxBytes": 450000,
+      "requiresVisualReview": true
+    }
+  },
+  {
+    "id": "rice-grower",
+    "output": "assets/jobs/rice-grower.webp",
+    "status": "pending",
+    "prompt": "日本の児童生徒向け上質な職業図鑑。職業：稲作農家。働く場所：水田・農場。作業例：栽培準備、水や生育の管理、収穫。道具：農業機械・栽培記録。精細な写実寄りエディトリアルイラスト、横4:3。安全装備、機器の構造、作業姿勢を正確に。人物を職業や性別で固定化しない。文字、ロゴ、透かしなし。実在人物の肖像ではない。",
+    "priority": 5,
+    "category": "nature",
+    "requirements": {
+      "format": "webp",
+      "minWidth": 960,
+      "minHeight": 720,
+      "aspectRatio": "4:3",
+      "maxBytes": 450000,
+      "requiresVisualReview": true
+    }
+  },
+  {
+    "id": "vegetable-grower",
+    "output": "assets/jobs/vegetable-grower.webp",
+    "status": "pending",
+    "prompt": "日本の児童生徒向け上質な職業図鑑。職業：野菜栽培農家。働く場所：農場・温室。作業例：栽培準備、生育管理、収穫。道具：栽培用具・記録。精細な写実寄りエディトリアルイラスト、横4:3。安全装備、機器の構造、作業姿勢を正確に。人物を職業や性別で固定化しない。文字、ロゴ、透かしなし。実在人物の肖像ではない。",
+    "priority": 5,
+    "category": "nature",
+    "requirements": {
+      "format": "webp",
+      "minWidth": 960,
+      "minHeight": 720,
+      "aspectRatio": "4:3",
+      "maxBytes": 450000,
+      "requiresVisualReview": true
+    }
+  },
+  {
+    "id": "botanical-garden-staff",
+    "output": "assets/jobs/botanical-garden-staff.webp",
+    "status": "pending",
+    "prompt": "日本の児童生徒向け上質な職業図鑑。職業：植物園栽培管理員。働く場所：植物園。作業例：栽培管理、植物記録、展示環境確認。道具：栽培用具・植物台帳。精細な写実寄りエディトリアルイラスト、横4:3。安全装備、機器の構造、作業姿勢を正確に。人物を職業や性別で固定化しない。文字、ロゴ、透かしなし。実在人物の肖像ではない。",
+    "priority": 5,
+    "category": "nature",
+    "requirements": {
+      "format": "webp",
+      "minWidth": 960,
+      "minHeight": 720,
+      "aspectRatio": "4:3",
+      "maxBytes": 450000,
+      "requiresVisualReview": true
+    }
+  },
+  {
+    "id": "arborist",
+    "output": "assets/jobs/arborist.webp",
+    "status": "pending",
+    "prompt": "日本の児童生徒向け上質な職業図鑑。職業：樹木管理技術者。働く場所：公園・道路・庭園。作業例：状態観察、管理計画、作業確認。道具：調査用具・樹木資料。精細な写実寄りエディトリアルイラスト、横4:3。安全装備、機器の構造、作業姿勢を正確に。人物を職業や性別で固定化しない。文字、ロゴ、透かしなし。実在人物の肖像ではない。",
+    "priority": 5,
+    "category": "nature",
+    "requirements": {
+      "format": "webp",
+      "minWidth": 960,
+      "minHeight": 720,
+      "aspectRatio": "4:3",
+      "maxBytes": 450000,
+      "requiresVisualReview": true
+    }
+  },
+  {
+    "id": "river-maintenance",
+    "output": "assets/jobs/river-maintenance.webp",
+    "status": "pending",
+    "prompt": "日本の児童生徒向け上質な職業図鑑。職業：河川維持管理担当者。働く場所：河川管理施設。作業例：巡回、状態記録、管理作業の調整。道具：地図・点検資料。精細な写実寄りエディトリアルイラスト、横4:3。安全装備、機器の構造、作業姿勢を正確に。人物を職業や性別で固定化しない。文字、ロゴ、透かしなし。実在人物の肖像ではない。",
+    "priority": 5,
+    "category": "nature",
+    "requirements": {
+      "format": "webp",
+      "minWidth": 960,
+      "minHeight": 720,
+      "aspectRatio": "4:3",
+      "maxBytes": 450000,
+      "requiresVisualReview": true
+    }
+  },
+  {
+    "id": "coastal-conservation",
+    "output": "assets/jobs/coastal-conservation.webp",
+    "status": "pending",
+    "prompt": "日本の児童生徒向け上質な職業図鑑。職業：海岸環境保全担当者。働く場所：海岸・調査組織。作業例：現地調査、保全計画、活動調整。道具：地図・観察資料。精細な写実寄りエディトリアルイラスト、横4:3。安全装備、機器の構造、作業姿勢を正確に。人物を職業や性別で固定化しない。文字、ロゴ、透かしなし。実在人物の肖像ではない。",
+    "priority": 5,
+    "category": "nature",
+    "requirements": {
+      "format": "webp",
+      "minWidth": 960,
+      "minHeight": 720,
+      "aspectRatio": "4:3",
+      "maxBytes": 450000,
+      "requiresVisualReview": true
+    }
+  },
+  {
+    "id": "environmental-education",
+    "output": "assets/jobs/environmental-education.webp",
+    "status": "pending",
+    "prompt": "日本の児童生徒向け上質な職業図鑑。職業：環境学習指導担当者。働く場所：環境学習施設。作業例：教材準備、活動支援、振り返り。道具：観察教材・資料。精細な写実寄りエディトリアルイラスト、横4:3。安全装備、機器の構造、作業姿勢を正確に。人物を職業や性別で固定化しない。文字、ロゴ、透かしなし。実在人物の肖像ではない。",
+    "priority": 5,
+    "category": "nature",
+    "requirements": {
+      "format": "webp",
+      "minWidth": 960,
+      "minHeight": 720,
+      "aspectRatio": "4:3",
+      "maxBytes": 450000,
+      "requiresVisualReview": true
+    }
+  },
+  {
+    "id": "compost-facility",
+    "output": "assets/jobs/compost-facility.webp",
+    "status": "pending",
+    "prompt": "日本の児童生徒向け上質な職業図鑑。職業：堆肥化施設運営担当者。働く場所：資源化施設。作業例：原料確認、工程監視、品質確認。道具：管理設備・測定記録。精細な写実寄りエディトリアルイラスト、横4:3。安全装備、機器の構造、作業姿勢を正確に。人物を職業や性別で固定化しない。文字、ロゴ、透かしなし。実在人物の肖像ではない。",
+    "priority": 5,
+    "category": "nature",
+    "requirements": {
+      "format": "webp",
+      "minWidth": 960,
+      "minHeight": 720,
+      "aspectRatio": "4:3",
+      "maxBytes": 450000,
+      "requiresVisualReview": true
+    }
+  },
+  {
+    "id": "pet-sitter",
+    "output": "assets/jobs/pet-sitter.webp",
+    "status": "pending",
+    "prompt": "日本の児童生徒向け上質な職業図鑑。職業：ペットシッター。働く場所：利用者宅など。作業例：依頼内容確認、給餌や世話、状態報告。道具：飼育用具・記録。精細な写実寄りエディトリアルイラスト、横4:3。安全装備、機器の構造、作業姿勢を正確に。人物を職業や性別で固定化しない。文字、ロゴ、透かしなし。実在人物の肖像ではない。",
+    "priority": 5,
+    "category": "animals",
+    "requirements": {
+      "format": "webp",
+      "minWidth": 960,
+      "minHeight": 720,
+      "aspectRatio": "4:3",
+      "maxBytes": 450000,
+      "requiresVisualReview": true
+    }
+  },
+  {
+    "id": "pet-hotel-staff",
+    "output": "assets/jobs/pet-hotel-staff.webp",
+    "status": "pending",
+    "prompt": "日本の児童生徒向け上質な職業図鑑。職業：ペットホテル飼育担当者。働く場所：ペットホテル。作業例：受入れ確認、飼育管理、飼い主への報告。道具：飼育設備・記録。精細な写実寄りエディトリアルイラスト、横4:3。安全装備、機器の構造、作業姿勢を正確に。人物を職業や性別で固定化しない。文字、ロゴ、透かしなし。実在人物の肖像ではない。",
+    "priority": 5,
+    "category": "animals",
+    "requirements": {
+      "format": "webp",
+      "minWidth": 960,
+      "minHeight": 720,
+      "aspectRatio": "4:3",
+      "maxBytes": 450000,
+      "requiresVisualReview": true
+    }
+  },
+  {
+    "id": "dog-activity-coach",
+    "output": "assets/jobs/dog-activity-coach.webp",
+    "status": "pending",
+    "prompt": "日本の児童生徒向け上質な職業図鑑。職業：犬の運動支援担当者。働く場所：犬の活動施設。作業例：活動準備、状態観察、飼い主との連携。道具：運動用具・記録。精細な写実寄りエディトリアルイラスト、横4:3。安全装備、機器の構造、作業姿勢を正確に。人物を職業や性別で固定化しない。文字、ロゴ、透かしなし。実在人物の肖像ではない。",
+    "priority": 5,
+    "category": "animals",
+    "requirements": {
+      "format": "webp",
+      "minWidth": 960,
+      "minHeight": 720,
+      "aspectRatio": "4:3",
+      "maxBytes": 450000,
+      "requiresVisualReview": true
+    }
+  },
+  {
+    "id": "horse-breeding-staff",
+    "output": "assets/jobs/horse-breeding-staff.webp",
+    "status": "pending",
+    "prompt": "日本の児童生徒向け上質な職業図鑑。職業：馬の生産牧場作業員。働く場所：生産牧場。作業例：給餌、健康観察、飼育施設管理。道具：飼育用具・記録。精細な写実寄りエディトリアルイラスト、横4:3。安全装備、機器の構造、作業姿勢を正確に。人物を職業や性別で固定化しない。文字、ロゴ、透かしなし。実在人物の肖像ではない。",
+    "priority": 5,
+    "category": "animals",
+    "requirements": {
+      "format": "webp",
+      "minWidth": 960,
+      "minHeight": 720,
+      "aspectRatio": "4:3",
+      "maxBytes": 450000,
+      "requiresVisualReview": true
+    }
+  },
+  {
+    "id": "zoo-educator",
+    "output": "assets/jobs/zoo-educator.webp",
+    "status": "pending",
+    "prompt": "日本の児童生徒向け上質な職業図鑑。職業：動物園教育普及担当者。働く場所：動物園。作業例：教材作成、解説、活動運営。道具：動物資料・教材。精細な写実寄りエディトリアルイラスト、横4:3。安全装備、機器の構造、作業姿勢を正確に。人物を職業や性別で固定化しない。文字、ロゴ、透かしなし。実在人物の肖像ではない。",
+    "priority": 5,
+    "category": "animals",
+    "requirements": {
+      "format": "webp",
+      "minWidth": 960,
+      "minHeight": 720,
+      "aspectRatio": "4:3",
+      "maxBytes": 450000,
+      "requiresVisualReview": true
+    }
+  },
+  {
+    "id": "aquarium-educator",
+    "output": "assets/jobs/aquarium-educator.webp",
+    "status": "pending",
+    "prompt": "日本の児童生徒向け上質な職業図鑑。職業：水族館解説担当者。働く場所：水族館。作業例：資料準備、展示解説、質問対応。道具：展示資料・観察教材。精細な写実寄りエディトリアルイラスト、横4:3。安全装備、機器の構造、作業姿勢を正確に。人物を職業や性別で固定化しない。文字、ロゴ、透かしなし。実在人物の肖像ではない。",
+    "priority": 5,
+    "category": "animals",
+    "requirements": {
+      "format": "webp",
+      "minWidth": 960,
+      "minHeight": 720,
+      "aspectRatio": "4:3",
+      "maxBytes": 450000,
+      "requiresVisualReview": true
+    }
+  },
+  {
+    "id": "animal-breeding-research",
+    "output": "assets/jobs/animal-breeding-research.webp",
+    "status": "pending",
+    "prompt": "日本の児童生徒向け上質な職業図鑑。職業：家畜育種研究担当者。働く場所：研究施設・牧場。作業例：資料整理、観察データ分析、研究報告。道具：飼育記録・分析資料。精細な写実寄りエディトリアルイラスト、横4:3。安全装備、機器の構造、作業姿勢を正確に。人物を職業や性別で固定化しない。文字、ロゴ、透かしなし。実在人物の肖像ではない。",
+    "priority": 5,
+    "category": "animals",
+    "requirements": {
+      "format": "webp",
+      "minWidth": 960,
+      "minHeight": 720,
+      "aspectRatio": "4:3",
+      "maxBytes": 450000,
+      "requiresVisualReview": true
+    }
+  },
+  {
+    "id": "silkworm-farmer",
+    "output": "assets/jobs/silkworm-farmer.webp",
+    "status": "pending",
+    "prompt": "日本の児童生徒向け上質な職業図鑑。職業：養蚕農家。働く場所：養蚕施設。作業例：飼育準備、生育観察、繭の収穫。道具：飼育用具・記録。精細な写実寄りエディトリアルイラスト、横4:3。安全装備、機器の構造、作業姿勢を正確に。人物を職業や性別で固定化しない。文字、ロゴ、透かしなし。実在人物の肖像ではない。",
+    "priority": 5,
+    "category": "animals",
+    "requirements": {
+      "format": "webp",
+      "minWidth": 960,
+      "minHeight": 720,
+      "aspectRatio": "4:3",
+      "maxBytes": 450000,
+      "requiresVisualReview": true
+    }
+  },
+  {
+    "id": "bird-survey",
+    "output": "assets/jobs/bird-survey.webp",
+    "status": "pending",
+    "prompt": "日本の児童生徒向け上質な職業図鑑。職業：鳥類調査担当者。働く場所：調査機関・野外。作業例：野外観察、記録、調査結果整理。道具：双眼鏡・記録用具。精細な写実寄りエディトリアルイラスト、横4:3。安全装備、機器の構造、作業姿勢を正確に。人物を職業や性別で固定化しない。文字、ロゴ、透かしなし。実在人物の肖像ではない。",
+    "priority": 5,
+    "category": "animals",
+    "requirements": {
+      "format": "webp",
+      "minWidth": 960,
+      "minHeight": 720,
+      "aspectRatio": "4:3",
+      "maxBytes": 450000,
+      "requiresVisualReview": true
+    }
+  },
+  {
+    "id": "insect-breeding-staff",
+    "output": "assets/jobs/insect-breeding-staff.webp",
+    "status": "pending",
+    "prompt": "日本の児童生徒向け上質な職業図鑑。職業：昆虫飼育施設担当者。働く場所：昆虫施設・研究施設。作業例：餌や環境管理、観察、記録。道具：飼育容器・環境測定器。精細な写実寄りエディトリアルイラスト、横4:3。安全装備、機器の構造、作業姿勢を正確に。人物を職業や性別で固定化しない。文字、ロゴ、透かしなし。実在人物の肖像ではない。",
+    "priority": 5,
+    "category": "animals",
+    "requirements": {
+      "format": "webp",
+      "minWidth": 960,
+      "minHeight": 720,
+      "aspectRatio": "4:3",
+      "maxBytes": 450000,
+      "requiresVisualReview": true
+    }
+  },
+  {
+    "id": "steel-frame-worker",
+    "output": "assets/jobs/steel-frame-worker.webp",
+    "status": "pending",
+    "prompt": "日本の児童生徒向け上質な職業図鑑。職業：鉄骨組立作業員。働く場所：建設現場。作業例：部材確認、組立て、検査。道具：鉄骨部材・保護具。精細な写実寄りエディトリアルイラスト、横4:3。安全装備、機器の構造、作業姿勢を正確に。人物を職業や性別で固定化しない。文字、ロゴ、透かしなし。実在人物の肖像ではない。",
+    "priority": 5,
+    "category": "architecture",
+    "requirements": {
+      "format": "webp",
+      "minWidth": 960,
+      "minHeight": 720,
+      "aspectRatio": "4:3",
+      "maxBytes": 450000,
+      "requiresVisualReview": true
+    }
+  },
+  {
+    "id": "scaffolder",
+    "output": "assets/jobs/scaffolder.webp",
+    "status": "pending",
+    "prompt": "日本の児童生徒向け上質な職業図鑑。職業：足場組立作業員。働く場所：建設現場。作業例：部材確認、組立て、点検。道具：足場部材・保護具。精細な写実寄りエディトリアルイラスト、横4:3。安全装備、機器の構造、作業姿勢を正確に。人物を職業や性別で固定化しない。文字、ロゴ、透かしなし。実在人物の肖像ではない。",
+    "priority": 5,
+    "category": "architecture",
+    "requirements": {
+      "format": "webp",
+      "minWidth": 960,
+      "minHeight": 720,
+      "aspectRatio": "4:3",
+      "maxBytes": 450000,
+      "requiresVisualReview": true
+    }
+  },
+  {
+    "id": "concrete-worker",
+    "output": "assets/jobs/concrete-worker.webp",
+    "status": "pending",
+    "prompt": "日本の児童生徒向け上質な職業図鑑。職業：コンクリート工事作業員。働く場所：建設現場。作業例：施工準備、打設などの作業、状態確認。道具：施工機器・保護具。精細な写実寄りエディトリアルイラスト、横4:3。安全装備、機器の構造、作業姿勢を正確に。人物を職業や性別で固定化しない。文字、ロゴ、透かしなし。実在人物の肖像ではない。",
+    "priority": 5,
+    "category": "architecture",
+    "requirements": {
+      "format": "webp",
+      "minWidth": 960,
+      "minHeight": 720,
+      "aspectRatio": "4:3",
+      "maxBytes": 450000,
+      "requiresVisualReview": true
+    }
+  },
+  {
+    "id": "demolition-worker",
+    "output": "assets/jobs/demolition-worker.webp",
+    "status": "pending",
+    "prompt": "日本の児童生徒向け上質な職業図鑑。職業：解体工事作業員。働く場所：解体現場。作業例：現場確認、解体作業、資材分別。道具：作業機器・保護具。精細な写実寄りエディトリアルイラスト、横4:3。安全装備、機器の構造、作業姿勢を正確に。人物を職業や性別で固定化しない。文字、ロゴ、透かしなし。実在人物の肖像ではない。",
+    "priority": 5,
+    "category": "architecture",
+    "requirements": {
+      "format": "webp",
+      "minWidth": 960,
+      "minHeight": 720,
+      "aspectRatio": "4:3",
+      "maxBytes": 450000,
+      "requiresVisualReview": true
+    }
+  },
+  {
+    "id": "wallpaper-installer",
+    "output": "assets/jobs/wallpaper-installer.webp",
+    "status": "pending",
+    "prompt": "日本の児童生徒向け上質な職業図鑑。職業：内装仕上げ作業員。働く場所：建築現場。作業例：下地確認、材料施工、仕上がり確認。道具：内装材・加工用具。精細な写実寄りエディトリアルイラスト、横4:3。安全装備、機器の構造、作業姿勢を正確に。人物を職業や性別で固定化しない。文字、ロゴ、透かしなし。実在人物の肖像ではない。",
+    "priority": 5,
+    "category": "architecture",
+    "requirements": {
+      "format": "webp",
+      "minWidth": 960,
+      "minHeight": 720,
+      "aspectRatio": "4:3",
+      "maxBytes": 450000,
+      "requiresVisualReview": true
+    }
+  },
+  {
+    "id": "window-installer",
+    "output": "assets/jobs/window-installer.webp",
+    "status": "pending",
+    "prompt": "日本の児童生徒向け上質な職業図鑑。職業：建具取付作業員。働く場所：建築現場。作業例：寸法確認、取付け、動作確認。道具：建具・取付工具。精細な写実寄りエディトリアルイラスト、横4:3。安全装備、機器の構造、作業姿勢を正確に。人物を職業や性別で固定化しない。文字、ロゴ、透かしなし。実在人物の肖像ではない。",
+    "priority": 5,
+    "category": "architecture",
+    "requirements": {
+      "format": "webp",
+      "minWidth": 960,
+      "minHeight": 720,
+      "aspectRatio": "4:3",
+      "maxBytes": 450000,
+      "requiresVisualReview": true
+    }
+  },
+  {
+    "id": "waterproofing-worker",
+    "output": "assets/jobs/waterproofing-worker.webp",
+    "status": "pending",
+    "prompt": "日本の児童生徒向け上質な職業図鑑。職業：防水工事作業員。働く場所：建設現場。作業例：下地確認、防水施工、検査。道具：防水材・施工用具。精細な写実寄りエディトリアルイラスト、横4:3。安全装備、機器の構造、作業姿勢を正確に。人物を職業や性別で固定化しない。文字、ロゴ、透かしなし。実在人物の肖像ではない。",
+    "priority": 5,
+    "category": "architecture",
+    "requirements": {
+      "format": "webp",
+      "minWidth": 960,
+      "minHeight": 720,
+      "aspectRatio": "4:3",
+      "maxBytes": 450000,
+      "requiresVisualReview": true
+    }
+  },
+  {
+    "id": "geotechnical-engineer",
+    "output": "assets/jobs/geotechnical-engineer.webp",
+    "status": "pending",
+    "prompt": "日本の児童生徒向け上質な職業図鑑。職業：地盤設計技術者。働く場所：設計会社。作業例：調査資料確認、設計検討、報告。道具：地盤資料・解析ソフト。精細な写実寄りエディトリアルイラスト、横4:3。安全装備、機器の構造、作業姿勢を正確に。人物を職業や性別で固定化しない。文字、ロゴ、透かしなし。実在人物の肖像ではない。",
+    "priority": 5,
+    "category": "architecture",
+    "requirements": {
+      "format": "webp",
+      "minWidth": 960,
+      "minHeight": 720,
+      "aspectRatio": "4:3",
+      "maxBytes": 450000,
+      "requiresVisualReview": true
+    }
+  },
+  {
+    "id": "dam-management",
+    "output": "assets/jobs/dam-management.webp",
+    "status": "pending",
+    "prompt": "日本の児童生徒向け上質な職業図鑑。職業：ダム管理担当者。働く場所：ダム管理施設。作業例：施設点検、水位等の監視、情報連携。道具：監視システム・点検記録。精細な写実寄りエディトリアルイラスト、横4:3。安全装備、機器の構造、作業姿勢を正確に。人物を職業や性別で固定化しない。文字、ロゴ、透かしなし。実在人物の肖像ではない。",
+    "priority": 5,
+    "category": "architecture",
+    "requirements": {
+      "format": "webp",
+      "minWidth": 960,
+      "minHeight": 720,
+      "aspectRatio": "4:3",
+      "maxBytes": 450000,
+      "requiresVisualReview": true
+    }
+  },
+  {
+    "id": "architectural-acoustics",
+    "output": "assets/jobs/architectural-acoustics.webp",
+    "status": "pending",
+    "prompt": "日本の児童生徒向け上質な職業図鑑。職業：建築音響設計担当者。働く場所：設計会社・研究施設。作業例：利用条件整理、設計検討、測定。道具：音響測定器・図面。精細な写実寄りエディトリアルイラスト、横4:3。安全装備、機器の構造、作業姿勢を正確に。人物を職業や性別で固定化しない。文字、ロゴ、透かしなし。実在人物の肖像ではない。",
+    "priority": 5,
+    "category": "architecture",
+    "requirements": {
+      "format": "webp",
+      "minWidth": 960,
+      "minHeight": 720,
+      "aspectRatio": "4:3",
+      "maxBytes": 450000,
+      "requiresVisualReview": true
+    }
+  },
+  {
+    "id": "tool-grinder",
+    "output": "assets/jobs/tool-grinder.webp",
+    "status": "pending",
+    "prompt": "日本の児童生徒向け上質な職業図鑑。職業：切削工具研削担当者。働く場所：工具工場。作業例：工具確認、研削、寸法検査。道具：研削機・測定器。精細な写実寄りエディトリアルイラスト、横4:3。安全装備、機器の構造、作業姿勢を正確に。人物を職業や性別で固定化しない。文字、ロゴ、透かしなし。実在人物の肖像ではない。",
+    "priority": 5,
+    "category": "making",
+    "requirements": {
+      "format": "webp",
+      "minWidth": 960,
+      "minHeight": 720,
+      "aspectRatio": "4:3",
+      "maxBytes": 450000,
+      "requiresVisualReview": true
+    }
+  },
+  {
+    "id": "heat-treatment-worker",
+    "output": "assets/jobs/heat-treatment-worker.webp",
+    "status": "pending",
+    "prompt": "日本の児童生徒向け上質な職業図鑑。職業：金属熱処理作業員。働く場所：金属加工工場。作業例：材料確認、設備運転、品質確認。道具：熱処理設備・測定器。精細な写実寄りエディトリアルイラスト、横4:3。安全装備、機器の構造、作業姿勢を正確に。人物を職業や性別で固定化しない。文字、ロゴ、透かしなし。実在人物の肖像ではない。",
+    "priority": 5,
+    "category": "making",
+    "requirements": {
+      "format": "webp",
+      "minWidth": 960,
+      "minHeight": 720,
+      "aspectRatio": "4:3",
+      "maxBytes": 450000,
+      "requiresVisualReview": true
+    }
+  },
+  {
+    "id": "surface-treatment-tech",
+    "output": "assets/jobs/surface-treatment-tech.webp",
+    "status": "pending",
+    "prompt": "日本の児童生徒向け上質な職業図鑑。職業：表面処理技術者。働く場所：製造企業。作業例：条件検討、工程確認、性能評価。道具：処理設備・試験機器。精細な写実寄りエディトリアルイラスト、横4:3。安全装備、機器の構造、作業姿勢を正確に。人物を職業や性別で固定化しない。文字、ロゴ、透かしなし。実在人物の肖像ではない。",
+    "priority": 5,
+    "category": "making",
+    "requirements": {
+      "format": "webp",
+      "minWidth": 960,
+      "minHeight": 720,
+      "aspectRatio": "4:3",
+      "maxBytes": 450000,
+      "requiresVisualReview": true
+    }
+  },
+  {
+    "id": "rubber-product-worker",
+    "output": "assets/jobs/rubber-product-worker.webp",
+    "status": "pending",
+    "prompt": "日本の児童生徒向け上質な職業図鑑。職業：ゴム製品製造作業員。働く場所：製造工場。作業例：材料確認、成形工程、検査。道具：成形設備・測定器。精細な写実寄りエディトリアルイラスト、横4:3。安全装備、機器の構造、作業姿勢を正確に。人物を職業や性別で固定化しない。文字、ロゴ、透かしなし。実在人物の肖像ではない。",
+    "priority": 5,
+    "category": "making",
+    "requirements": {
+      "format": "webp",
+      "minWidth": 960,
+      "minHeight": 720,
+      "aspectRatio": "4:3",
+      "maxBytes": 450000,
+      "requiresVisualReview": true
+    }
+  },
+  {
+    "id": "glass-product-worker",
+    "output": "assets/jobs/glass-product-worker.webp",
+    "status": "pending",
+    "prompt": "日本の児童生徒向け上質な職業図鑑。職業：ガラス製品製造作業員。働く場所：製造工場。作業例：工程準備、成形管理、検品。道具：製造設備・保護具。精細な写実寄りエディトリアルイラスト、横4:3。安全装備、機器の構造、作業姿勢を正確に。人物を職業や性別で固定化しない。文字、ロゴ、透かしなし。実在人物の肖像ではない。",
+    "priority": 5,
+    "category": "making",
+    "requirements": {
+      "format": "webp",
+      "minWidth": 960,
+      "minHeight": 720,
+      "aspectRatio": "4:3",
+      "maxBytes": 450000,
+      "requiresVisualReview": true
+    }
+  },
+  {
+    "id": "assembly-line-worker",
+    "output": "assets/jobs/assembly-line-worker.webp",
+    "status": "pending",
+    "prompt": "日本の児童生徒向け上質な職業図鑑。職業：機器組立作業員。働く場所：製造工場。作業例：部品確認、組立て、検査。道具：組立工具・確認資料。精細な写実寄りエディトリアルイラスト、横4:3。安全装備、機器の構造、作業姿勢を正確に。人物を職業や性別で固定化しない。文字、ロゴ、透かしなし。実在人物の肖像ではない。",
+    "priority": 5,
+    "category": "making",
+    "requirements": {
+      "format": "webp",
+      "minWidth": 960,
+      "minHeight": 720,
+      "aspectRatio": "4:3",
+      "maxBytes": 450000,
+      "requiresVisualReview": true
+    }
+  },
+  {
+    "id": "packaging-machine",
+    "output": "assets/jobs/packaging-machine.webp",
+    "status": "pending",
+    "prompt": "日本の児童生徒向け上質な職業図鑑。職業：包装機械運転担当者。働く場所：工場・物流施設。作業例：包装材確認、機械運転、検品。道具：包装機・点検記録。精細な写実寄りエディトリアルイラスト、横4:3。安全装備、機器の構造、作業姿勢を正確に。人物を職業や性別で固定化しない。文字、ロゴ、透かしなし。実在人物の肖像ではない。",
+    "priority": 5,
+    "category": "making",
+    "requirements": {
+      "format": "webp",
+      "minWidth": 960,
+      "minHeight": 720,
+      "aspectRatio": "4:3",
+      "maxBytes": 450000,
+      "requiresVisualReview": true
+    }
+  },
+  {
+    "id": "piano-tuner",
+    "output": "assets/jobs/piano-tuner.webp",
+    "status": "pending",
+    "prompt": "日本の児童生徒向け上質な職業図鑑。職業：ピアノ調律師。働く場所：楽器店・利用施設。作業例：状態確認、調律や調整、音の確認。道具：調律工具・測定用具。精細な写実寄りエディトリアルイラスト、横4:3。安全装備、機器の構造、作業姿勢を正確に。人物を職業や性別で固定化しない。文字、ロゴ、透かしなし。実在人物の肖像ではない。",
+    "priority": 5,
+    "category": "making",
+    "requirements": {
+      "format": "webp",
+      "minWidth": 960,
+      "minHeight": 720,
+      "aspectRatio": "4:3",
+      "maxBytes": 450000,
+      "requiresVisualReview": true
+    }
+  },
+  {
+    "id": "machine-control-designer",
+    "output": "assets/jobs/machine-control-designer.webp",
+    "status": "pending",
+    "prompt": "日本の児童生徒向け上質な職業図鑑。職業：機械制御設計技術者。働く場所：製造企業。作業例：条件整理、制御設計、試験。道具：制御設計ツール・試験機器。精細な写実寄りエディトリアルイラスト、横4:3。安全装備、機器の構造、作業姿勢を正確に。人物を職業や性別で固定化しない。文字、ロゴ、透かしなし。実在人物の肖像ではない。",
+    "priority": 5,
+    "category": "making",
+    "requirements": {
+      "format": "webp",
+      "minWidth": 960,
+      "minHeight": 720,
+      "aspectRatio": "4:3",
+      "maxBytes": 450000,
+      "requiresVisualReview": true
+    }
+  },
+  {
+    "id": "metrology-technician",
+    "output": "assets/jobs/metrology-technician.webp",
+    "status": "pending",
+    "prompt": "日本の児童生徒向け上質な職業図鑑。職業：計測器校正担当者。働く場所：校正施設・工場。作業例：基準器確認、測定、記録。道具：基準器・測定記録。精細な写実寄りエディトリアルイラスト、横4:3。安全装備、機器の構造、作業姿勢を正確に。人物を職業や性別で固定化しない。文字、ロゴ、透かしなし。実在人物の肖像ではない。",
+    "priority": 5,
+    "category": "making",
+    "requirements": {
+      "format": "webp",
+      "minWidth": 960,
+      "minHeight": 720,
+      "aspectRatio": "4:3",
+      "maxBytes": 450000,
+      "requiresVisualReview": true
+    }
+  },
+  {
+    "id": "tugboat-crew",
+    "output": "assets/jobs/tugboat-crew.webp",
+    "status": "pending",
+    "prompt": "日本の児童生徒向け上質な職業図鑑。職業：タグボート乗組員。働く場所：港・船舶。作業例：船の準備、運航支援、連絡確認。道具：航海機器・救命用具。精細な写実寄りエディトリアルイラスト、横4:3。安全装備、機器の構造、作業姿勢を正確に。人物を職業や性別で固定化しない。文字、ロゴ、透かしなし。実在人物の肖像ではない。",
+    "priority": 5,
+    "category": "transport",
+    "requirements": {
+      "format": "webp",
+      "minWidth": 960,
+      "minHeight": 720,
+      "aspectRatio": "4:3",
+      "maxBytes": 450000,
+      "requiresVisualReview": true
+    }
+  },
+  {
+    "id": "marine-pilot",
+    "output": "assets/jobs/marine-pilot.webp",
+    "status": "pending",
+    "prompt": "日本の児童生徒向け上質な職業図鑑。職業：水先人。働く場所：港湾・船舶。作業例：航行条件確認、操船の助言、船員との連携。道具：海図・航海情報。精細な写実寄りエディトリアルイラスト、横4:3。安全装備、機器の構造、作業姿勢を正確に。人物を職業や性別で固定化しない。文字、ロゴ、透かしなし。実在人物の肖像ではない。",
+    "priority": 5,
+    "category": "transport",
+    "requirements": {
+      "format": "webp",
+      "minWidth": 960,
+      "minHeight": 720,
+      "aspectRatio": "4:3",
+      "maxBytes": 450000,
+      "requiresVisualReview": true
+    }
+  },
+  {
+    "id": "ferry-staff",
+    "output": "assets/jobs/ferry-staff.webp",
+    "status": "pending",
+    "prompt": "日本の児童生徒向け上質な職業図鑑。職業：フェリー旅客案内担当者。働く場所：港・フェリー。作業例：乗船案内、情報提供、安全連携。道具：案内資料・通信機器。精細な写実寄りエディトリアルイラスト、横4:3。安全装備、機器の構造、作業姿勢を正確に。人物を職業や性別で固定化しない。文字、ロゴ、透かしなし。実在人物の肖像ではない。",
+    "priority": 5,
+    "category": "transport",
+    "requirements": {
+      "format": "webp",
+      "minWidth": 960,
+      "minHeight": 720,
+      "aspectRatio": "4:3",
+      "maxBytes": 450000,
+      "requiresVisualReview": true
+    }
+  },
+  {
+    "id": "ship-dispatch",
+    "output": "assets/jobs/ship-dispatch.webp",
+    "status": "pending",
+    "prompt": "日本の児童生徒向け上質な職業図鑑。職業：船舶運航管理担当者。働く場所：海運会社。作業例：運航計画、情報確認、連絡調整。道具：運航資料・通信システム。精細な写実寄りエディトリアルイラスト、横4:3。安全装備、機器の構造、作業姿勢を正確に。人物を職業や性別で固定化しない。文字、ロゴ、透かしなし。実在人物の肖像ではない。",
+    "priority": 5,
+    "category": "transport",
+    "requirements": {
+      "format": "webp",
+      "minWidth": 960,
+      "minHeight": 720,
+      "aspectRatio": "4:3",
+      "maxBytes": 450000,
+      "requiresVisualReview": true
+    }
+  },
+  {
+    "id": "cargo-inspection",
+    "output": "assets/jobs/cargo-inspection.webp",
+    "status": "pending",
+    "prompt": "日本の児童生徒向け上質な職業図鑑。職業：貨物検品担当者。働く場所：倉庫・物流施設。作業例：数量確認、外観確認、記録。道具：検品端末・計量器。精細な写実寄りエディトリアルイラスト、横4:3。安全装備、機器の構造、作業姿勢を正確に。人物を職業や性別で固定化しない。文字、ロゴ、透かしなし。実在人物の肖像ではない。",
+    "priority": 5,
+    "category": "transport",
+    "requirements": {
+      "format": "webp",
+      "minWidth": 960,
+      "minHeight": 720,
+      "aspectRatio": "4:3",
+      "maxBytes": 450000,
+      "requiresVisualReview": true
+    }
+  },
+  {
+    "id": "dispatch-truck",
+    "output": "assets/jobs/dispatch-truck.webp",
+    "status": "pending",
+    "prompt": "日本の児童生徒向け上質な職業図鑑。職業：トラック配車担当者。働く場所：運送会社。作業例：配送条件確認、配車計画、運行連絡。道具：配車システム・地図。精細な写実寄りエディトリアルイラスト、横4:3。安全装備、機器の構造、作業姿勢を正確に。人物を職業や性別で固定化しない。文字、ロゴ、透かしなし。実在人物の肖像ではない。",
+    "priority": 5,
+    "category": "transport",
+    "requirements": {
+      "format": "webp",
+      "minWidth": 960,
+      "minHeight": 720,
+      "aspectRatio": "4:3",
+      "maxBytes": 450000,
+      "requiresVisualReview": true
+    }
+  },
+  {
+    "id": "bus-dispatch",
+    "output": "assets/jobs/bus-dispatch.webp",
+    "status": "pending",
+    "prompt": "日本の児童生徒向け上質な職業図鑑。職業：バス運行管理担当者。働く場所：バス営業所。作業例：運行状況確認、乗務員との連携、調整。道具：運行記録・通信設備。精細な写実寄りエディトリアルイラスト、横4:3。安全装備、機器の構造、作業姿勢を正確に。人物を職業や性別で固定化しない。文字、ロゴ、透かしなし。実在人物の肖像ではない。",
+    "priority": 5,
+    "category": "transport",
+    "requirements": {
+      "format": "webp",
+      "minWidth": 960,
+      "minHeight": 720,
+      "aspectRatio": "4:3",
+      "maxBytes": 450000,
+      "requiresVisualReview": true
+    }
+  },
+  {
+    "id": "railway-ticket-planner",
+    "output": "assets/jobs/railway-ticket-planner.webp",
+    "status": "pending",
+    "prompt": "日本の児童生徒向け上質な職業図鑑。職業：鉄道旅客サービス企画担当者。働く場所：鉄道会社。作業例：利用状況調査、企画、改善確認。道具：利用データ・案内資料。精細な写実寄りエディトリアルイラスト、横4:3。安全装備、機器の構造、作業姿勢を正確に。人物を職業や性別で固定化しない。文字、ロゴ、透かしなし。実在人物の肖像ではない。",
+    "priority": 5,
+    "category": "transport",
+    "requirements": {
+      "format": "webp",
+      "minWidth": 960,
+      "minHeight": 720,
+      "aspectRatio": "4:3",
+      "maxBytes": 450000,
+      "requiresVisualReview": true
+    }
+  },
+  {
+    "id": "airport-baggage",
+    "output": "assets/jobs/airport-baggage.webp",
+    "status": "pending",
+    "prompt": "日本の児童生徒向け上質な職業図鑑。職業：空港手荷物取扱担当者。働く場所：空港。作業例：荷物確認、仕分け、搬送。道具：搬送設備・管理端末。精細な写実寄りエディトリアルイラスト、横4:3。安全装備、機器の構造、作業姿勢を正確に。人物を職業や性別で固定化しない。文字、ロゴ、透かしなし。実在人物の肖像ではない。",
+    "priority": 5,
+    "category": "transport",
+    "requirements": {
+      "format": "webp",
+      "minWidth": 960,
+      "minHeight": 720,
+      "aspectRatio": "4:3",
+      "maxBytes": 450000,
+      "requiresVisualReview": true
+    }
+  },
+  {
+    "id": "postal-sorting",
+    "output": "assets/jobs/postal-sorting.webp",
+    "status": "pending",
+    "prompt": "日本の児童生徒向け上質な職業図鑑。職業：郵便物区分担当者。働く場所：郵便施設。作業例：区分確認、仕分け、発送準備。道具：区分機・管理端末。精細な写実寄りエディトリアルイラスト、横4:3。安全装備、機器の構造、作業姿勢を正確に。人物を職業や性別で固定化しない。文字、ロゴ、透かしなし。実在人物の肖像ではない。",
+    "priority": 5,
+    "category": "transport",
+    "requirements": {
+      "format": "webp",
+      "minWidth": 960,
+      "minHeight": 720,
+      "aspectRatio": "4:3",
+      "maxBytes": 450000,
+      "requiresVisualReview": true
+    }
+  },
+  {
+    "id": "fire-dispatch-training",
+    "output": "assets/jobs/fire-dispatch-training.webp",
+    "status": "pending",
+    "prompt": "日本の児童生徒向け上質な職業図鑑。職業：消防訓練企画担当者。働く場所：消防機関・訓練施設。作業例：訓練計画、準備、振り返り。道具：訓練資料・記録。精細な写実寄りエディトリアルイラスト、横4:3。安全装備、機器の構造、作業姿勢を正確に。人物を職業や性別で固定化しない。文字、ロゴ、透かしなし。実在人物の肖像ではない。",
+    "priority": 5,
+    "category": "safety",
+    "requirements": {
+      "format": "webp",
+      "minWidth": 960,
+      "minHeight": 720,
+      "aspectRatio": "4:3",
+      "maxBytes": 450000,
+      "requiresVisualReview": true
+    }
+  },
+  {
+    "id": "rescue-equipment-maintenance",
+    "output": "assets/jobs/rescue-equipment-maintenance.webp",
+    "status": "pending",
+    "prompt": "日本の児童生徒向け上質な職業図鑑。職業：救助資器材管理担当者。働く場所：救助機関・施設。作業例：資器材点検、記録、補充調整。道具：点検表・保護具。精細な写実寄りエディトリアルイラスト、横4:3。安全装備、機器の構造、作業姿勢を正確に。人物を職業や性別で固定化しない。文字、ロゴ、透かしなし。実在人物の肖像ではない。",
+    "priority": 5,
+    "category": "safety",
+    "requirements": {
+      "format": "webp",
+      "minWidth": 960,
+      "minHeight": 720,
+      "aspectRatio": "4:3",
+      "maxBytes": 450000,
+      "requiresVisualReview": true
+    }
+  },
+  {
+    "id": "maritime-safety-inspection",
+    "output": "assets/jobs/maritime-safety-inspection.webp",
+    "status": "pending",
+    "prompt": "日本の児童生徒向け上質な職業図鑑。職業：船舶安全検査担当者。働く場所：検査機関・港。作業例：資料確認、検査、報告。道具：船舶資料・検査用具。精細な写実寄りエディトリアルイラスト、横4:3。安全装備、機器の構造、作業姿勢を正確に。人物を職業や性別で固定化しない。文字、ロゴ、透かしなし。実在人物の肖像ではない。",
+    "priority": 5,
+    "category": "safety",
+    "requirements": {
+      "format": "webp",
+      "minWidth": 960,
+      "minHeight": 720,
+      "aspectRatio": "4:3",
+      "maxBytes": 450000,
+      "requiresVisualReview": true
+    }
+  },
+  {
+    "id": "airport-security",
+    "output": "assets/jobs/airport-security.webp",
+    "status": "pending",
+    "prompt": "日本の児童生徒向け上質な職業図鑑。職業：空港保安検査員。働く場所：空港。作業例：案内、検査、関係者との連携。道具：検査設備・通信機器。精細な写実寄りエディトリアルイラスト、横4:3。安全装備、機器の構造、作業姿勢を正確に。人物を職業や性別で固定化しない。文字、ロゴ、透かしなし。実在人物の肖像ではない。",
+    "priority": 5,
+    "category": "safety",
+    "requirements": {
+      "format": "webp",
+      "minWidth": 960,
+      "minHeight": 720,
+      "aspectRatio": "4:3",
+      "maxBytes": 450000,
+      "requiresVisualReview": true
+    }
+  },
+  {
+    "id": "flood-monitoring",
+    "output": "assets/jobs/flood-monitoring.webp",
+    "status": "pending",
+    "prompt": "日本の児童生徒向け上質な職業図鑑。職業：水害監視担当者。働く場所：河川・防災関連機関。作業例：観測情報確認、状況記録、情報共有。道具：観測データ・監視端末。精細な写実寄りエディトリアルイラスト、横4:3。安全装備、機器の構造、作業姿勢を正確に。人物を職業や性別で固定化しない。文字、ロゴ、透かしなし。実在人物の肖像ではない。",
+    "priority": 5,
+    "category": "safety",
+    "requirements": {
+      "format": "webp",
+      "minWidth": 960,
+      "minHeight": 720,
+      "aspectRatio": "4:3",
+      "maxBytes": 450000,
+      "requiresVisualReview": true
+    }
+  },
+  {
+    "id": "snow-avalanche-safety",
+    "output": "assets/jobs/snow-avalanche-safety.webp",
+    "status": "pending",
+    "prompt": "日本の児童生徒向け上質な職業図鑑。職業：雪崩安全管理担当者。働く場所：雪山関連施設。作業例：気象資料確認、現地状況の把握、安全情報共有。道具：観測資料・安全用具。精細な写実寄りエディトリアルイラスト、横4:3。安全装備、機器の構造、作業姿勢を正確に。人物を職業や性別で固定化しない。文字、ロゴ、透かしなし。実在人物の肖像ではない。",
+    "priority": 5,
+    "category": "safety",
+    "requirements": {
+      "format": "webp",
+      "minWidth": 960,
+      "minHeight": 720,
+      "aspectRatio": "4:3",
+      "maxBytes": 450000,
+      "requiresVisualReview": true
+    }
+  },
+  {
+    "id": "disaster-volunteer-center",
+    "output": "assets/jobs/disaster-volunteer-center.webp",
+    "status": "pending",
+    "prompt": "日本の児童生徒向け上質な職業図鑑。職業：災害ボランティア調整担当者。働く場所：支援機関・地域。作業例：ニーズ確認、活動調整、安全情報共有。道具：活動記録・連絡資料。精細な写実寄りエディトリアルイラスト、横4:3。安全装備、機器の構造、作業姿勢を正確に。人物を職業や性別で固定化しない。文字、ロゴ、透かしなし。実在人物の肖像ではない。",
+    "priority": 5,
+    "category": "safety",
+    "requirements": {
+      "format": "webp",
+      "minWidth": 960,
+      "minHeight": 720,
+      "aspectRatio": "4:3",
+      "maxBytes": 450000,
+      "requiresVisualReview": true
+    }
+  },
+  {
+    "id": "safety-equipment-designer",
+    "output": "assets/jobs/safety-equipment-designer.webp",
+    "status": "pending",
+    "prompt": "日本の児童生徒向け上質な職業図鑑。職業：保護具開発担当者。働く場所：製造企業・研究施設。作業例：用途確認、試作、性能検証。道具：試験設備・設計資料。精細な写実寄りエディトリアルイラスト、横4:3。安全装備、機器の構造、作業姿勢を正確に。人物を職業や性別で固定化しない。文字、ロゴ、透かしなし。実在人物の肖像ではない。",
+    "priority": 5,
+    "category": "safety",
+    "requirements": {
+      "format": "webp",
+      "minWidth": 960,
+      "minHeight": 720,
+      "aspectRatio": "4:3",
+      "maxBytes": 450000,
+      "requiresVisualReview": true
+    }
+  },
+  {
+    "id": "occupational-health-support",
+    "output": "assets/jobs/occupational-health-support.webp",
+    "status": "pending",
+    "prompt": "日本の児童生徒向け上質な職業図鑑。職業：職場健康管理支援担当者。働く場所：企業・健康支援施設。作業例：活動準備、情報整理、専門職との連携。道具：活動資料・記録。精細な写実寄りエディトリアルイラスト、横4:3。安全装備、機器の構造、作業姿勢を正確に。人物を職業や性別で固定化しない。文字、ロゴ、透かしなし。実在人物の肖像ではない。",
+    "priority": 5,
+    "category": "safety",
+    "requirements": {
+      "format": "webp",
+      "minWidth": 960,
+      "minHeight": 720,
+      "aspectRatio": "4:3",
+      "maxBytes": 450000,
+      "requiresVisualReview": true
+    }
+  },
+  {
+    "id": "road-safety-educator",
+    "output": "assets/jobs/road-safety-educator.webp",
+    "status": "pending",
+    "prompt": "日本の児童生徒向け上質な職業図鑑。職業：交通安全教育担当者。働く場所：自治体・地域施設。作業例：教材準備、学習活動、振り返り。道具：交通安全教材・資料。精細な写実寄りエディトリアルイラスト、横4:3。安全装備、機器の構造、作業姿勢を正確に。人物を職業や性別で固定化しない。文字、ロゴ、透かしなし。実在人物の肖像ではない。",
+    "priority": 5,
+    "category": "safety",
+    "requirements": {
+      "format": "webp",
+      "minWidth": 960,
+      "minHeight": 720,
+      "aspectRatio": "4:3",
+      "maxBytes": 450000,
+      "requiresVisualReview": true
+    }
+  },
+  {
+    "id": "family-court-investigator",
+    "output": "assets/jobs/family-court-investigator.webp",
+    "status": "pending",
+    "prompt": "日本の児童生徒向け上質な職業図鑑。職業：家庭裁判所調査官。働く場所：家庭裁判所。作業例：資料確認、調査、報告。道具：調査資料・記録。精細な写実寄りエディトリアルイラスト、横4:3。安全装備、機器の構造、作業姿勢を正確に。人物を職業や性別で固定化しない。文字、ロゴ、透かしなし。実在人物の肖像ではない。",
+    "priority": 5,
+    "category": "public",
+    "requirements": {
+      "format": "webp",
+      "minWidth": 960,
+      "minHeight": 720,
+      "aspectRatio": "4:3",
+      "maxBytes": 450000,
+      "requiresVisualReview": true
+    }
+  },
+  {
+    "id": "court-administration",
+    "output": "assets/jobs/court-administration.webp",
+    "status": "pending",
+    "prompt": "日本の児童生徒向け上質な職業図鑑。職業：裁判所事務官。働く場所：裁判所。作業例：書類処理、事務管理、関係者対応。道具：文書・事務システム。精細な写実寄りエディトリアルイラスト、横4:3。安全装備、機器の構造、作業姿勢を正確に。人物を職業や性別で固定化しない。文字、ロゴ、透かしなし。実在人物の肖像ではない。",
+    "priority": 5,
+    "category": "public",
+    "requirements": {
+      "format": "webp",
+      "minWidth": 960,
+      "minHeight": 720,
+      "aspectRatio": "4:3",
+      "maxBytes": 450000,
+      "requiresVisualReview": true
+    }
+  },
+  {
+    "id": "registry-officer",
+    "output": "assets/jobs/registry-officer.webp",
+    "status": "pending",
+    "prompt": "日本の児童生徒向け上質な職業図鑑。職業：登記官。働く場所：法務局。作業例：申請確認、審査、記録管理。道具：登記資料・情報システム。精細な写実寄りエディトリアルイラスト、横4:3。安全装備、機器の構造、作業姿勢を正確に。人物を職業や性別で固定化しない。文字、ロゴ、透かしなし。実在人物の肖像ではない。",
+    "priority": 5,
+    "category": "public",
+    "requirements": {
+      "format": "webp",
+      "minWidth": 960,
+      "minHeight": 720,
+      "aspectRatio": "4:3",
+      "maxBytes": 450000,
+      "requiresVisualReview": true
+    }
+  },
+  {
+    "id": "notary",
+    "output": "assets/jobs/notary.webp",
+    "status": "pending",
+    "prompt": "日本の児童生徒向け上質な職業図鑑。職業：公証人。働く場所：公証役場。作業例：相談内容確認、文書作成、手続。道具：法律資料・文書。精細な写実寄りエディトリアルイラスト、横4:3。安全装備、機器の構造、作業姿勢を正確に。人物を職業や性別で固定化しない。文字、ロゴ、透かしなし。実在人物の肖像ではない。",
+    "priority": 5,
+    "category": "public",
+    "requirements": {
+      "format": "webp",
+      "minWidth": 960,
+      "minHeight": 720,
+      "aspectRatio": "4:3",
+      "maxBytes": 450000,
+      "requiresVisualReview": true
+    }
+  },
+  {
+    "id": "patent-examiner",
+    "output": "assets/jobs/patent-examiner.webp",
+    "status": "pending",
+    "prompt": "日本の児童生徒向け上質な職業図鑑。職業：特許審査官。働く場所：特許庁。作業例：技術資料調査、審査、判断文書作成。道具：技術文献・審査資料。精細な写実寄りエディトリアルイラスト、横4:3。安全装備、機器の構造、作業姿勢を正確に。人物を職業や性別で固定化しない。文字、ロゴ、透かしなし。実在人物の肖像ではない。",
+    "priority": 5,
+    "category": "public",
+    "requirements": {
+      "format": "webp",
+      "minWidth": 960,
+      "minHeight": 720,
+      "aspectRatio": "4:3",
+      "maxBytes": 450000,
+      "requiresVisualReview": true
+    }
+  },
+  {
+    "id": "municipal-library-planner",
+    "output": "assets/jobs/municipal-library-planner.webp",
+    "status": "pending",
+    "prompt": "日本の児童生徒向け上質な職業図鑑。職業：公共施設政策担当者。働く場所：自治体。作業例：利用状況調査、計画検討、住民意見整理。道具：施設資料・統計。精細な写実寄りエディトリアルイラスト、横4:3。安全装備、機器の構造、作業姿勢を正確に。人物を職業や性別で固定化しない。文字、ロゴ、透かしなし。実在人物の肖像ではない。",
+    "priority": 5,
+    "category": "public",
+    "requirements": {
+      "format": "webp",
+      "minWidth": 960,
+      "minHeight": 720,
+      "aspectRatio": "4:3",
+      "maxBytes": 450000,
+      "requiresVisualReview": true
+    }
+  },
+  {
+    "id": "municipal-census",
+    "output": "assets/jobs/municipal-census.webp",
+    "status": "pending",
+    "prompt": "日本の児童生徒向け上質な職業図鑑。職業：住民統計事務担当者。働く場所：自治体。作業例：資料確認、集計、記録管理。道具：統計資料・事務システム。精細な写実寄りエディトリアルイラスト、横4:3。安全装備、機器の構造、作業姿勢を正確に。人物を職業や性別で固定化しない。文字、ロゴ、透かしなし。実在人物の肖像ではない。",
+    "priority": 5,
+    "category": "public",
+    "requirements": {
+      "format": "webp",
+      "minWidth": 960,
+      "minHeight": 720,
+      "aspectRatio": "4:3",
+      "maxBytes": 450000,
+      "requiresVisualReview": true
+    }
+  },
+  {
+    "id": "public-health-admin",
+    "output": "assets/jobs/public-health-admin.webp",
+    "status": "pending",
+    "prompt": "日本の児童生徒向け上質な職業図鑑。職業：保健行政担当者。働く場所：自治体・保健行政機関。作業例：事業計画、情報整理、関係者調整。道具：制度資料・統計。精細な写実寄りエディトリアルイラスト、横4:3。安全装備、機器の構造、作業姿勢を正確に。人物を職業や性別で固定化しない。文字、ロゴ、透かしなし。実在人物の肖像ではない。",
+    "priority": 5,
+    "category": "public",
+    "requirements": {
+      "format": "webp",
+      "minWidth": 960,
+      "minHeight": 720,
+      "aspectRatio": "4:3",
+      "maxBytes": 450000,
+      "requiresVisualReview": true
+    }
+  },
+  {
+    "id": "public-transport-policy",
+    "output": "assets/jobs/public-transport-policy.webp",
+    "status": "pending",
+    "prompt": "日本の児童生徒向け上質な職業図鑑。職業：地域交通政策担当者。働く場所：自治体。作業例：利用調査、計画検討、事業者調整。道具：交通資料・地図。精細な写実寄りエディトリアルイラスト、横4:3。安全装備、機器の構造、作業姿勢を正確に。人物を職業や性別で固定化しない。文字、ロゴ、透かしなし。実在人物の肖像ではない。",
+    "priority": 5,
+    "category": "public",
+    "requirements": {
+      "format": "webp",
+      "minWidth": 960,
+      "minHeight": 720,
+      "aspectRatio": "4:3",
+      "maxBytes": 450000,
+      "requiresVisualReview": true
+    }
+  },
+  {
+    "id": "information-disclosure",
+    "output": "assets/jobs/information-disclosure.webp",
+    "status": "pending",
+    "prompt": "日本の児童生徒向け上質な職業図鑑。職業：行政情報公開担当者。働く場所：行政機関。作業例：請求確認、資料整理、手続管理。道具：文書管理資料・制度資料。精細な写実寄りエディトリアルイラスト、横4:3。安全装備、機器の構造、作業姿勢を正確に。人物を職業や性別で固定化しない。文字、ロゴ、透かしなし。実在人物の肖像ではない。",
+    "priority": 5,
+    "category": "public",
+    "requirements": {
+      "format": "webp",
+      "minWidth": 960,
+      "minHeight": 720,
+      "aspectRatio": "4:3",
+      "maxBytes": 450000,
+      "requiresVisualReview": true
+    }
+  },
+  {
+    "id": "child-guidance-psychology",
+    "output": "assets/jobs/child-guidance-psychology.webp",
+    "status": "pending",
+    "prompt": "日本の児童生徒向け上質な職業図鑑。職業：児童心理司。働く場所：児童相談所など。作業例：相談、心理的な評価や支援、連携。道具：相談資料・記録。精細な写実寄りエディトリアルイラスト、横4:3。安全装備、機器の構造、作業姿勢を正確に。人物を職業や性別で固定化しない。文字、ロゴ、透かしなし。実在人物の肖像ではない。",
+    "priority": 5,
+    "category": "welfare",
+    "requirements": {
+      "format": "webp",
+      "minWidth": 960,
+      "minHeight": 720,
+      "aspectRatio": "4:3",
+      "maxBytes": 450000,
+      "requiresVisualReview": true
+    }
+  },
+  {
+    "id": "family-support-worker",
+    "output": "assets/jobs/family-support-worker.webp",
+    "status": "pending",
+    "prompt": "日本の児童生徒向け上質な職業図鑑。職業：家庭支援相談担当者。働く場所：子育て支援施設など。作業例：相談、情報提供、関係機関連携。道具：相談記録・制度資料。精細な写実寄りエディトリアルイラスト、横4:3。安全装備、機器の構造、作業姿勢を正確に。人物を職業や性別で固定化しない。文字、ロゴ、透かしなし。実在人物の肖像ではない。",
+    "priority": 5,
+    "category": "welfare",
+    "requirements": {
+      "format": "webp",
+      "minWidth": 960,
+      "minHeight": 720,
+      "aspectRatio": "4:3",
+      "maxBytes": 450000,
+      "requiresVisualReview": true
+    }
+  },
+  {
+    "id": "early-childhood-family-support",
+    "output": "assets/jobs/early-childhood-family-support.webp",
+    "status": "pending",
+    "prompt": "日本の児童生徒向け上質な職業図鑑。職業：子育て交流施設職員。働く場所：地域子育て支援施設。作業例：活動準備、相談案内、施設運営。道具：活動用具・案内資料。精細な写実寄りエディトリアルイラスト、横4:3。安全装備、機器の構造、作業姿勢を正確に。人物を職業や性別で固定化しない。文字、ロゴ、透かしなし。実在人物の肖像ではない。",
+    "priority": 5,
+    "category": "welfare",
+    "requirements": {
+      "format": "webp",
+      "minWidth": 960,
+      "minHeight": 720,
+      "aspectRatio": "4:3",
+      "maxBytes": 450000,
+      "requiresVisualReview": true
+    }
+  },
+  {
+    "id": "mobility-support",
+    "output": "assets/jobs/mobility-support.webp",
+    "status": "pending",
+    "prompt": "日本の児童生徒向け上質な職業図鑑。職業：移動支援スタッフ。働く場所：地域・支援事業所。作業例：希望確認、外出支援、記録。道具：支援用具・連絡資料。精細な写実寄りエディトリアルイラスト、横4:3。安全装備、機器の構造、作業姿勢を正確に。人物を職業や性別で固定化しない。文字、ロゴ、透かしなし。実在人物の肖像ではない。",
+    "priority": 5,
+    "category": "welfare",
+    "requirements": {
+      "format": "webp",
+      "minWidth": 960,
+      "minHeight": 720,
+      "aspectRatio": "4:3",
+      "maxBytes": 450000,
+      "requiresVisualReview": true
+    }
+  },
+  {
+    "id": "visually-impaired-rehab",
+    "output": "assets/jobs/visually-impaired-rehab.webp",
+    "status": "pending",
+    "prompt": "日本の児童生徒向け上質な職業図鑑。職業：視覚障害生活訓練担当者。働く場所：支援施設・地域。作業例：希望確認、活動支援、振り返り。道具：訓練用具・記録。精細な写実寄りエディトリアルイラスト、横4:3。安全装備、機器の構造、作業姿勢を正確に。人物を職業や性別で固定化しない。文字、ロゴ、透かしなし。実在人物の肖像ではない。",
+    "priority": 5,
+    "category": "welfare",
+    "requirements": {
+      "format": "webp",
+      "minWidth": 960,
+      "minHeight": 720,
+      "aspectRatio": "4:3",
+      "maxBytes": 450000,
+      "requiresVisualReview": true
+    }
+  },
+  {
+    "id": "hearing-support",
+    "output": "assets/jobs/hearing-support.webp",
+    "status": "pending",
+    "prompt": "日本の児童生徒向け上質な職業図鑑。職業：聴覚障害情報支援担当者。働く場所：支援施設・公共施設。作業例：希望確認、情報支援、関係者調整。道具：文字情報・支援用具。精細な写実寄りエディトリアルイラスト、横4:3。安全装備、機器の構造、作業姿勢を正確に。人物を職業や性別で固定化しない。文字、ロゴ、透かしなし。実在人物の肖像ではない。",
+    "priority": 5,
+    "category": "welfare",
+    "requirements": {
+      "format": "webp",
+      "minWidth": 960,
+      "minHeight": 720,
+      "aspectRatio": "4:3",
+      "maxBytes": 450000,
+      "requiresVisualReview": true
+    }
+  },
+  {
+    "id": "care-activity-planner",
+    "output": "assets/jobs/care-activity-planner.webp",
+    "status": "pending",
+    "prompt": "日本の児童生徒向け上質な職業図鑑。職業：介護施設活動企画担当者。働く場所：介護施設。作業例：希望確認、活動準備、振り返り。道具：活動教材・記録。精細な写実寄りエディトリアルイラスト、横4:3。安全装備、機器の構造、作業姿勢を正確に。人物を職業や性別で固定化しない。文字、ロゴ、透かしなし。実在人物の肖像ではない。",
+    "priority": 5,
+    "category": "welfare",
+    "requirements": {
+      "format": "webp",
+      "minWidth": 960,
+      "minHeight": 720,
+      "aspectRatio": "4:3",
+      "maxBytes": 450000,
+      "requiresVisualReview": true
+    }
+  },
+  {
+    "id": "community-meal-support",
+    "output": "assets/jobs/community-meal-support.webp",
+    "status": "pending",
+    "prompt": "日本の児童生徒向け上質な職業図鑑。職業：地域食事支援運営担当者。働く場所：地域施設・支援団体。作業例：利用状況確認、活動準備、関係者調整。道具：献立資料・活動記録。精細な写実寄りエディトリアルイラスト、横4:3。安全装備、機器の構造、作業姿勢を正確に。人物を職業や性別で固定化しない。文字、ロゴ、透かしなし。実在人物の肖像ではない。",
+    "priority": 5,
+    "category": "welfare",
+    "requirements": {
+      "format": "webp",
+      "minWidth": 960,
+      "minHeight": 720,
+      "aspectRatio": "4:3",
+      "maxBytes": 450000,
+      "requiresVisualReview": true
+    }
+  },
+  {
+    "id": "nonprofit-fundraiser",
+    "output": "assets/jobs/nonprofit-fundraiser.webp",
+    "status": "pending",
+    "prompt": "日本の児童生徒向け上質な職業図鑑。職業：NPO資金調達担当者。働く場所：NPO・公益団体。作業例：事業整理、情報発信、資金の記録。道具：事業資料・会計資料。精細な写実寄りエディトリアルイラスト、横4:3。安全装備、機器の構造、作業姿勢を正確に。人物を職業や性別で固定化しない。文字、ロゴ、透かしなし。実在人物の肖像ではない。",
+    "priority": 5,
+    "category": "welfare",
+    "requirements": {
+      "format": "webp",
+      "minWidth": 960,
+      "minHeight": 720,
+      "aspectRatio": "4:3",
+      "maxBytes": 450000,
+      "requiresVisualReview": true
+    }
+  },
+  {
+    "id": "community-housing-support",
+    "output": "assets/jobs/community-housing-support.webp",
+    "status": "pending",
+    "prompt": "日本の児童生徒向け上質な職業図鑑。職業：居住支援担当者。働く場所：居住支援団体など。作業例：相談、物件や制度の情報提供、連携。道具：相談資料・住宅情報。精細な写実寄りエディトリアルイラスト、横4:3。安全装備、機器の構造、作業姿勢を正確に。人物を職業や性別で固定化しない。文字、ロゴ、透かしなし。実在人物の肖像ではない。",
+    "priority": 5,
+    "category": "welfare",
+    "requirements": {
+      "format": "webp",
+      "minWidth": 960,
+      "minHeight": 720,
+      "aspectRatio": "4:3",
+      "maxBytes": 450000,
+      "requiresVisualReview": true
+    }
+  },
+  {
+    "id": "retail-buyer",
+    "output": "assets/jobs/retail-buyer.webp",
+    "status": "pending",
+    "prompt": "日本の児童生徒向け上質な職業図鑑。職業：小売商品バイヤー。働く場所：小売企業。作業例：需要調査、商品選定、取引調整。道具：商品資料・販売データ。精細な写実寄りエディトリアルイラスト、横4:3。安全装備、機器の構造、作業姿勢を正確に。人物を職業や性別で固定化しない。文字、ロゴ、透かしなし。実在人物の肖像ではない。",
+    "priority": 5,
+    "category": "business",
+    "requirements": {
+      "format": "webp",
+      "minWidth": 960,
+      "minHeight": 720,
+      "aspectRatio": "4:3",
+      "maxBytes": 450000,
+      "requiresVisualReview": true
+    }
+  },
+  {
+    "id": "merchandiser",
+    "output": "assets/jobs/merchandiser.webp",
+    "status": "pending",
+    "prompt": "日本の児童生徒向け上質な職業図鑑。職業：マーチャンダイザー。働く場所：小売・製造企業。作業例：販売分析、商品計画、結果確認。道具：販売データ・企画資料。精細な写実寄りエディトリアルイラスト、横4:3。安全装備、機器の構造、作業姿勢を正確に。人物を職業や性別で固定化しない。文字、ロゴ、透かしなし。実在人物の肖像ではない。",
+    "priority": 5,
+    "category": "business",
+    "requirements": {
+      "format": "webp",
+      "minWidth": 960,
+      "minHeight": 720,
+      "aspectRatio": "4:3",
+      "maxBytes": 450000,
+      "requiresVisualReview": true
+    }
+  },
+  {
+    "id": "ecommerce-manager",
+    "output": "assets/jobs/ecommerce-manager.webp",
+    "status": "pending",
+    "prompt": "日本の児童生徒向け上質な職業図鑑。職業：EC店舗運営担当者。働く場所：小売企業。作業例：商品情報管理、注文対応、販売分析。道具：EC管理システム・販売資料。精細な写実寄りエディトリアルイラスト、横4:3。安全装備、機器の構造、作業姿勢を正確に。人物を職業や性別で固定化しない。文字、ロゴ、透かしなし。実在人物の肖像ではない。",
+    "priority": 5,
+    "category": "business",
+    "requirements": {
+      "format": "webp",
+      "minWidth": 960,
+      "minHeight": 720,
+      "aspectRatio": "4:3",
+      "maxBytes": 450000,
+      "requiresVisualReview": true
+    }
+  },
+  {
+    "id": "distribution-demand-planner",
+    "output": "assets/jobs/distribution-demand-planner.webp",
+    "status": "pending",
+    "prompt": "日本の児童生徒向け上質な職業図鑑。職業：需要予測担当者。働く場所：製造・小売企業。作業例：販売資料整理、推計、計画共有。道具：販売データ・分析ソフト。精細な写実寄りエディトリアルイラスト、横4:3。安全装備、機器の構造、作業姿勢を正確に。人物を職業や性別で固定化しない。文字、ロゴ、透かしなし。実在人物の肖像ではない。",
+    "priority": 5,
+    "category": "business",
+    "requirements": {
+      "format": "webp",
+      "minWidth": 960,
+      "minHeight": 720,
+      "aspectRatio": "4:3",
+      "maxBytes": 450000,
+      "requiresVisualReview": true
+    }
+  },
+  {
+    "id": "treasury-staff",
+    "output": "assets/jobs/treasury-staff.webp",
+    "status": "pending",
+    "prompt": "日本の児童生徒向け上質な職業図鑑。職業：資金管理担当者。働く場所：企業・団体。作業例：資金状況確認、支払い計画、記録。道具：会計資料・資金管理システム。精細な写実寄りエディトリアルイラスト、横4:3。安全装備、機器の構造、作業姿勢を正確に。人物を職業や性別で固定化しない。文字、ロゴ、透かしなし。実在人物の肖像ではない。",
+    "priority": 5,
+    "category": "business",
+    "requirements": {
+      "format": "webp",
+      "minWidth": 960,
+      "minHeight": 720,
+      "aspectRatio": "4:3",
+      "maxBytes": 450000,
+      "requiresVisualReview": true
+    }
+  },
+  {
+    "id": "compliance-staff",
+    "output": "assets/jobs/compliance-staff.webp",
+    "status": "pending",
+    "prompt": "日本の児童生徒向け上質な職業図鑑。職業：コンプライアンス担当者。働く場所：企業・団体。作業例：制度確認、相談対応、研修企画。道具：規程資料・記録。精細な写実寄りエディトリアルイラスト、横4:3。安全装備、機器の構造、作業姿勢を正確に。人物を職業や性別で固定化しない。文字、ロゴ、透かしなし。実在人物の肖像ではない。",
+    "priority": 5,
+    "category": "business",
+    "requirements": {
+      "format": "webp",
+      "minWidth": 960,
+      "minHeight": 720,
+      "aspectRatio": "4:3",
+      "maxBytes": 450000,
+      "requiresVisualReview": true
+    }
+  },
+  {
+    "id": "business-trainer",
+    "output": "assets/jobs/business-trainer.webp",
+    "status": "pending",
+    "prompt": "日本の児童生徒向け上質な職業図鑑。職業：企業研修担当者。働く場所：企業・研修組織。作業例：学習ニーズ調査、研修計画、評価。道具：研修教材・記録。精細な写実寄りエディトリアルイラスト、横4:3。安全装備、機器の構造、作業姿勢を正確に。人物を職業や性別で固定化しない。文字、ロゴ、透かしなし。実在人物の肖像ではない。",
+    "priority": 5,
+    "category": "business",
+    "requirements": {
+      "format": "webp",
+      "minWidth": 960,
+      "minHeight": 720,
+      "aspectRatio": "4:3",
+      "maxBytes": 450000,
+      "requiresVisualReview": true
+    }
+  },
+  {
+    "id": "grant-management",
+    "output": "assets/jobs/grant-management.webp",
+    "status": "pending",
+    "prompt": "日本の児童生徒向け上質な職業図鑑。職業：助成事業管理担当者。働く場所：団体・企業。作業例：応募条件確認、事業記録整理、報告。道具：制度資料・会計記録。精細な写実寄りエディトリアルイラスト、横4:3。安全装備、機器の構造、作業姿勢を正確に。人物を職業や性別で固定化しない。文字、ロゴ、透かしなし。実在人物の肖像ではない。",
+    "priority": 5,
+    "category": "business",
+    "requirements": {
+      "format": "webp",
+      "minWidth": 960,
+      "minHeight": 720,
+      "aspectRatio": "4:3",
+      "maxBytes": 450000,
+      "requiresVisualReview": true
+    }
+  },
+  {
+    "id": "real-estate-broker",
+    "output": "assets/jobs/real-estate-broker.webp",
+    "status": "pending",
+    "prompt": "日本の児童生徒向け上質な職業図鑑。職業：不動産仲介担当者。働く場所：不動産会社。作業例：希望確認、物件案内、手続調整。道具：物件資料・契約資料。精細な写実寄りエディトリアルイラスト、横4:3。安全装備、機器の構造、作業姿勢を正確に。人物を職業や性別で固定化しない。文字、ロゴ、透かしなし。実在人物の肖像ではない。",
+    "priority": 5,
+    "category": "business",
+    "requirements": {
+      "format": "webp",
+      "minWidth": 960,
+      "minHeight": 720,
+      "aspectRatio": "4:3",
+      "maxBytes": 450000,
+      "requiresVisualReview": true
+    }
+  },
+  {
+    "id": "insurance-risk-analyst",
+    "output": "assets/jobs/insurance-risk-analyst.webp",
+    "status": "pending",
+    "prompt": "日本の児童生徒向け上質な職業図鑑。職業：保険リスク分析担当者。働く場所：保険会社。作業例：データ収集、分析、報告。道具：統計資料・分析ソフト。精細な写実寄りエディトリアルイラスト、横4:3。安全装備、機器の構造、作業姿勢を正確に。人物を職業や性別で固定化しない。文字、ロゴ、透かしなし。実在人物の肖像ではない。",
+    "priority": 5,
+    "category": "business",
+    "requirements": {
+      "format": "webp",
+      "minWidth": 960,
+      "minHeight": 720,
+      "aspectRatio": "4:3",
+      "maxBytes": 450000,
+      "requiresVisualReview": true
+    }
+  },
+  {
+    "id": "dry-cleaning-counter",
+    "output": "assets/jobs/dry-cleaning-counter.webp",
+    "status": "pending",
+    "prompt": "日本の児童生徒向け上質な職業図鑑。職業：クリーニング受付担当者。働く場所：クリーニング店。作業例：品物確認、依頼受付、受渡し。道具：受付端末・品物記録。精細な写実寄りエディトリアルイラスト、横4:3。安全装備、機器の構造、作業姿勢を正確に。人物を職業や性別で固定化しない。文字、ロゴ、透かしなし。実在人物の肖像ではない。",
+    "priority": 5,
+    "category": "service",
+    "requirements": {
+      "format": "webp",
+      "minWidth": 960,
+      "minHeight": 720,
+      "aspectRatio": "4:3",
+      "maxBytes": 450000,
+      "requiresVisualReview": true
+    }
+  },
+  {
+    "id": "housekeeping-service",
+    "output": "assets/jobs/housekeeping-service.webp",
+    "status": "pending",
+    "prompt": "日本の児童生徒向け上質な職業図鑑。職業：家事支援サービス担当者。働く場所：利用者宅。作業例：依頼確認、家事作業、状態報告。道具：清掃用具・活動記録。精細な写実寄りエディトリアルイラスト、横4:3。安全装備、機器の構造、作業姿勢を正確に。人物を職業や性別で固定化しない。文字、ロゴ、透かしなし。実在人物の肖像ではない。",
+    "priority": 5,
+    "category": "service",
+    "requirements": {
+      "format": "webp",
+      "minWidth": 960,
+      "minHeight": 720,
+      "aspectRatio": "4:3",
+      "maxBytes": 450000,
+      "requiresVisualReview": true
+    }
+  },
+  {
+    "id": "building-reception",
+    "output": "assets/jobs/building-reception.webp",
+    "status": "pending",
+    "prompt": "日本の児童生徒向け上質な職業図鑑。職業：施設案内担当者。働く場所：公共施設・商業施設。作業例：案内準備、来訪対応、問い合わせ対応。道具：施設案内図・資料。精細な写実寄りエディトリアルイラスト、横4:3。安全装備、機器の構造、作業姿勢を正確に。人物を職業や性別で固定化しない。文字、ロゴ、透かしなし。実在人物の肖像ではない。",
+    "priority": 5,
+    "category": "service",
+    "requirements": {
+      "format": "webp",
+      "minWidth": 960,
+      "minHeight": 720,
+      "aspectRatio": "4:3",
+      "maxBytes": 450000,
+      "requiresVisualReview": true
+    }
+  },
+  {
+    "id": "cosmetics-sales",
+    "output": "assets/jobs/cosmetics-sales.webp",
+    "status": "pending",
+    "prompt": "日本の児童生徒向け上質な職業図鑑。職業：化粧品販売担当者。働く場所：化粧品売場。作業例：希望確認、商品説明、販売。道具：商品資料・見本。精細な写実寄りエディトリアルイラスト、横4:3。安全装備、機器の構造、作業姿勢を正確に。人物を職業や性別で固定化しない。文字、ロゴ、透かしなし。実在人物の肖像ではない。",
+    "priority": 5,
+    "category": "service",
+    "requirements": {
+      "format": "webp",
+      "minWidth": 960,
+      "minHeight": 720,
+      "aspectRatio": "4:3",
+      "maxBytes": 450000,
+      "requiresVisualReview": true
+    }
+  },
+  {
+    "id": "jewelry-sales",
+    "output": "assets/jobs/jewelry-sales.webp",
+    "status": "pending",
+    "prompt": "日本の児童生徒向け上質な職業図鑑。職業：宝飾品販売担当者。働く場所：宝飾品店。作業例：希望確認、商品説明、管理。道具：商品資料・展示設備。精細な写実寄りエディトリアルイラスト、横4:3。安全装備、機器の構造、作業姿勢を正確に。人物を職業や性別で固定化しない。文字、ロゴ、透かしなし。実在人物の肖像ではない。",
+    "priority": 5,
+    "category": "service",
+    "requirements": {
+      "format": "webp",
+      "minWidth": 960,
+      "minHeight": 720,
+      "aspectRatio": "4:3",
+      "maxBytes": 450000,
+      "requiresVisualReview": true
+    }
+  },
+  {
+    "id": "rental-equipment",
+    "output": "assets/jobs/rental-equipment.webp",
+    "status": "pending",
+    "prompt": "日本の児童生徒向け上質な職業図鑑。職業：レンタル用品管理担当者。働く場所：レンタル店・施設。作業例：予約確認、貸出・返却対応、点検。道具：用品台帳・点検用具。精細な写実寄りエディトリアルイラスト、横4:3。安全装備、機器の構造、作業姿勢を正確に。人物を職業や性別で固定化しない。文字、ロゴ、透かしなし。実在人物の肖像ではない。",
+    "priority": 5,
+    "category": "service",
+    "requirements": {
+      "format": "webp",
+      "minWidth": 960,
+      "minHeight": 720,
+      "aspectRatio": "4:3",
+      "maxBytes": 450000,
+      "requiresVisualReview": true
+    }
+  },
+  {
+    "id": "home-appliance-sales",
+    "output": "assets/jobs/home-appliance-sales.webp",
+    "status": "pending",
+    "prompt": "日本の児童生徒向け上質な職業図鑑。職業：家電販売担当者。働く場所：家電店。作業例：希望確認、商品案内、販売。道具：商品資料・展示機器。精細な写実寄りエディトリアルイラスト、横4:3。安全装備、機器の構造、作業姿勢を正確に。人物を職業や性別で固定化しない。文字、ロゴ、透かしなし。実在人物の肖像ではない。",
+    "priority": 5,
+    "category": "service",
+    "requirements": {
+      "format": "webp",
+      "minWidth": 960,
+      "minHeight": 720,
+      "aspectRatio": "4:3",
+      "maxBytes": 450000,
+      "requiresVisualReview": true
+    }
+  },
+  {
+    "id": "toy-shop-staff",
+    "output": "assets/jobs/toy-shop-staff.webp",
+    "status": "pending",
+    "prompt": "日本の児童生徒向け上質な職業図鑑。職業：玩具店販売担当者。働く場所：玩具店。作業例：商品確認、案内、在庫管理。道具：商品棚・商品資料。精細な写実寄りエディトリアルイラスト、横4:3。安全装備、機器の構造、作業姿勢を正確に。人物を職業や性別で固定化しない。文字、ロゴ、透かしなし。実在人物の肖像ではない。",
+    "priority": 5,
+    "category": "service",
+    "requirements": {
+      "format": "webp",
+      "minWidth": 960,
+      "minHeight": 720,
+      "aspectRatio": "4:3",
+      "maxBytes": 450000,
+      "requiresVisualReview": true
+    }
+  },
+  {
+    "id": "museum-shop",
+    "output": "assets/jobs/museum-shop.webp",
+    "status": "pending",
+    "prompt": "日本の児童生徒向け上質な職業図鑑。職業：ミュージアムショップ担当者。働く場所：博物館・美術館の店舗。作業例：商品選定補助、陳列、接客。道具：商品資料・レジ。精細な写実寄りエディトリアルイラスト、横4:3。安全装備、機器の構造、作業姿勢を正確に。人物を職業や性別で固定化しない。文字、ロゴ、透かしなし。実在人物の肖像ではない。",
+    "priority": 5,
+    "category": "service",
+    "requirements": {
+      "format": "webp",
+      "minWidth": 960,
+      "minHeight": 720,
+      "aspectRatio": "4:3",
+      "maxBytes": 450000,
+      "requiresVisualReview": true
+    }
+  },
+  {
+    "id": "repair-reception",
+    "output": "assets/jobs/repair-reception.webp",
+    "status": "pending",
+    "prompt": "日本の児童生徒向け上質な職業図鑑。職業：修理サービス受付担当者。働く場所：サービス窓口。作業例：症状確認、手続案内、修理部門との連絡。道具：受付システム・製品資料。精細な写実寄りエディトリアルイラスト、横4:3。安全装備、機器の構造、作業姿勢を正確に。人物を職業や性別で固定化しない。文字、ロゴ、透かしなし。実在人物の肖像ではない。",
+    "priority": 5,
+    "category": "service",
+    "requirements": {
+      "format": "webp",
+      "minWidth": 960,
+      "minHeight": 720,
+      "aspectRatio": "4:3",
+      "maxBytes": 450000,
+      "requiresVisualReview": true
+    }
+  },
+  {
+    "id": "baseball-player",
+    "output": "assets/jobs/baseball-player.webp",
+    "status": "pending",
+    "prompt": "日本の児童生徒向け上質な職業図鑑。職業：プロ野球選手。働く場所：野球場・練習施設。作業例：練習、試合、体調管理。道具：野球用具・練習記録。精細な写実寄りエディトリアルイラスト、横4:3。安全装備、機器の構造、作業姿勢を正確に。人物を職業や性別で固定化しない。文字、ロゴ、透かしなし。実在人物の肖像ではない。",
+    "priority": 5,
+    "category": "sports",
+    "requirements": {
+      "format": "webp",
+      "minWidth": 960,
+      "minHeight": 720,
+      "aspectRatio": "4:3",
+      "maxBytes": 450000,
+      "requiresVisualReview": true
+    }
+  },
+  {
+    "id": "football-player",
+    "output": "assets/jobs/football-player.webp",
+    "status": "pending",
+    "prompt": "日本の児童生徒向け上質な職業図鑑。職業：プロサッカー選手。働く場所：競技場・練習施設。作業例：練習、試合、戦術の振り返り。道具：競技用具・映像資料。精細な写実寄りエディトリアルイラスト、横4:3。安全装備、機器の構造、作業姿勢を正確に。人物を職業や性別で固定化しない。文字、ロゴ、透かしなし。実在人物の肖像ではない。",
+    "priority": 5,
+    "category": "sports",
+    "requirements": {
+      "format": "webp",
+      "minWidth": 960,
+      "minHeight": 720,
+      "aspectRatio": "4:3",
+      "maxBytes": 450000,
+      "requiresVisualReview": true
+    }
+  },
+  {
+    "id": "basketball-player",
+    "output": "assets/jobs/basketball-player.webp",
+    "status": "pending",
+    "prompt": "日本の児童生徒向け上質な職業図鑑。職業：プロバスケットボール選手。働く場所：体育館・競技場。作業例：技能練習、試合、振り返り。道具：競技用具・映像資料。精細な写実寄りエディトリアルイラスト、横4:3。安全装備、機器の構造、作業姿勢を正確に。人物を職業や性別で固定化しない。文字、ロゴ、透かしなし。実在人物の肖像ではない。",
+    "priority": 5,
+    "category": "sports",
+    "requirements": {
+      "format": "webp",
+      "minWidth": 960,
+      "minHeight": 720,
+      "aspectRatio": "4:3",
+      "maxBytes": 450000,
+      "requiresVisualReview": true
+    }
+  },
+  {
+    "id": "tennis-coach",
+    "output": "assets/jobs/tennis-coach.webp",
+    "status": "pending",
+    "prompt": "日本の児童生徒向け上質な職業図鑑。職業：テニス指導者。働く場所：テニス施設。作業例：練習準備、技能指導、振り返り。道具：ラケット・指導用具。精細な写実寄りエディトリアルイラスト、横4:3。安全装備、機器の構造、作業姿勢を正確に。人物を職業や性別で固定化しない。文字、ロゴ、透かしなし。実在人物の肖像ではない。",
+    "priority": 5,
+    "category": "sports",
+    "requirements": {
+      "format": "webp",
+      "minWidth": 960,
+      "minHeight": 720,
+      "aspectRatio": "4:3",
+      "maxBytes": 450000,
+      "requiresVisualReview": true
+    }
+  },
+  {
+    "id": "gymnastics-coach",
+    "output": "assets/jobs/gymnastics-coach.webp",
+    "status": "pending",
+    "prompt": "日本の児童生徒向け上質な職業図鑑。職業：体操指導者。働く場所：体育施設。作業例：練習計画、指導、安全確認。道具：体操用具・安全設備。精細な写実寄りエディトリアルイラスト、横4:3。安全装備、機器の構造、作業姿勢を正確に。人物を職業や性別で固定化しない。文字、ロゴ、透かしなし。実在人物の肖像ではない。",
+    "priority": 5,
+    "category": "sports",
+    "requirements": {
+      "format": "webp",
+      "minWidth": 960,
+      "minHeight": 720,
+      "aspectRatio": "4:3",
+      "maxBytes": 450000,
+      "requiresVisualReview": true
+    }
+  },
+  {
+    "id": "martial-arts-instructor",
+    "output": "assets/jobs/martial-arts-instructor.webp",
+    "status": "pending",
+    "prompt": "日本の児童生徒向け上質な職業図鑑。職業：武道指導者。働く場所：道場・学校。作業例：練習準備、指導、振り返り。道具：競技用具・保護具。精細な写実寄りエディトリアルイラスト、横4:3。安全装備、機器の構造、作業姿勢を正確に。人物を職業や性別で固定化しない。文字、ロゴ、透かしなし。実在人物の肖像ではない。",
+    "priority": 5,
+    "category": "sports",
+    "requirements": {
+      "format": "webp",
+      "minWidth": 960,
+      "minHeight": 720,
+      "aspectRatio": "4:3",
+      "maxBytes": 450000,
+      "requiresVisualReview": true
+    }
+  },
+  {
+    "id": "esports-player",
+    "output": "assets/jobs/esports-player.webp",
+    "status": "pending",
+    "prompt": "日本の児童生徒向け上質な職業図鑑。職業：eスポーツ選手。働く場所：競技施設・練習場所。作業例：練習、試合、プレイ分析。道具：ゲーム機器・映像記録。精細な写実寄りエディトリアルイラスト、横4:3。安全装備、機器の構造、作業姿勢を正確に。人物を職業や性別で固定化しない。文字、ロゴ、透かしなし。実在人物の肖像ではない。",
+    "priority": 5,
+    "category": "sports",
+    "requirements": {
+      "format": "webp",
+      "minWidth": 960,
+      "minHeight": 720,
+      "aspectRatio": "4:3",
+      "maxBytes": 450000,
+      "requiresVisualReview": true
+    }
+  },
+  {
+    "id": "esports-event",
+    "output": "assets/jobs/esports-event.webp",
+    "status": "pending",
+    "prompt": "日本の児童生徒向け上質な職業図鑑。職業：eスポーツ大会運営担当者。働く場所：イベント施設。作業例：会場や機材準備、進行管理、連携。道具：競技機器・進行資料。精細な写実寄りエディトリアルイラスト、横4:3。安全装備、機器の構造、作業姿勢を正確に。人物を職業や性別で固定化しない。文字、ロゴ、透かしなし。実在人物の肖像ではない。",
+    "priority": 5,
+    "category": "sports",
+    "requirements": {
+      "format": "webp",
+      "minWidth": 960,
+      "minHeight": 720,
+      "aspectRatio": "4:3",
+      "maxBytes": 450000,
+      "requiresVisualReview": true
+    }
+  },
+  {
+    "id": "sports-scout",
+    "output": "assets/jobs/sports-scout.webp",
+    "status": "pending",
+    "prompt": "日本の児童生徒向け上質な職業図鑑。職業：競技選手調査担当者。働く場所：スポーツチーム。作業例：試合観察、資料整理、報告。道具：試合映像・観察記録。精細な写実寄りエディトリアルイラスト、横4:3。安全装備、機器の構造、作業姿勢を正確に。人物を職業や性別で固定化しない。文字、ロゴ、透かしなし。実在人物の肖像ではない。",
+    "priority": 5,
+    "category": "sports",
+    "requirements": {
+      "format": "webp",
+      "minWidth": 960,
+      "minHeight": 720,
+      "aspectRatio": "4:3",
+      "maxBytes": 450000,
+      "requiresVisualReview": true
+    }
+  },
+  {
+    "id": "sports-psychology-research",
+    "output": "assets/jobs/sports-psychology-research.webp",
+    "status": "pending",
+    "prompt": "日本の児童生徒向け上質な職業図鑑。職業：スポーツ心理研究者。働く場所：大学・研究機関。作業例：研究計画、観察や調査、分析。道具：調査資料・分析ソフト。精細な写実寄りエディトリアルイラスト、横4:3。安全装備、機器の構造、作業姿勢を正確に。人物を職業や性別で固定化しない。文字、ロゴ、透かしなし。実在人物の肖像ではない。",
+    "priority": 5,
+    "category": "sports",
+    "requirements": {
+      "format": "webp",
+      "minWidth": 960,
+      "minHeight": 720,
+      "aspectRatio": "4:3",
+      "maxBytes": 450000,
+      "requiresVisualReview": true
+    }
+  },
+  {
+    "id": "conference-interpreter",
+    "output": "assets/jobs/conference-interpreter.webp",
+    "status": "pending",
+    "prompt": "日本の児童生徒向け上質な職業図鑑。職業：会議通訳者。働く場所：会議施設・オンライン会議。作業例：資料準備、通訳、用語確認。道具：用語資料・音声機器。精細な写実寄りエディトリアルイラスト、横4:3。安全装備、機器の構造、作業姿勢を正確に。人物を職業や性別で固定化しない。文字、ロゴ、透かしなし。実在人物の肖像ではない。",
+    "priority": 5,
+    "category": "international",
+    "requirements": {
+      "format": "webp",
+      "minWidth": 960,
+      "minHeight": 720,
+      "aspectRatio": "4:3",
+      "maxBytes": 450000,
+      "requiresVisualReview": true
+    }
+  },
+  {
+    "id": "medical-interpreter",
+    "output": "assets/jobs/medical-interpreter.webp",
+    "status": "pending",
+    "prompt": "日本の児童生徒向け上質な職業図鑑。職業：医療通訳者。働く場所：医療機関など。作業例：用語確認、通訳、関係者との連携。道具：医療用語資料・記録。精細な写実寄りエディトリアルイラスト、横4:3。安全装備、機器の構造、作業姿勢を正確に。人物を職業や性別で固定化しない。文字、ロゴ、透かしなし。実在人物の肖像ではない。",
+    "priority": 5,
+    "category": "international",
+    "requirements": {
+      "format": "webp",
+      "minWidth": 960,
+      "minHeight": 720,
+      "aspectRatio": "4:3",
+      "maxBytes": 450000,
+      "requiresVisualReview": true
+    }
+  },
+  {
+    "id": "technical-translator",
+    "output": "assets/jobs/technical-translator.webp",
+    "status": "pending",
+    "prompt": "日本の児童生徒向け上質な職業図鑑。職業：技術翻訳担当者。働く場所：翻訳会社・企業。作業例：用語調査、翻訳、原文照合。道具：技術資料・辞書。精細な写実寄りエディトリアルイラスト、横4:3。安全装備、機器の構造、作業姿勢を正確に。人物を職業や性別で固定化しない。文字、ロゴ、透かしなし。実在人物の肖像ではない。",
+    "priority": 5,
+    "category": "international",
+    "requirements": {
+      "format": "webp",
+      "minWidth": 960,
+      "minHeight": 720,
+      "aspectRatio": "4:3",
+      "maxBytes": 450000,
+      "requiresVisualReview": true
+    }
+  },
+  {
+    "id": "literary-translator",
+    "output": "assets/jobs/literary-translator.webp",
+    "status": "pending",
+    "prompt": "日本の児童生徒向け上質な職業図鑑。職業：文芸翻訳者。働く場所：出版社・制作場所。作業例：作品理解、翻訳、推敲。道具：原文・辞書。精細な写実寄りエディトリアルイラスト、横4:3。安全装備、機器の構造、作業姿勢を正確に。人物を職業や性別で固定化しない。文字、ロゴ、透かしなし。実在人物の肖像ではない。",
+    "priority": 5,
+    "category": "international",
+    "requirements": {
+      "format": "webp",
+      "minWidth": 960,
+      "minHeight": 720,
+      "aspectRatio": "4:3",
+      "maxBytes": 450000,
+      "requiresVisualReview": true
+    }
+  },
+  {
+    "id": "localization-tester",
+    "output": "assets/jobs/localization-tester.webp",
+    "status": "pending",
+    "prompt": "日本の児童生徒向け上質な職業図鑑。職業：多言語製品検証担当者。働く場所：IT・製造企業。作業例：表示確認、操作検証、報告。道具：検証端末・翻訳資料。精細な写実寄りエディトリアルイラスト、横4:3。安全装備、機器の構造、作業姿勢を正確に。人物を職業や性別で固定化しない。文字、ロゴ、透かしなし。実在人物の肖像ではない。",
+    "priority": 5,
+    "category": "international",
+    "requirements": {
+      "format": "webp",
+      "minWidth": 960,
+      "minHeight": 720,
+      "aspectRatio": "4:3",
+      "maxBytes": 450000,
+      "requiresVisualReview": true
+    }
+  },
+  {
+    "id": "international-relief-logistics",
+    "output": "assets/jobs/international-relief-logistics.webp",
+    "status": "pending",
+    "prompt": "日本の児童生徒向け上質な職業図鑑。職業：国際人道支援物流担当者。働く場所：支援団体。作業例：需要情報確認、物資手配、関係者連携。道具：輸送資料・物資台帳。精細な写実寄りエディトリアルイラスト、横4:3。安全装備、機器の構造、作業姿勢を正確に。人物を職業や性別で固定化しない。文字、ロゴ、透かしなし。実在人物の肖像ではない。",
+    "priority": 5,
+    "category": "international",
+    "requirements": {
+      "format": "webp",
+      "minWidth": 960,
+      "minHeight": 720,
+      "aspectRatio": "4:3",
+      "maxBytes": 450000,
+      "requiresVisualReview": true
+    }
+  },
+  {
+    "id": "study-abroad-advisor",
+    "output": "assets/jobs/study-abroad-advisor.webp",
+    "status": "pending",
+    "prompt": "日本の児童生徒向け上質な職業図鑑。職業：留学相談担当者。働く場所：教育機関・相談組織。作業例：希望確認、情報案内、手続支援。道具：学校資料・案内資料。精細な写実寄りエディトリアルイラスト、横4:3。安全装備、機器の構造、作業姿勢を正確に。人物を職業や性別で固定化しない。文字、ロゴ、透かしなし。実在人物の肖像ではない。",
+    "priority": 5,
+    "category": "international",
+    "requirements": {
+      "format": "webp",
+      "minWidth": 960,
+      "minHeight": 720,
+      "aspectRatio": "4:3",
+      "maxBytes": 450000,
+      "requiresVisualReview": true
+    }
+  },
+  {
+    "id": "travel-product-marketing",
+    "output": "assets/jobs/travel-product-marketing.webp",
+    "status": "pending",
+    "prompt": "日本の児童生徒向け上質な職業図鑑。職業：旅行商品販売企画担当者。働く場所：旅行企業。作業例：市場調査、企画、販売結果確認。道具：旅行資料・販売データ。精細な写実寄りエディトリアルイラスト、横4:3。安全装備、機器の構造、作業姿勢を正確に。人物を職業や性別で固定化しない。文字、ロゴ、透かしなし。実在人物の肖像ではない。",
+    "priority": 5,
+    "category": "international",
+    "requirements": {
+      "format": "webp",
+      "minWidth": 960,
+      "minHeight": 720,
+      "aspectRatio": "4:3",
+      "maxBytes": 450000,
+      "requiresVisualReview": true
+    }
+  },
+  {
+    "id": "cruise-passenger-service",
+    "output": "assets/jobs/cruise-passenger-service.webp",
+    "status": "pending",
+    "prompt": "日本の児童生徒向け上質な職業図鑑。職業：クルーズ船旅客サービス担当者。働く場所：クルーズ船。作業例：案内、利用者対応、関係者連携。道具：案内資料・通信機器。精細な写実寄りエディトリアルイラスト、横4:3。安全装備、機器の構造、作業姿勢を正確に。人物を職業や性別で固定化しない。文字、ロゴ、透かしなし。実在人物の肖像ではない。",
+    "priority": 5,
+    "category": "international",
+    "requirements": {
+      "format": "webp",
+      "minWidth": 960,
+      "minHeight": 720,
+      "aspectRatio": "4:3",
+      "maxBytes": 450000,
+      "requiresVisualReview": true
+    }
+  },
+  {
+    "id": "cultural-exchange-planner",
+    "output": "assets/jobs/cultural-exchange-planner.webp",
+    "status": "pending",
+    "prompt": "日本の児童生徒向け上質な職業図鑑。職業：国際文化交流企画担当者。働く場所：文化交流団体。作業例：企画、関係者調整、活動運営。道具：企画資料・交流教材。精細な写実寄りエディトリアルイラスト、横4:3。安全装備、機器の構造、作業姿勢を正確に。人物を職業や性別で固定化しない。文字、ロゴ、透かしなし。実在人物の肖像ではない。",
+    "priority": 5,
+    "category": "international",
+    "requirements": {
+      "format": "webp",
+      "minWidth": 960,
+      "minHeight": 720,
+      "aspectRatio": "4:3",
+      "maxBytes": 450000,
+      "requiresVisualReview": true
+    }
+  },
+  {
+    "id": "quantum-computing-research",
+    "output": "assets/jobs/quantum-computing-research.webp",
+    "status": "pending",
+    "prompt": "日本の児童生徒向け上質な職業図鑑。職業：量子計算研究者。働く場所：大学・研究機関。作業例：理論検討、計算や実験の分析、報告。道具：研究資料・計算機。精細な写実寄りエディトリアルイラスト、横4:3。安全装備、機器の構造、作業姿勢を正確に。人物を職業や性別で固定化しない。文字、ロゴ、透かしなし。実在人物の肖像ではない。",
+    "priority": 5,
+    "category": "future",
+    "requirements": {
+      "format": "webp",
+      "minWidth": 960,
+      "minHeight": 720,
+      "aspectRatio": "4:3",
+      "maxBytes": 450000,
+      "requiresVisualReview": true
+    }
+  },
+  {
+    "id": "space-debris-research",
+    "output": "assets/jobs/space-debris-research.webp",
+    "status": "pending",
+    "prompt": "日本の児童生徒向け上質な職業図鑑。職業：宇宙ごみ研究担当者。働く場所：研究機関・宇宙関連企業。作業例：観測資料確認、軌道情報分析、研究報告。道具：軌道データ・解析ソフト。精細な写実寄りエディトリアルイラスト、横4:3。安全装備、機器の構造、作業姿勢を正確に。人物を職業や性別で固定化しない。文字、ロゴ、透かしなし。実在人物の肖像ではない。",
+    "priority": 5,
+    "category": "future",
+    "requirements": {
+      "format": "webp",
+      "minWidth": 960,
+      "minHeight": 720,
+      "aspectRatio": "4:3",
+      "maxBytes": 450000,
+      "requiresVisualReview": true
+    }
+  },
+  {
+    "id": "satellite-data-analyst",
+    "output": "assets/jobs/satellite-data-analyst.webp",
+    "status": "pending",
+    "prompt": "日本の児童生徒向け上質な職業図鑑。職業：衛星データ分析担当者。働く場所：研究機関・企業。作業例：データ整理、画像や数値の分析、報告。道具：衛星データ・解析ソフト。精細な写実寄りエディトリアルイラスト、横4:3。安全装備、機器の構造、作業姿勢を正確に。人物を職業や性別で固定化しない。文字、ロゴ、透かしなし。実在人物の肖像ではない。",
+    "priority": 5,
+    "category": "future",
+    "requirements": {
+      "format": "webp",
+      "minWidth": 960,
+      "minHeight": 720,
+      "aspectRatio": "4:3",
+      "maxBytes": 450000,
+      "requiresVisualReview": true
+    }
+  },
+  {
+    "id": "precision-agriculture",
+    "output": "assets/jobs/precision-agriculture.webp",
+    "status": "pending",
+    "prompt": "日本の児童生徒向け上質な職業図鑑。職業：精密農業技術担当者。働く場所：農業関連企業・研究施設。作業例：データ確認、技術検討、現場評価。道具：センサー・管理ソフト。精細な写実寄りエディトリアルイラスト、横4:3。安全装備、機器の構造、作業姿勢を正確に。人物を職業や性別で固定化しない。文字、ロゴ、透かしなし。実在人物の肖像ではない。",
+    "priority": 5,
+    "category": "future",
+    "requirements": {
+      "format": "webp",
+      "minWidth": 960,
+      "minHeight": 720,
+      "aspectRatio": "4:3",
+      "maxBytes": 450000,
+      "requiresVisualReview": true
+    }
+  },
+  {
+    "id": "smart-building",
+    "output": "assets/jobs/smart-building.webp",
+    "status": "pending",
+    "prompt": "日本の児童生徒向け上質な職業図鑑。職業：建物スマート化技術担当者。働く場所：設備企業・建物。作業例：設備情報整理、制御の検討、運用確認。道具：設備データ・管理ソフト。精細な写実寄りエディトリアルイラスト、横4:3。安全装備、機器の構造、作業姿勢を正確に。人物を職業や性別で固定化しない。文字、ロゴ、透かしなし。実在人物の肖像ではない。",
+    "priority": 5,
+    "category": "future",
+    "requirements": {
+      "format": "webp",
+      "minWidth": 960,
+      "minHeight": 720,
+      "aspectRatio": "4:3",
+      "maxBytes": 450000,
+      "requiresVisualReview": true
+    }
+  },
+  {
+    "id": "battery-recycling",
+    "output": "assets/jobs/battery-recycling.webp",
+    "status": "pending",
+    "prompt": "日本の児童生徒向け上質な職業図鑑。職業：蓄電池再資源化担当者。働く場所：資源化施設・研究所。作業例：材料情報確認、工程管理、品質評価。道具：管理設備・分析資料。精細な写実寄りエディトリアルイラスト、横4:3。安全装備、機器の構造、作業姿勢を正確に。人物を職業や性別で固定化しない。文字、ロゴ、透かしなし。実在人物の肖像ではない。",
+    "priority": 5,
+    "category": "future",
+    "requirements": {
+      "format": "webp",
+      "minWidth": 960,
+      "minHeight": 720,
+      "aspectRatio": "4:3",
+      "maxBytes": 450000,
+      "requiresVisualReview": true
+    }
+  },
+  {
+    "id": "robot-maintenance",
+    "output": "assets/jobs/robot-maintenance.webp",
+    "status": "pending",
+    "prompt": "日本の児童生徒向け上質な職業図鑑。職業：サービスロボット保守担当者。働く場所：機器企業・施設。作業例：状態確認、点検、動作検証。道具：点検工具・管理端末。精細な写実寄りエディトリアルイラスト、横4:3。安全装備、機器の構造、作業姿勢を正確に。人物を職業や性別で固定化しない。文字、ロゴ、透かしなし。実在人物の肖像ではない。",
+    "priority": 5,
+    "category": "future",
+    "requirements": {
+      "format": "webp",
+      "minWidth": 960,
+      "minHeight": 720,
+      "aspectRatio": "4:3",
+      "maxBytes": 450000,
+      "requiresVisualReview": true
+    }
+  },
+  {
+    "id": "ai-evaluation",
+    "output": "assets/jobs/ai-evaluation.webp",
+    "status": "pending",
+    "prompt": "日本の児童生徒向け上質な職業図鑑。職業：AI評価担当者。働く場所：IT企業・研究所。作業例：評価条件設定、出力確認、結果報告。道具：評価データ・検証ツール。精細な写実寄りエディトリアルイラスト、横4:3。安全装備、機器の構造、作業姿勢を正確に。人物を職業や性別で固定化しない。文字、ロゴ、透かしなし。実在人物の肖像ではない。",
+    "priority": 5,
+    "category": "future",
+    "requirements": {
+      "format": "webp",
+      "minWidth": 960,
+      "minHeight": 720,
+      "aspectRatio": "4:3",
+      "maxBytes": 450000,
+      "requiresVisualReview": true
+    }
+  },
+  {
+    "id": "renewable-planning",
+    "output": "assets/jobs/renewable-planning.webp",
+    "status": "pending",
+    "prompt": "日本の児童生徒向け上質な職業図鑑。職業：地域エネルギー計画担当者。働く場所：自治体・企業。作業例：利用状況調査、計画比較、関係者調整。道具：エネルギー資料・地図。精細な写実寄りエディトリアルイラスト、横4:3。安全装備、機器の構造、作業姿勢を正確に。人物を職業や性別で固定化しない。文字、ロゴ、透かしなし。実在人物の肖像ではない。",
+    "priority": 5,
+    "category": "future",
+    "requirements": {
+      "format": "webp",
+      "minWidth": 960,
+      "minHeight": 720,
+      "aspectRatio": "4:3",
+      "maxBytes": 450000,
+      "requiresVisualReview": true
+    }
+  },
+  {
+    "id": "sustainable-materials",
+    "output": "assets/jobs/sustainable-materials.webp",
+    "status": "pending",
+    "prompt": "日本の児童生徒向け上質な職業図鑑。職業：持続可能材料開発担当者。働く場所：メーカー・研究所。作業例：材料調査、試作、性能評価。道具：試験設備・材料資料。精細な写実寄りエディトリアルイラスト、横4:3。安全装備、機器の構造、作業姿勢を正確に。人物を職業や性別で固定化しない。文字、ロゴ、透かしなし。実在人物の肖像ではない。",
+    "priority": 5,
+    "category": "future",
+    "requirements": {
+      "format": "webp",
+      "minWidth": 960,
+      "minHeight": 720,
+      "aspectRatio": "4:3",
+      "maxBytes": 450000,
+      "requiresVisualReview": true
+    }
   }
 ]
