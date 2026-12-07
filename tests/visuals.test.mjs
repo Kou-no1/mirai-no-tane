@@ -11,7 +11,7 @@ test("31 GPT Images slots have unique stable IDs and correct file paths",()=>{
  assert.equal(visualMarkup("unknown"),"");
 });
 test("learning illustrations do not use SVG and pending locations are text-only",()=>{
- for(const file of ["app.mjs","town-art.mjs","path-ui.mjs","life-ui.mjs","school-ui.mjs","future-ui.mjs","visuals.mjs"]){const source=fs.readFileSync(new URL("../"+file,import.meta.url),"utf8");assert.doesNotMatch(source,/<svg\b/i);}
+ for(const file of ["app.mjs","town-art.mjs","path-ui.mjs","life-ui.mjs","school-ui.mjs","future-ui.mjs","future-meeting-ui.mjs","visuals.mjs"]){const source=fs.readFileSync(new URL("../"+file,import.meta.url),"utf8");assert.doesNotMatch(source,/<svg\b/i);}
  assert.equal(landmark("school"),visualMarkup("town-school",{className:"landmark"}));
 });
 test("registered visual files match manifest, dimensions, and checks",()=>assert.deepEqual(auditVisuals().issues,[]));
