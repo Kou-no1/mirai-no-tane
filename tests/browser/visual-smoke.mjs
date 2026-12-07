@@ -9,6 +9,7 @@ try{
   await p.goto(origin+"/#"+route);await p.locator(selector).waitFor();assert.equal(await p.locator("#main svg").count(),0);
   for(const img of await p.locator("#main img.generated-visual").all()){await img.scrollIntoViewIfNeeded();await img.evaluate(el=>el.decode());assert.ok(await img.evaluate(el=>el.naturalWidth>0));}
  }
+ await p.goto(origin+"/#library");await p.locator("#search").waitFor();await p.getByRole("button",{name:"イラスト掲載済み",exact:true}).click();await p.locator("#results").waitFor();for(const img of await p.locator("#results img[data-image]").all()){await img.scrollIntoViewIfNeeded();await img.evaluate(el=>el.decode());assert.ok(await img.evaluate(el=>el.naturalWidth>=960));}assert.equal(await p.locator("#results .placeholder").count(),0);await p.locator('[data-action="illustrated"][data-id="all"]').click();
  await p.setViewportSize({width:360,height:800});await p.goto(origin+"/#home");await p.locator(".hero").waitFor();assert.ok(await p.evaluate(()=>document.documentElement.scrollWidth<=document.documentElement.clientWidth+2));assert.deepEqual(errors,[]);
  console.log("Raster visual smoke passed: six routes, no SVG art, visible registered images and responsive home");
 }finally{if(browser)await browser.close();server.kill();}

@@ -98,3 +98,6 @@
 .mono .generated-visual{filter:grayscale(1)}
 .job .placeholder{height:110px;border:1px dashed #ccd7d8;background:#f5f7f5;color:var(--muted);font-size:.8rem}
 @media(max-width:760px){.hero.hero-illustrated{grid-template-columns:1fr}.hero-illustrated .hero-art{min-height:0;height:auto;aspect-ratio:3/2}.hero-illustrated .hero-copy{padding:22px}.path-hero .path-hero-art{max-width:360px}}
+
+/* Phase 7B: maintain the original crop of approved occupational artwork. */
+.illustration-filter{margin:12px 0 16px}.job .job-art{width:100%;height:auto;aspect-ratio:4/3;object-fit:contain;border-radius:10px;background:#e9eeed;margin-bottom:10px}.book-visual .job-art{aspect-ratio:4/3;object-fit:contain}.job .job-title:focus-visible{border-radius:10px}

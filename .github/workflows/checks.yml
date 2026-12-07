@@ -18,6 +18,7 @@ jobs:
       - run: node --check tools/audit-images.mjs
       - run: node tools/audit-images.mjs
       - run: node tools/audit-visuals.mjs
+      - run: node --check tools/import-image-batch.mjs
       - run: node --test tests/*.test.mjs
 
   browser-smoke:

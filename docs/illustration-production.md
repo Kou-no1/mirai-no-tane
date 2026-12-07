@@ -16,3 +16,11 @@
 
 ## Phase 7A 画面用イラスト
 職業図鑑の画像とは別に `visual-manifest.mjs` で26件を管理する。すべてGPT Imagesで描く。UI文字・枠・メニューを含んだ生成モックは採用しない。実画像をWebP化した後、`node tools/register-visual.mjs <ID> <WebPファイル> --generation-id <生成ID>` で実体と寸法・ハッシュを登録する。目視で対象・品質・文字/ロゴ・児童生徒向けの適切性を確認した場合だけ `--approve --visual-checked --reviewer <確認者> --review-date YYYY-MM-DD` を追加する。`node tools/audit-visuals.mjs` で検査する。画像を公開可能な状態にした際はキャッシュを更新する。承認前の実画像は表示しない。
+
+## Phase 7B 一括登録
+ZIPを展開したフォルダに batch.json と images/job/<職業ID>.webp または images/visual/<画面素材ID>.webp を配置する。
+- 検査のみ：`node tools/import-image-batch.mjs <展開先> --dry-run --approve`
+- 目視審査の記録があり、確認済み画像として登録する場合：`node tools/import-image-batch.mjs <展開先> --approve`
+- 未審査なら --approve を付けずに staged にする。既存承認済み画像を置換するには、別途 --replace と --approve が必要。
+- SHA-256、サイズ、寸法、ID、制作元、重複、既存登録との整合性を全件検証してから更新する。検査失敗時は原稿と画像を維持する。キャッシュのリビジョンを自動更新し、承認済みホーム画像だけを初期キャッシュ対象に追加。その他は閲覧時に読み込む。
+- 目視審査の記録は本物の生成画像を確認して作る。自動検査は職務・人体の正しさを保証しない。登録前に端末に保存されている素材を別途開き、誤りや生成元を確認する。
