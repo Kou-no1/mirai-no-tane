@@ -13,3 +13,6 @@
 5. 問題のないもののみ双方を approved にする。node tools/audit-images.mjs と node --test tests/*.test.mjs を実行。未制作・未審査画像は公開図鑑に表示しない。
 ## 注意
 画像生成の実体・目視審査を捏造しない。AI画像は写真ではないことを表示する。テスト用の疑似WebPヘッダーは一時ディレクトリ内のユニットテストにのみ使用し、図鑑の画像に使わない。
+
+## Phase 7A 画面用イラスト
+職業図鑑の画像とは別に `visual-manifest.mjs` で26件を管理する。すべてGPT Imagesで描く。UI文字・枠・メニューを含んだ生成モックは採用しない。実画像をWebP化した後、`node tools/register-visual.mjs <ID> <WebPファイル> --generation-id <生成ID>` で実体と寸法・ハッシュを登録する。目視で対象・品質・文字/ロゴ・児童生徒向けの適切性を確認した場合だけ `--approve --visual-checked --reviewer <確認者> --review-date YYYY-MM-DD` を追加する。`node tools/audit-visuals.mjs` で検査する。画像を公開可能な状態にした際はキャッシュを更新する。承認前の実画像は表示しない。
