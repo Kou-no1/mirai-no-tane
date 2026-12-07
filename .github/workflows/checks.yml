@@ -14,7 +14,7 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
-      - run: node --check app.mjs && node --check core.mjs && node --check compass-v3.mjs && node --check compass-bank.mjs && node --check learning-map.mjs && node --check adventure-data.mjs && node --check adventure.mjs && node --check town-art.mjs && node --check practice-games.mjs && node --check career-simulations.mjs && node --check school-data.mjs && node --check school.mjs && node --check school-ui.mjs && node --check sw.js
+      - run: node --check app.mjs && node --check core.mjs && node --check compass-v3.mjs && node --check compass-bank.mjs && node --check learning-map.mjs && node --check adventure-data.mjs && node --check adventure.mjs && node --check town-art.mjs && node --check practice-games.mjs && node --check career-simulations.mjs && node --check school-data.mjs && node --check school.mjs && node --check school-ui.mjs && node --check path-data.mjs && node --check path-state.mjs && node --check path-ui.mjs && node --check sw.js
       - run: node --check tools/audit-images.mjs
       - run: node tools/audit-images.mjs
       - run: node --test tests/*.test.mjs
@@ -30,3 +30,4 @@ jobs:
       - run: npm install --no-save --no-package-lock playwright@1.56.1
       - run: npx playwright install --with-deps chromium
       - run: node tests/browser/school-smoke.mjs
+      - run: node tests/browser/path-smoke.mjs
