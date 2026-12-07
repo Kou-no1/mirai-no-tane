@@ -19,6 +19,8 @@ jobs:
       - run: node tools/audit-images.mjs
       - run: node tools/audit-visuals.mjs
       - run: node --check tools/import-image-batch.mjs
+      - run: node --check tools/verify-image-decode.mjs
+      - run: python3 -m unittest discover -s tests -p test_image_inbox.py
       - run: node --test tests/*.test.mjs
 
   browser-smoke:

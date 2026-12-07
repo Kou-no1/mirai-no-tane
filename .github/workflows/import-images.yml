@@ -1,0 +1,77 @@
+name: Import reviewed GPT Images batch
+on:
+  push:
+    branches: [image-inbox]
+    paths:
+      - 'incoming-images/reviewed/*.zip'
+      - 'incoming-images/staged/*.zip'
+  workflow_dispatch:
+    inputs:
+      archive:
+        description: 'ZIP path on image-inbox (incoming-images/reviewed/<name>.zip or staged/<name>.zip)'
+        required: true
+        type: string
+permissions:
+  contents: read
+concurrency:
+  group: mirai-image-import-main
+  cancel-in-progress: false
+jobs:
+  import-images:
+    if: (github.event_name == 'push' && github.ref == 'refs/heads/image-inbox') || (github.event_name == 'workflow_dispatch' && github.ref == 'refs/heads/main')
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Read image-inbox ZIP without checking out its code
+        id: inbox
+        run: |
+          git fetch --no-tags origin refs/heads/image-inbox:refs/remotes/origin/image-inbox
+          python3 tools/image_inbox.py --output "$RUNNER_TEMP/mirai-batch"
+      - name: Validate manifest, hashes and approval state
+        env:
+          IMPORT_MODE: ${{ steps.inbox.outputs.mode }}
+        run: |
+          args=(--dry-run)
+          if [ "$IMPORT_MODE" = reviewed ]; then args+=(--approve); fi
+          node tools/import-image-batch.mjs "$RUNNER_TEMP/mirai-batch" "${args[@]}"
+      - name: Decode every actual image
+        run: |
+          npm install --no-save --no-package-lock playwright@1.56.1
+          npx playwright install --with-deps chromium
+          node tools/verify-image-decode.mjs "$RUNNER_TEMP/mirai-batch"
+      - name: Apply batch locally and check integrity
+        env:
+          IMPORT_MODE: ${{ steps.inbox.outputs.mode }}
+        run: |
+          args=()
+          if [ "$IMPORT_MODE" = reviewed ]; then args+=(--approve); fi
+          node tools/import-image-batch.mjs "$RUNNER_TEMP/mirai-batch" "${args[@]}"
+          node tools/audit-images.mjs
+          node tools/audit-visuals.mjs
+          python3 -m unittest discover -s tests -p test_image_inbox.py
+          node --test tests/*.test.mjs
+      - name: Verify app routes in Chromium
+        run: |
+          node tests/browser/school-smoke.mjs
+          node tests/browser/path-smoke.mjs
+          node tests/browser/life-smoke.mjs
+          node tests/browser/catalog-smoke.mjs
+          node tests/browser/visual-smoke.mjs
+      - name: Commit only validated image changes to main
+        env:
+          IMPORT_MODE: ${{ steps.inbox.outputs.mode }}
+          IMPORT_COUNT: ${{ steps.inbox.outputs.count }}
+        run: |
+          git add -- data/jobs.json data/illustration-queue.json visual-manifest.mjs sw.js assets/
+          if git diff --cached --quiet; then echo "Already registered; no changes"; exit 0; fi
+          git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" commit -m "Import GPT Images batch: $IMPORT_COUNT ($IMPORT_MODE)"
+          git push origin HEAD:refs/heads/main
