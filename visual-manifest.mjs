@@ -3,7 +3,7 @@ export const VISUAL_ASSETS = [
     "id": "hero-career-town",
     "label": "ホームのメインビジュアル",
     "path": "assets/visuals/hero-career-town.webp",
-    "status": "pending",
+    "status": "approved",
     "generator": "GPT Images",
     "spec": {
       "aspectRatio": "3:2",
@@ -11,7 +11,25 @@ export const VISUAL_ASSETS = [
       "minHeight": 800,
       "maxBytes": 550000
     },
-    "prompt": "児童生徒向け上質な職業図鑑アプリの精細なデジタルイラスト。多様な仕事と学びがつながる明るい日本の街、学校、工房、研究所、病院などの精細な風景。自然光、読みやすい構図、温かく落ち着いた色彩、子どもっぽすぎない写実寄りの絵。文字、UI、ロゴ、透かしなし。3:2構図。"
+    "prompt": "児童生徒向け上質な職業図鑑アプリの精細なデジタルイラスト。多様な仕事と学びがつながる明るい日本の街、学校、工房、研究所、病院などの精細な風景。自然光、読みやすい構図、温かく落ち着いた色彩、子どもっぽすぎない写実寄りの絵。文字、UI、ロゴ、透かしなし。3:2構図。",
+    "generationId": "8ce0e9b0-8cb9-4fff-a59d-8a168b0a9d88",
+    "asset": {
+      "width": 1440,
+      "height": 960,
+      "bytes": 426386,
+      "sha256": "aced66053490574c902ac98115e5424a94fd79dad21bf81d4860ab59fbf04a09"
+    },
+    "review": {
+      "reviewer": "ChatGPT editorial visual inspection",
+      "date": "2026-12-07",
+      "passed": true,
+      "checks": [
+        "subject",
+        "quality",
+        "text-and-logo",
+        "appropriateness"
+      ]
+    }
   },
   {
     "id": "module-library",
