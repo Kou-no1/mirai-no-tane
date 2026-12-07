@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 2,
+  "schemaVersion": 3,
   "categories": [
     {
       "id": "health",
@@ -6571,6 +6571,6456 @@
         "sources": [],
         "researchLinks": [
           "https://shigoto.mhlw.go.jp/User/"
+        ]
+      },
+      "detail": {
+        "aliases": []
+      }
+    },
+    {
+      "id": "midwife",
+      "category": "health",
+      "name": "助産師",
+      "kana": "じょさんし",
+      "summary": "妊娠・出産と産後の生活を支える。",
+      "tasks": [
+        "健康相談",
+        "出産の支援",
+        "育児相談"
+      ],
+      "challenge": "母子の状態に応じた判断と連携",
+      "subjects": "理科・保健",
+      "tags": [
+        "人を助ける",
+        "観察する",
+        "話す"
+      ],
+      "workplace": "病院・助産所",
+      "tools": "健康記録・診療用具",
+      "related": [
+        "nurse",
+        "dental-hygienist",
+        "dentist",
+        "medical-clerk",
+        "occupational-therapist"
+      ],
+      "image": {
+        "path": "assets/jobs/midwife.webp",
+        "status": "pending"
+      },
+      "review": {
+        "status": "draft",
+        "sources": [],
+        "researchLinks": [
+          "https://shigoto.mhlw.go.jp/User/",
+          "https://shigoto.mhlw.go.jp/User/Search/Field?mode=Web"
+        ]
+      },
+      "detail": {
+        "aliases": []
+      }
+    },
+    {
+      "id": "public-health-nurse",
+      "category": "health",
+      "name": "保健師",
+      "kana": "ほけんし",
+      "summary": "地域や職場の人々の健康づくりを支える。",
+      "tasks": [
+        "健康相談",
+        "地域調査",
+        "保健活動"
+      ],
+      "challenge": "生活背景に合わせた支援",
+      "subjects": "保健・社会",
+      "tags": [
+        "人を助ける",
+        "調べる",
+        "話す"
+      ],
+      "workplace": "自治体・企業",
+      "tools": "相談記録・統計資料",
+      "related": [
+        "dental-hygienist",
+        "dietitian",
+        "doctor",
+        "medical-clerk",
+        "midwife"
+      ],
+      "image": {
+        "path": "assets/jobs/public-health-nurse.webp",
+        "status": "pending"
+      },
+      "review": {
+        "status": "draft",
+        "sources": [],
+        "researchLinks": [
+          "https://shigoto.mhlw.go.jp/User/",
+          "https://shigoto.mhlw.go.jp/User/Search/Field?mode=Web"
+        ]
+      },
+      "detail": {
+        "aliases": []
+      }
+    },
+    {
+      "id": "dental-hygienist",
+      "category": "health",
+      "name": "歯科衛生士",
+      "kana": "しかえいせいし",
+      "summary": "歯と口の健康を守るための支援をする。",
+      "tasks": [
+        "口腔ケア",
+        "歯科診療補助",
+        "予防指導"
+      ],
+      "challenge": "感染対策と丁寧な説明",
+      "subjects": "理科・保健",
+      "tags": [
+        "人を助ける",
+        "正確に作業する",
+        "話す"
+      ],
+      "workplace": "歯科医院など",
+      "tools": "歯科用器具・模型",
+      "related": [
+        "medical-clerk",
+        "dentist",
+        "midwife",
+        "nurse",
+        "orthoptist"
+      ],
+      "image": {
+        "path": "assets/jobs/dental-hygienist.webp",
+        "status": "pending"
+      },
+      "review": {
+        "status": "draft",
+        "sources": [],
+        "researchLinks": [
+          "https://shigoto.mhlw.go.jp/User/",
+          "https://shigoto.mhlw.go.jp/User/Search/Field?mode=Web"
+        ]
+      },
+      "detail": {
+        "aliases": []
+      }
+    },
+    {
+      "id": "dental-technician",
+      "category": "health",
+      "name": "歯科技工士",
+      "kana": "しかぎこうし",
+      "summary": "歯科医師の指示に基づき入れ歯などを作る。",
+      "tasks": [
+        "模型確認",
+        "製作",
+        "仕上げ"
+      ],
+      "challenge": "細かな形やかみ合わせへの配慮",
+      "subjects": "理科・技術",
+      "tags": [
+        "作る",
+        "正確に作業する",
+        "観察する"
+      ],
+      "workplace": "歯科技工所など",
+      "tools": "歯型模型・加工器具",
+      "related": [
+        "dentist",
+        "lab-tech",
+        "orthoptist",
+        "prosthetist",
+        "clinical-engineer"
+      ],
+      "image": {
+        "path": "assets/jobs/dental-technician.webp",
+        "status": "pending"
+      },
+      "review": {
+        "status": "draft",
+        "sources": [],
+        "researchLinks": [
+          "https://shigoto.mhlw.go.jp/User/",
+          "https://shigoto.mhlw.go.jp/User/Search/Field?mode=Web"
+        ]
+      },
+      "detail": {
+        "aliases": []
+      }
+    },
+    {
+      "id": "clinical-engineer",
+      "category": "health",
+      "name": "臨床工学技士",
+      "kana": "りんしょうこうがくぎし",
+      "summary": "医療機器の操作や保守を通して診療を支える。",
+      "tasks": [
+        "機器点検",
+        "操作",
+        "安全管理"
+      ],
+      "challenge": "機器の安全と医療チームとの連携",
+      "subjects": "理科・数学",
+      "tags": [
+        "守る",
+        "正確に作業する",
+        "考える"
+      ],
+      "workplace": "病院",
+      "tools": "医療機器・点検記録",
+      "related": [
+        "radiology-tech",
+        "dental-hygienist",
+        "dental-technician",
+        "dentist",
+        "dietitian"
+      ],
+      "image": {
+        "path": "assets/jobs/clinical-engineer.webp",
+        "status": "pending"
+      },
+      "review": {
+        "status": "draft",
+        "sources": [],
+        "researchLinks": [
+          "https://shigoto.mhlw.go.jp/User/",
+          "https://shigoto.mhlw.go.jp/User/Search/Field?mode=Web"
+        ]
+      },
+      "detail": {
+        "aliases": []
+      }
+    },
+    {
+      "id": "orthoptist",
+      "category": "health",
+      "name": "視能訓練士",
+      "kana": "しのうくんれんし",
+      "summary": "目の見え方や視機能の検査と訓練を支える。",
+      "tasks": [
+        "視機能検査",
+        "訓練",
+        "結果記録"
+      ],
+      "challenge": "年齢や見え方の違いへの配慮",
+      "subjects": "理科・保健",
+      "tags": [
+        "観察する",
+        "正確に作業する",
+        "人を助ける"
+      ],
+      "workplace": "眼科など",
+      "tools": "視力検査器具・訓練用具",
+      "related": [
+        "dentist",
+        "dental-hygienist",
+        "dental-technician",
+        "lab-tech",
+        "medical-clerk"
+      ],
+      "image": {
+        "path": "assets/jobs/orthoptist.webp",
+        "status": "pending"
+      },
+      "review": {
+        "status": "draft",
+        "sources": [],
+        "researchLinks": [
+          "https://shigoto.mhlw.go.jp/User/",
+          "https://shigoto.mhlw.go.jp/User/Search/Field?mode=Web"
+        ]
+      },
+      "detail": {
+        "aliases": []
+      }
+    },
+    {
+      "id": "medical-clerk",
+      "category": "health",
+      "name": "医療事務員",
+      "kana": "いりょうじむいん",
+      "summary": "医療機関の受付や会計などを支える。",
+      "tasks": [
+        "受付",
+        "会計",
+        "書類確認"
+      ],
+      "challenge": "個人情報と制度を正しく扱う",
+      "subjects": "国語・数学",
+      "tags": [
+        "話す",
+        "正確に作業する",
+        "人を助ける"
+      ],
+      "workplace": "病院・診療所",
+      "tools": "受付端末・診療報酬資料",
+      "related": [
+        "dental-hygienist",
+        "dentist",
+        "midwife",
+        "nurse",
+        "orthoptist"
+      ],
+      "image": {
+        "path": "assets/jobs/medical-clerk.webp",
+        "status": "pending"
+      },
+      "review": {
+        "status": "draft",
+        "sources": [],
+        "researchLinks": [
+          "https://shigoto.mhlw.go.jp/User/",
+          "https://shigoto.mhlw.go.jp/User/Search/Field?mode=Web"
+        ]
+      },
+      "detail": {
+        "aliases": []
+      }
+    },
+    {
+      "id": "prosthetist",
+      "category": "health",
+      "name": "義肢装具士",
+      "kana": "ぎしそうぐし",
+      "summary": "義手・義足や装具を製作し体に合わせる。",
+      "tasks": [
+        "採寸",
+        "製作",
+        "適合確認"
+      ],
+      "challenge": "本人の生活や体の状態に合わせる",
+      "subjects": "理科・技術",
+      "tags": [
+        "作る",
+        "観察する",
+        "人を助ける"
+      ],
+      "workplace": "義肢装具製作所など",
+      "tools": "採寸用具・加工工具",
+      "related": [
+        "dental-technician",
+        "dentist",
+        "midwife",
+        "nurse",
+        "occupational-therapist"
+      ],
+      "image": {
+        "path": "assets/jobs/prosthetist.webp",
+        "status": "pending"
+      },
+      "review": {
+        "status": "draft",
+        "sources": [],
+        "researchLinks": [
+          "https://shigoto.mhlw.go.jp/User/",
+          "https://shigoto.mhlw.go.jp/User/Search/Field?mode=Web"
+        ]
+      },
+      "detail": {
+        "aliases": []
+      }
+    },
+    {
+      "id": "physicist",
+      "category": "science",
+      "name": "物理学研究者",
+      "kana": "ぶつりがくけんきゅうしゃ",
+      "summary": "物体や光などの自然現象の法則を探る。",
+      "tasks": [
+        "仮説検討",
+        "実験",
+        "解析"
+      ],
+      "challenge": "理論と実験結果を丁寧に比べる",
+      "subjects": "理科・数学",
+      "tags": [
+        "調べる",
+        "考える",
+        "観察する"
+      ],
+      "workplace": "大学・研究所",
+      "tools": "測定機器・計算機",
+      "related": [
+        "astronomer",
+        "psychology-researcher",
+        "seismologist",
+        "archaeologist",
+        "biologist"
+      ],
+      "image": {
+        "path": "assets/jobs/physicist.webp",
+        "status": "pending"
+      },
+      "review": {
+        "status": "draft",
+        "sources": [],
+        "researchLinks": [
+          "https://shigoto.mhlw.go.jp/User/",
+          "https://shigoto.mhlw.go.jp/User/Search/Field?mode=Web"
+        ]
+      },
+      "detail": {
+        "aliases": []
+      }
+    },
+    {
+      "id": "mathematician",
+      "category": "science",
+      "name": "数学研究者",
+      "kana": "すうがくけんきゅうしゃ",
+      "summary": "数や図形などの関係を論理的に研究する。",
+      "tasks": [
+        "問題設定",
+        "証明の検討",
+        "発表"
+      ],
+      "challenge": "長期間答えが得られない場合もある",
+      "subjects": "数学",
+      "tags": [
+        "考える",
+        "調べる",
+        "正確に作業する"
+      ],
+      "workplace": "大学・研究所",
+      "tools": "資料・計算機",
+      "related": [
+        "chemist",
+        "epidemiologist",
+        "archaeologist",
+        "astronomer",
+        "climatologist"
+      ],
+      "image": {
+        "path": "assets/jobs/mathematician.webp",
+        "status": "pending"
+      },
+      "review": {
+        "status": "draft",
+        "sources": [],
+        "researchLinks": [
+          "https://shigoto.mhlw.go.jp/User/",
+          "https://shigoto.mhlw.go.jp/User/Search/Field?mode=Web"
+        ]
+      },
+      "detail": {
+        "aliases": []
+      }
+    },
+    {
+      "id": "archaeologist",
+      "category": "science",
+      "name": "考古学研究者",
+      "kana": "こうこがくけんきゅうしゃ",
+      "summary": "遺跡や出土品から過去の暮らしを考える。",
+      "tasks": [
+        "発掘調査",
+        "記録",
+        "資料分析"
+      ],
+      "challenge": "資料を傷めず文脈を残す",
+      "subjects": "歴史・理科",
+      "tags": [
+        "観察する",
+        "調べる",
+        "正確に作業する"
+      ],
+      "workplace": "大学・研究機関など",
+      "tools": "測量用具・記録用具",
+      "related": [
+        "astronomer",
+        "biologist",
+        "chemist",
+        "epidemiologist",
+        "geologist"
+      ],
+      "image": {
+        "path": "assets/jobs/archaeologist.webp",
+        "status": "pending"
+      },
+      "review": {
+        "status": "draft",
+        "sources": [],
+        "researchLinks": [
+          "https://shigoto.mhlw.go.jp/User/",
+          "https://shigoto.mhlw.go.jp/User/Search/Field?mode=Web"
+        ]
+      },
+      "detail": {
+        "aliases": []
+      }
+    },
+    {
+      "id": "seismologist",
+      "category": "science",
+      "name": "地震研究者",
+      "kana": "じしんけんきゅうしゃ",
+      "summary": "地震の発生や地球内部の仕組みを調べる。",
+      "tasks": [
+        "観測データ分析",
+        "研究",
+        "成果共有"
+      ],
+      "challenge": "観測の限界と不確かさを扱う",
+      "subjects": "理科・数学",
+      "tags": [
+        "調べる",
+        "考える",
+        "観察する"
+      ],
+      "workplace": "大学・研究機関",
+      "tools": "地震観測データ・計算機",
+      "related": [
+        "astronomer",
+        "physicist",
+        "psychology-researcher",
+        "archaeologist",
+        "biologist"
+      ],
+      "image": {
+        "path": "assets/jobs/seismologist.webp",
+        "status": "pending"
+      },
+      "review": {
+        "status": "draft",
+        "sources": [],
+        "researchLinks": [
+          "https://shigoto.mhlw.go.jp/User/",
+          "https://shigoto.mhlw.go.jp/User/Search/Field?mode=Web"
+        ]
+      },
+      "detail": {
+        "aliases": []
+      }
+    },
+    {
+      "id": "climatologist",
+      "category": "science",
+      "name": "気候研究者",
+      "kana": "きこうけんきゅうしゃ",
+      "summary": "長い期間の気候の変化や仕組みを研究する。",
+      "tasks": [
+        "観測資料整理",
+        "モデル解析",
+        "研究報告"
+      ],
+      "challenge": "多くの条件や不確かさを考慮する",
+      "subjects": "理科・数学",
+      "tags": [
+        "自然",
+        "調べる",
+        "考える"
+      ],
+      "workplace": "大学・研究所",
+      "tools": "気候データ・計算機",
+      "related": [
+        "meteorologist",
+        "agri-researcher",
+        "astronomer",
+        "biologist",
+        "chemist"
+      ],
+      "image": {
+        "path": "assets/jobs/climatologist.webp",
+        "status": "pending"
+      },
+      "review": {
+        "status": "draft",
+        "sources": [],
+        "researchLinks": [
+          "https://shigoto.mhlw.go.jp/User/",
+          "https://shigoto.mhlw.go.jp/User/Search/Field?mode=Web"
+        ]
+      },
+      "detail": {
+        "aliases": []
+      }
+    },
+    {
+      "id": "epidemiologist",
+      "category": "science",
+      "name": "疫学研究者",
+      "kana": "えきがくけんきゅうしゃ",
+      "summary": "集団の健康と病気の関連を研究する。",
+      "tasks": [
+        "研究計画",
+        "統計解析",
+        "結果報告"
+      ],
+      "challenge": "因果関係の解釈と倫理に配慮する",
+      "subjects": "数学・保健",
+      "tags": [
+        "調べる",
+        "考える",
+        "正確に作業する"
+      ],
+      "workplace": "大学・研究機関",
+      "tools": "統計ソフト・研究資料",
+      "related": [
+        "chemist",
+        "mathematician",
+        "archaeologist",
+        "astronomer",
+        "climatologist"
+      ],
+      "image": {
+        "path": "assets/jobs/epidemiologist.webp",
+        "status": "pending"
+      },
+      "review": {
+        "status": "draft",
+        "sources": [],
+        "researchLinks": [
+          "https://shigoto.mhlw.go.jp/User/",
+          "https://shigoto.mhlw.go.jp/User/Search/Field?mode=Web"
+        ]
+      },
+      "detail": {
+        "aliases": []
+      }
+    },
+    {
+      "id": "psychology-researcher",
+      "category": "science",
+      "name": "心理学研究者",
+      "kana": "しんりがくけんきゅうしゃ",
+      "summary": "人の心や行動の仕組みを研究する。",
+      "tasks": [
+        "研究設計",
+        "観察や調査",
+        "分析"
+      ],
+      "challenge": "参加者の権利とデータの扱いを守る",
+      "subjects": "国語・数学",
+      "tags": [
+        "観察する",
+        "調べる",
+        "考える"
+      ],
+      "workplace": "大学・研究所",
+      "tools": "調査票・実験装置",
+      "related": [
+        "astronomer",
+        "physicist",
+        "seismologist",
+        "archaeologist",
+        "biologist"
+      ],
+      "image": {
+        "path": "assets/jobs/psychology-researcher.webp",
+        "status": "pending"
+      },
+      "review": {
+        "status": "draft",
+        "sources": [],
+        "researchLinks": [
+          "https://shigoto.mhlw.go.jp/User/",
+          "https://shigoto.mhlw.go.jp/User/Search/Field?mode=Web"
+        ]
+      },
+      "detail": {
+        "aliases": []
+      }
+    },
+    {
+      "id": "agri-researcher",
+      "category": "science",
+      "name": "農学研究者",
+      "kana": "のうがくけんきゅうしゃ",
+      "summary": "作物や農業の技術と環境を研究する。",
+      "tasks": [
+        "栽培試験",
+        "測定",
+        "分析"
+      ],
+      "challenge": "季節や栽培条件の違いを考慮する",
+      "subjects": "理科・数学",
+      "tags": [
+        "自然",
+        "調べる",
+        "作る"
+      ],
+      "workplace": "大学・農業試験場",
+      "tools": "試験圃場・測定器",
+      "related": [
+        "biologist",
+        "climatologist",
+        "geologist",
+        "marine-researcher",
+        "materials-researcher"
+      ],
+      "image": {
+        "path": "assets/jobs/agri-researcher.webp",
+        "status": "pending"
+      },
+      "review": {
+        "status": "draft",
+        "sources": [],
+        "researchLinks": [
+          "https://shigoto.mhlw.go.jp/User/",
+          "https://shigoto.mhlw.go.jp/User/Search/Field?mode=Web"
+        ]
+      },
+      "detail": {
+        "aliases": []
+      }
+    },
+    {
+      "id": "database-engineer",
+      "category": "digital",
+      "name": "データベース技術者",
+      "kana": "でーたべーすぎじゅつしゃ",
+      "summary": "大量の情報を整理し安全に使える仕組みを作る。",
+      "tasks": [
+        "構造設計",
+        "運用",
+        "障害対応"
+      ],
+      "challenge": "情報の整合性と復旧への備え",
+      "subjects": "情報・数学",
+      "tags": [
+        "考える",
+        "正確に作業する",
+        "守る"
+      ],
+      "workplace": "IT企業・組織",
+      "tools": "データベース管理ソフト",
+      "related": [
+        "cloud-engineer",
+        "network-engineer",
+        "data-analyst",
+        "developer",
+        "embedded-engineer"
+      ],
+      "image": {
+        "path": "assets/jobs/database-engineer.webp",
+        "status": "pending"
+      },
+      "review": {
+        "status": "draft",
+        "sources": [],
+        "researchLinks": [
+          "https://shigoto.mhlw.go.jp/User/",
+          "https://shigoto.mhlw.go.jp/User/Search/Field?mode=Web"
+        ]
+      },
+      "detail": {
+        "aliases": []
+      }
+    },
+    {
+      "id": "qa-software",
+      "category": "digital",
+      "name": "ソフトウェアテスト担当者",
+      "kana": "そふとうぇあてすとたんとうしゃ",
+      "summary": "ソフトが意図どおりに動くか確かめる。",
+      "tasks": [
+        "テスト設計",
+        "動作確認",
+        "不具合報告"
+      ],
+      "challenge": "見落としや再現条件の違いに注意する",
+      "subjects": "情報・数学",
+      "tags": [
+        "観察する",
+        "正確に作業する",
+        "調べる"
+      ],
+      "workplace": "開発会社",
+      "tools": "検証端末・テスト記録",
+      "related": [
+        "data-analyst",
+        "gis-technician",
+        "technical-writer",
+        "ux-researcher",
+        "cg-artist"
+      ],
+      "image": {
+        "path": "assets/jobs/qa-software.webp",
+        "status": "pending"
+      },
+      "review": {
+        "status": "draft",
+        "sources": [],
+        "researchLinks": [
+          "https://shigoto.mhlw.go.jp/User/",
+          "https://shigoto.mhlw.go.jp/User/Search/Field?mode=Web"
+        ]
+      },
+      "detail": {
+        "aliases": []
+      }
+    },
+    {
+      "id": "ux-researcher",
+      "category": "digital",
+      "name": "UXリサーチャー",
+      "kana": "ゆーえっくすりさーちゃー",
+      "summary": "製品を使う人の困りごとや体験を調べる。",
+      "tasks": [
+        "利用者調査",
+        "観察",
+        "改善提案"
+      ],
+      "challenge": "自分の思い込みと調査の偏りに注意する",
+      "subjects": "国語・情報",
+      "tags": [
+        "観察する",
+        "話す",
+        "調べる"
+      ],
+      "workplace": "制作会社・企業",
+      "tools": "試作品・調査記録",
+      "related": [
+        "it-helpdesk",
+        "qa-software",
+        "cg-artist",
+        "data-analyst",
+        "gis-technician"
+      ],
+      "image": {
+        "path": "assets/jobs/ux-researcher.webp",
+        "status": "pending"
+      },
+      "review": {
+        "status": "draft",
+        "sources": [],
+        "researchLinks": [
+          "https://shigoto.mhlw.go.jp/User/",
+          "https://shigoto.mhlw.go.jp/User/Search/Field?mode=Web"
+        ]
+      },
+      "detail": {
+        "aliases": []
+      }
+    },
+    {
+      "id": "cloud-engineer",
+      "category": "digital",
+      "name": "クラウド技術者",
+      "kana": "くらうどぎじゅつしゃ",
+      "summary": "インターネット上で使う計算や保存の環境を整える。",
+      "tasks": [
+        "構成設計",
+        "運用",
+        "費用と安全の確認"
+      ],
+      "challenge": "安定運用とアクセス権の管理",
+      "subjects": "情報・数学",
+      "tags": [
+        "考える",
+        "守る",
+        "正確に作業する"
+      ],
+      "workplace": "IT企業",
+      "tools": "クラウド管理画面・端末",
+      "related": [
+        "database-engineer",
+        "network-engineer",
+        "data-analyst",
+        "developer",
+        "embedded-engineer"
+      ],
+      "image": {
+        "path": "assets/jobs/cloud-engineer.webp",
+        "status": "pending"
+      },
+      "review": {
+        "status": "draft",
+        "sources": [],
+        "researchLinks": [
+          "https://shigoto.mhlw.go.jp/User/",
+          "https://shigoto.mhlw.go.jp/User/Search/Field?mode=Web"
+        ]
+      },
+      "detail": {
+        "aliases": []
+      }
+    },
+    {
+      "id": "embedded-engineer",
+      "category": "digital",
+      "name": "組込みソフトウェア技術者",
+      "kana": "くみこみそふとうぇあぎじゅつしゃ",
+      "summary": "機械や家電を動かす小さなコンピューターの仕組みを作る。",
+      "tasks": [
+        "制御プログラム作成",
+        "実機検証",
+        "改善"
+      ],
+      "challenge": "機器の動作条件や安全性に対応する",
+      "subjects": "理科・情報",
+      "tags": [
+        "作る",
+        "考える",
+        "正確に作業する"
+      ],
+      "workplace": "メーカー",
+      "tools": "開発端末・試験基板",
+      "related": [
+        "developer",
+        "game-programmer",
+        "cloud-engineer",
+        "data-analyst",
+        "database-engineer"
+      ],
+      "image": {
+        "path": "assets/jobs/embedded-engineer.webp",
+        "status": "pending"
+      },
+      "review": {
+        "status": "draft",
+        "sources": [],
+        "researchLinks": [
+          "https://shigoto.mhlw.go.jp/User/",
+          "https://shigoto.mhlw.go.jp/User/Search/Field?mode=Web"
+        ]
+      },
+      "detail": {
+        "aliases": []
+      }
+    },
+    {
+      "id": "cg-artist",
+      "category": "digital",
+      "name": "3DCG制作者",
+      "kana": "すりーでぃーしーじーせいさくしゃ",
+      "summary": "コンピューターで立体の物や場面を作る。",
+      "tasks": [
+        "モデリング",
+        "質感設定",
+        "描画"
+      ],
+      "challenge": "立体の構造と制作時間の調整",
+      "subjects": "美術・情報",
+      "tags": [
+        "作る",
+        "表現する",
+        "観察する"
+      ],
+      "workplace": "制作会社",
+      "tools": "3D制作ソフト・PC",
+      "related": [
+        "game-planner",
+        "web-designer",
+        "developer",
+        "embedded-engineer",
+        "game-programmer"
+      ],
+      "image": {
+        "path": "assets/jobs/cg-artist.webp",
+        "status": "pending"
+      },
+      "review": {
+        "status": "draft",
+        "sources": [],
+        "researchLinks": [
+          "https://shigoto.mhlw.go.jp/User/",
+          "https://shigoto.mhlw.go.jp/User/Search/Field?mode=Web"
+        ]
+      },
+      "detail": {
+        "aliases": []
+      }
+    },
+    {
+      "id": "technical-writer",
+      "category": "digital",
+      "name": "テクニカルライター",
+      "kana": "てくにかるらいたー",
+      "summary": "技術や製品の使い方を分かりやすく文章にする。",
+      "tasks": [
+        "情報整理",
+        "執筆",
+        "操作確認"
+      ],
+      "challenge": "読み手に伝わる正確な説明",
+      "subjects": "国語・情報",
+      "tags": [
+        "調べる",
+        "表現する",
+        "正確に作業する"
+      ],
+      "workplace": "メーカー・制作会社",
+      "tools": "製品資料・原稿",
+      "related": [
+        "data-analyst",
+        "gis-technician",
+        "qa-software",
+        "cg-artist",
+        "cloud-engineer"
+      ],
+      "image": {
+        "path": "assets/jobs/technical-writer.webp",
+        "status": "pending"
+      },
+      "review": {
+        "status": "draft",
+        "sources": [],
+        "researchLinks": [
+          "https://shigoto.mhlw.go.jp/User/",
+          "https://shigoto.mhlw.go.jp/User/Search/Field?mode=Web"
+        ]
+      },
+      "detail": {
+        "aliases": []
+      }
+    },
+    {
+      "id": "gis-technician",
+      "category": "digital",
+      "name": "GIS技術者",
+      "kana": "じーあいえすぎじゅつしゃ",
+      "summary": "地図と位置のデータを使って情報を分析する。",
+      "tasks": [
+        "地理データ整理",
+        "地図作成",
+        "分析"
+      ],
+      "challenge": "位置情報の精度と利用目的への配慮",
+      "subjects": "地理・情報",
+      "tags": [
+        "調べる",
+        "考える",
+        "正確に作業する"
+      ],
+      "workplace": "調査会社・自治体など",
+      "tools": "GISソフト・地図",
+      "related": [
+        "data-analyst",
+        "cloud-engineer",
+        "database-engineer",
+        "developer",
+        "embedded-engineer"
+      ],
+      "image": {
+        "path": "assets/jobs/gis-technician.webp",
+        "status": "pending"
+      },
+      "review": {
+        "status": "draft",
+        "sources": [],
+        "researchLinks": [
+          "https://shigoto.mhlw.go.jp/User/",
+          "https://shigoto.mhlw.go.jp/User/Search/Field?mode=Web"
+        ]
+      },
+      "detail": {
+        "aliases": []
+      }
+    },
+    {
+      "id": "high-school-teacher",
+      "category": "education",
+      "name": "高等学校教員",
+      "kana": "こうとうがっこうきょういん",
+      "summary": "専門の教科を教え生徒の学習と進路を支える。",
+      "tasks": [
+        "授業準備",
+        "授業",
+        "進路支援"
+      ],
+      "challenge": "学習段階や進路の違いへの対応",
+      "subjects": "各教科",
+      "tags": [
+        "話す",
+        "考える",
+        "人を助ける"
+      ],
+      "workplace": "高等学校",
+      "tools": "教材・ICT端末",
+      "related": [
+        "cram-school-teacher",
+        "junior-teacher",
+        "school-lunch-educator",
+        "after-school",
+        "childcare"
+      ],
+      "image": {
+        "path": "assets/jobs/high-school-teacher.webp",
+        "status": "pending"
+      },
+      "review": {
+        "status": "draft",
+        "sources": [],
+        "researchLinks": [
+          "https://shigoto.mhlw.go.jp/User/",
+          "https://shigoto.mhlw.go.jp/User/Search/Field?mode=Web"
+        ]
+      },
+      "detail": {
+        "aliases": []
+      }
+    },
+    {
+      "id": "special-ed-teacher",
+      "category": "education",
+      "name": "特別支援学校教員",
+      "kana": "とくべつしえんがっこうきょういん",
+      "summary": "一人一人の学びや生活に合わせて教育を行う。",
+      "tasks": [
+        "教材調整",
+        "授業",
+        "支援の振り返り"
+      ],
+      "challenge": "本人の意思と学習環境を大切にする",
+      "subjects": "各教科",
+      "tags": [
+        "人を助ける",
+        "観察する",
+        "考える"
+      ],
+      "workplace": "特別支援学校",
+      "tools": "教材・支援機器",
+      "related": [
+        "childcare",
+        "cram-school-teacher",
+        "high-school-teacher",
+        "junior-teacher",
+        "kindergarten"
+      ],
+      "image": {
+        "path": "assets/jobs/special-ed-teacher.webp",
+        "status": "pending"
+      },
+      "review": {
+        "status": "draft",
+        "sources": [],
+        "researchLinks": [
+          "https://shigoto.mhlw.go.jp/User/",
+          "https://shigoto.mhlw.go.jp/User/Search/Field?mode=Web"
+        ]
+      },
+      "detail": {
+        "aliases": []
+      }
+    },
+    {
+      "id": "university-teacher",
+      "category": "education",
+      "name": "大学教員",
+      "kana": "だいがくきょういん",
+      "summary": "大学で専門分野の教育や研究をする。",
+      "tasks": [
+        "講義",
+        "研究",
+        "学生の指導"
+      ],
+      "challenge": "研究と教育を継続して深める",
+      "subjects": "各教科",
+      "tags": [
+        "調べる",
+        "話す",
+        "考える"
+      ],
+      "workplace": "大学",
+      "tools": "研究資料・教材",
+      "related": [
+        "cram-school-teacher",
+        "high-school-teacher",
+        "junior-teacher",
+        "school-lunch-educator",
+        "after-school"
+      ],
+      "image": {
+        "path": "assets/jobs/university-teacher.webp",
+        "status": "pending"
+      },
+      "review": {
+        "status": "draft",
+        "sources": [],
+        "researchLinks": [
+          "https://shigoto.mhlw.go.jp/User/",
+          "https://shigoto.mhlw.go.jp/User/Search/Field?mode=Web"
+        ]
+      },
+      "detail": {
+        "aliases": []
+      }
+    },
+    {
+      "id": "cram-school-teacher",
+      "category": "education",
+      "name": "学習塾講師",
+      "kana": "がくしゅうじゅくこうし",
+      "summary": "学校の学習や受験のための勉強を支える。",
+      "tasks": [
+        "教材準備",
+        "指導",
+        "理解度確認"
+      ],
+      "challenge": "生徒に合う説明と学習計画",
+      "subjects": "各教科",
+      "tags": [
+        "話す",
+        "人を助ける",
+        "考える"
+      ],
+      "workplace": "学習塾",
+      "tools": "教材・学習記録",
+      "related": [
+        "high-school-teacher",
+        "junior-teacher",
+        "school-lunch-educator",
+        "after-school",
+        "childcare"
+      ],
+      "image": {
+        "path": "assets/jobs/cram-school-teacher.webp",
+        "status": "pending"
+      },
+      "review": {
+        "status": "draft",
+        "sources": [],
+        "researchLinks": [
+          "https://shigoto.mhlw.go.jp/User/",
+          "https://shigoto.mhlw.go.jp/User/Search/Field?mode=Web"
+        ]
+      },
+      "detail": {
+        "aliases": []
+      }
+    },
+    {
+      "id": "vocational-instructor",
+      "category": "education",
+      "name": "職業訓練指導員",
+      "kana": "しょくぎょうくんれんしどういん",
+      "summary": "仕事に必要な技能や知識の習得を支える。",
+      "tasks": [
+        "実習準備",
+        "技能指導",
+        "安全確認"
+      ],
+      "challenge": "習熟度に合う指導と安全管理",
+      "subjects": "技術・情報",
+      "tags": [
+        "話す",
+        "作る",
+        "人を助ける"
+      ],
+      "workplace": "職業訓練施設",
+      "tools": "実習設備・教材",
+      "related": [
+        "teacher",
+        "after-school",
+        "childcare",
+        "cram-school-teacher",
+        "high-school-teacher"
+      ],
+      "image": {
+        "path": "assets/jobs/vocational-instructor.webp",
+        "status": "pending"
+      },
+      "review": {
+        "status": "draft",
+        "sources": [],
+        "researchLinks": [
+          "https://shigoto.mhlw.go.jp/User/",
+          "https://shigoto.mhlw.go.jp/User/Search/Field?mode=Web"
+        ]
+      },
+      "detail": {
+        "aliases": []
+      }
+    },
+    {
+      "id": "school-lunch-educator",
+      "category": "education",
+      "name": "栄養教諭",
+      "kana": "えいようきょうゆ",
+      "summary": "学校で食に関する指導と給食管理を担う。",
+      "tasks": [
+        "食育指導",
+        "献立等の管理",
+        "連携"
+      ],
+      "challenge": "食物アレルギーや個人差への配慮",
+      "subjects": "家庭科・保健",
+      "tags": [
+        "人を助ける",
+        "話す",
+        "考える"
+      ],
+      "workplace": "学校・給食センター",
+      "tools": "献立資料・教材",
+      "related": [
+        "cram-school-teacher",
+        "high-school-teacher",
+        "junior-teacher",
+        "after-school",
+        "childcare"
+      ],
+      "image": {
+        "path": "assets/jobs/school-lunch-educator.webp",
+        "status": "pending"
+      },
+      "review": {
+        "status": "draft",
+        "sources": [],
+        "researchLinks": [
+          "https://shigoto.mhlw.go.jp/User/",
+          "https://shigoto.mhlw.go.jp/User/Search/Field?mode=Web"
+        ]
+      },
+      "detail": {
+        "aliases": []
+      }
+    },
+    {
+      "id": "school-health-teacher",
+      "category": "education",
+      "name": "養護教諭",
+      "kana": "ようごきょうゆ",
+      "summary": "学校で子どもの心身の健康を支える。",
+      "tasks": [
+        "保健室対応",
+        "健康観察",
+        "保健教育"
+      ],
+      "challenge": "安全とプライバシーへの配慮",
+      "subjects": "保健・理科",
+      "tags": [
+        "人を助ける",
+        "観察する",
+        "話す"
+      ],
+      "workplace": "学校",
+      "tools": "健康記録・保健用品",
+      "related": [
+        "childcare",
+        "school-counselor",
+        "after-school",
+        "cram-school-teacher",
+        "high-school-teacher"
+      ],
+      "image": {
+        "path": "assets/jobs/school-health-teacher.webp",
+        "status": "pending"
+      },
+      "review": {
+        "status": "draft",
+        "sources": [],
+        "researchLinks": [
+          "https://shigoto.mhlw.go.jp/User/",
+          "https://shigoto.mhlw.go.jp/User/Search/Field?mode=Web"
+        ]
+      },
+      "detail": {
+        "aliases": []
+      }
+    },
+    {
+      "id": "educational-materials",
+      "category": "education",
+      "name": "教材制作者",
+      "kana": "きょうざいせいさくしゃ",
+      "summary": "学ぶ人が理解しやすい教材を企画・制作する。",
+      "tasks": [
+        "内容調査",
+        "教材設計",
+        "検証"
+      ],
+      "challenge": "内容の正確さと分かりやすさの両立",
+      "subjects": "国語・各教科",
+      "tags": [
+        "作る",
+        "表現する",
+        "考える"
+      ],
+      "workplace": "出版社・教育関連企業",
+      "tools": "原稿・制作ソフト",
+      "related": [
+        "cram-school-teacher",
+        "curator",
+        "high-school-teacher",
+        "junior-teacher",
+        "kindergarten"
+      ],
+      "image": {
+        "path": "assets/jobs/educational-materials.webp",
+        "status": "pending"
+      },
+      "review": {
+        "status": "draft",
+        "sources": [],
+        "researchLinks": [
+          "https://shigoto.mhlw.go.jp/User/",
+          "https://shigoto.mhlw.go.jp/User/Search/Field?mode=Web"
+        ]
+      },
+      "detail": {
+        "aliases": []
+      }
+    },
+    {
+      "id": "fashion-designer",
+      "category": "art",
+      "name": "ファッションデザイナー",
+      "kana": "ふぁっしょんでざいなー",
+      "summary": "衣服の形や素材、見た目を考える。",
+      "tasks": [
+        "企画",
+        "デザイン",
+        "試作品確認"
+      ],
+      "challenge": "着心地と生産条件を調整する",
+      "subjects": "美術・家庭科",
+      "tags": [
+        "作る",
+        "表現する",
+        "考える"
+      ],
+      "workplace": "アパレル企業",
+      "tools": "生地・デザイン画",
+      "related": [
+        "graphic-designer",
+        "illustrator",
+        "interior-designer",
+        "manga-artist",
+        "animator"
+      ],
+      "image": {
+        "path": "assets/jobs/fashion-designer.webp",
+        "status": "pending"
+      },
+      "review": {
+        "status": "draft",
+        "sources": [],
+        "researchLinks": [
+          "https://shigoto.mhlw.go.jp/User/",
+          "https://shigoto.mhlw.go.jp/User/Search/Field?mode=Web"
+        ]
+      },
+      "detail": {
+        "aliases": []
+      }
+    },
+    {
+      "id": "pattern-maker",
+      "category": "art",
+      "name": "パタンナー",
+      "kana": "ぱたんなー",
+      "summary": "衣服のデザインから製作用の型紙を作る。",
+      "tasks": [
+        "寸法検討",
+        "型紙制作",
+        "試着確認"
+      ],
+      "challenge": "体の動きと布の性質を考える",
+      "subjects": "数学・家庭科",
+      "tags": [
+        "作る",
+        "正確に作業する",
+        "観察する"
+      ],
+      "workplace": "アパレル企業",
+      "tools": "型紙・CAD",
+      "related": [
+        "animator",
+        "calligrapher",
+        "conservator",
+        "costume-maker",
+        "craftsperson"
+      ],
+      "image": {
+        "path": "assets/jobs/pattern-maker.webp",
+        "status": "pending"
+      },
+      "review": {
+        "status": "draft",
+        "sources": [],
+        "researchLinks": [
+          "https://shigoto.mhlw.go.jp/User/",
+          "https://shigoto.mhlw.go.jp/User/Search/Field?mode=Web"
+        ]
+      },
+      "detail": {
+        "aliases": []
+      }
+    },
+    {
+      "id": "interior-designer",
+      "category": "art",
+      "name": "インテリアデザイナー",
+      "kana": "いんてりあでざいなー",
+      "summary": "室内の使いやすさと雰囲気を設計する。",
+      "tasks": [
+        "要望整理",
+        "空間設計",
+        "素材選定"
+      ],
+      "challenge": "安全性や予算との調整",
+      "subjects": "美術・数学",
+      "tags": [
+        "作る",
+        "考える",
+        "表現する"
+      ],
+      "workplace": "設計事務所など",
+      "tools": "図面・素材見本",
+      "related": [
+        "fashion-designer",
+        "graphic-designer",
+        "illustrator",
+        "manga-artist",
+        "animator"
+      ],
+      "image": {
+        "path": "assets/jobs/interior-designer.webp",
+        "status": "pending"
+      },
+      "review": {
+        "status": "draft",
+        "sources": [],
+        "researchLinks": [
+          "https://shigoto.mhlw.go.jp/User/",
+          "https://shigoto.mhlw.go.jp/User/Search/Field?mode=Web"
+        ]
+      },
+      "detail": {
+        "aliases": []
+      }
+    },
+    {
+      "id": "manga-artist",
+      "category": "art",
+      "name": "漫画家",
+      "kana": "まんがか",
+      "summary": "絵と物語を組み合わせ漫画を制作する。",
+      "tasks": [
+        "構想",
+        "作画",
+        "修正"
+      ],
+      "challenge": "締切と作品の読みやすさを両立する",
+      "subjects": "美術・国語",
+      "tags": [
+        "作る",
+        "表現する",
+        "考える"
+      ],
+      "workplace": "制作場所",
+      "tools": "ペン・制作ソフト",
+      "related": [
+        "fashion-designer",
+        "graphic-designer",
+        "illustrator",
+        "interior-designer",
+        "animator"
+      ],
+      "image": {
+        "path": "assets/jobs/manga-artist.webp",
+        "status": "pending"
+      },
+      "review": {
+        "status": "draft",
+        "sources": [],
+        "researchLinks": [
+          "https://shigoto.mhlw.go.jp/User/",
+          "https://shigoto.mhlw.go.jp/User/Search/Field?mode=Web"
+        ]
+      },
+      "detail": {
+        "aliases": []
+      }
+    },
+    {
+      "id": "sculptor",
+      "category": "art",
+      "name": "彫刻家",
+      "kana": "ちょうこくか",
+      "summary": "素材を加工して立体の作品を作る。",
+      "tasks": [
+        "構想",
+        "造形",
+        "仕上げ"
+      ],
+      "challenge": "素材と工具の安全な取り扱い",
+      "subjects": "美術・理科",
+      "tags": [
+        "作る",
+        "表現する",
+        "正確に作業する"
+      ],
+      "workplace": "工房・制作場所",
+      "tools": "造形工具・材料",
+      "related": [
+        "costume-maker",
+        "craftsperson",
+        "animator",
+        "calligrapher",
+        "fashion-designer"
+      ],
+      "image": {
+        "path": "assets/jobs/sculptor.webp",
+        "status": "pending"
+      },
+      "review": {
+        "status": "draft",
+        "sources": [],
+        "researchLinks": [
+          "https://shigoto.mhlw.go.jp/User/",
+          "https://shigoto.mhlw.go.jp/User/Search/Field?mode=Web"
+        ]
+      },
+      "detail": {
+        "aliases": []
+      }
+    },
+    {
+      "id": "conservator",
+      "category": "art",
+      "name": "文化財保存修復技術者",
+      "kana": "ぶんかざいほぞんしゅうふくぎじゅつしゃ",
+      "summary": "資料や作品の状態を調べ保存・修復を支える。",
+      "tasks": [
+        "状態調査",
+        "処置検討",
+        "記録"
+      ],
+      "challenge": "元の資料を傷めず処置の根拠を残す",
+      "subjects": "美術・理科",
+      "tags": [
+        "観察する",
+        "守る",
+        "正確に作業する"
+      ],
+      "workplace": "博物館・修復工房",
+      "tools": "観察器具・保存材料",
+      "related": [
+        "calligrapher",
+        "pattern-maker",
+        "animator",
+        "costume-maker",
+        "craftsperson"
+      ],
+      "image": {
+        "path": "assets/jobs/conservator.webp",
+        "status": "pending"
+      },
+      "review": {
+        "status": "draft",
+        "sources": [],
+        "researchLinks": [
+          "https://shigoto.mhlw.go.jp/User/",
+          "https://shigoto.mhlw.go.jp/User/Search/Field?mode=Web"
+        ]
+      },
+      "detail": {
+        "aliases": []
+      }
+    },
+    {
+      "id": "costume-maker",
+      "category": "art",
+      "name": "舞台衣装製作スタッフ",
+      "kana": "ぶたいいしょうせいさくすたっふ",
+      "summary": "舞台作品に合った衣装を作る。",
+      "tasks": [
+        "衣装計画",
+        "縫製",
+        "調整"
+      ],
+      "challenge": "演者の動きや舞台条件に配慮する",
+      "subjects": "美術・家庭科",
+      "tags": [
+        "作る",
+        "表現する",
+        "正確に作業する"
+      ],
+      "workplace": "劇場・制作工房",
+      "tools": "ミシン・布地",
+      "related": [
+        "craftsperson",
+        "sculptor",
+        "animator",
+        "calligrapher",
+        "fashion-designer"
+      ],
+      "image": {
+        "path": "assets/jobs/costume-maker.webp",
+        "status": "pending"
+      },
+      "review": {
+        "status": "draft",
+        "sources": [],
+        "researchLinks": [
+          "https://shigoto.mhlw.go.jp/User/",
+          "https://shigoto.mhlw.go.jp/User/Search/Field?mode=Web"
+        ]
+      },
+      "detail": {
+        "aliases": []
+      }
+    },
+    {
+      "id": "calligrapher",
+      "category": "art",
+      "name": "書家",
+      "kana": "しょか",
+      "summary": "文字の形や筆の表現を生かした作品を作る。",
+      "tasks": [
+        "構想",
+        "揮毫",
+        "作品管理"
+      ],
+      "challenge": "文字の理解と表現を深める",
+      "subjects": "国語・美術",
+      "tags": [
+        "表現する",
+        "観察する",
+        "正確に作業する"
+      ],
+      "workplace": "制作場所・教室",
+      "tools": "筆・墨・紙",
+      "related": [
+        "animator",
+        "conservator",
+        "costume-maker",
+        "craftsperson",
+        "pattern-maker"
+      ],
+      "image": {
+        "path": "assets/jobs/calligrapher.webp",
+        "status": "pending"
+      },
+      "review": {
+        "status": "draft",
+        "sources": [],
+        "researchLinks": [
+          "https://shigoto.mhlw.go.jp/User/",
+          "https://shigoto.mhlw.go.jp/User/Search/Field?mode=Web"
+        ]
+      },
+      "detail": {
+        "aliases": []
+      }
+    },
+    {
+      "id": "voice-actor",
+      "category": "media",
+      "name": "声優",
+      "kana": "せいゆう",
+      "summary": "声で登場人物や作品の内容を表現する。",
+      "tasks": [
+        "台本確認",
+        "練習",
+        "収録"
+      ],
+      "challenge": "演出に合わせ声の表現を調整する",
+      "subjects": "国語・音楽",
+      "tags": [
+        "表現する",
+        "話す",
+        "考える"
+      ],
+      "workplace": "収録スタジオ",
+      "tools": "台本・マイク",
+      "related": [
+        "film-director",
+        "radio-director",
+        "actor",
+        "announcer",
+        "editor"
+      ],
+      "image": {
+        "path": "assets/jobs/voice-actor.webp",
+        "status": "pending"
+      },
+      "review": {
+        "status": "draft",
+        "sources": [],
+        "researchLinks": [
+          "https://shigoto.mhlw.go.jp/User/",
+          "https://shigoto.mhlw.go.jp/User/Search/Field?mode=Web"
+        ]
+      },
+      "detail": {
+        "aliases": []
+      }
+    },
+    {
+      "id": "actor",
+      "category": "media",
+      "name": "俳優",
+      "kana": "はいゆう",
+      "summary": "舞台や映像で役を演じる。",
+      "tasks": [
+        "台本研究",
+        "稽古",
+        "撮影や公演"
+      ],
+      "challenge": "役の理解と体調管理",
+      "subjects": "国語・体育",
+      "tags": [
+        "表現する",
+        "話す",
+        "体を動かす"
+      ],
+      "workplace": "劇場・撮影現場",
+      "tools": "台本・衣装",
+      "related": [
+        "announcer",
+        "editor",
+        "film-director",
+        "journalist",
+        "radio-director"
+      ],
+      "image": {
+        "path": "assets/jobs/actor.webp",
+        "status": "pending"
+      },
+      "review": {
+        "status": "draft",
+        "sources": [],
+        "researchLinks": [
+          "https://shigoto.mhlw.go.jp/User/",
+          "https://shigoto.mhlw.go.jp/User/Search/Field?mode=Web"
+        ]
+      },
+      "detail": {
+        "aliases": []
+      }
+    },
+    {
+      "id": "film-director",
+      "category": "media",
+      "name": "映像監督",
+      "kana": "えいぞうかんとく",
+      "summary": "映像作品全体の演出を考え制作を導く。",
+      "tasks": [
+        "構想",
+        "撮影の調整",
+        "編集確認"
+      ],
+      "challenge": "多くのスタッフと表現を共有する",
+      "subjects": "国語・美術",
+      "tags": [
+        "考える",
+        "表現する",
+        "話す"
+      ],
+      "workplace": "撮影現場・制作会社",
+      "tools": "台本・絵コンテ",
+      "related": [
+        "radio-director",
+        "voice-actor",
+        "actor",
+        "announcer",
+        "editor"
+      ],
+      "image": {
+        "path": "assets/jobs/film-director.webp",
+        "status": "pending"
+      },
+      "review": {
+        "status": "draft",
+        "sources": [],
+        "researchLinks": [
+          "https://shigoto.mhlw.go.jp/User/",
+          "https://shigoto.mhlw.go.jp/User/Search/Field?mode=Web"
+        ]
+      },
+      "detail": {
+        "aliases": []
+      }
+    },
+    {
+      "id": "scriptwriter",
+      "category": "media",
+      "name": "脚本家",
+      "kana": "きゃくほんか",
+      "summary": "映像や舞台の物語と会話を文章にする。",
+      "tasks": [
+        "取材",
+        "構成",
+        "脚本執筆"
+      ],
+      "challenge": "時間や制作条件の中で物語を組み立てる",
+      "subjects": "国語・社会",
+      "tags": [
+        "作る",
+        "表現する",
+        "考える"
+      ],
+      "workplace": "制作場所",
+      "tools": "原稿・資料",
+      "related": [
+        "video-editor",
+        "camera-operator",
+        "film-director",
+        "radio-director",
+        "voice-actor"
+      ],
+      "image": {
+        "path": "assets/jobs/scriptwriter.webp",
+        "status": "pending"
+      },
+      "review": {
+        "status": "draft",
+        "sources": [],
+        "researchLinks": [
+          "https://shigoto.mhlw.go.jp/User/",
+          "https://shigoto.mhlw.go.jp/User/Search/Field?mode=Web"
+        ]
+      },
+      "detail": {
+        "aliases": []
+      }
+    },
+    {
+      "id": "radio-director",
+      "category": "media",
+      "name": "ラジオ番組ディレクター",
+      "kana": "らじおばんぐみでぃれくたー",
+      "summary": "音声番組の内容と進行を考える。",
+      "tasks": [
+        "企画",
+        "収録調整",
+        "放送確認"
+      ],
+      "challenge": "音だけで伝わる構成を考える",
+      "subjects": "国語・音楽",
+      "tags": [
+        "話す",
+        "考える",
+        "表現する"
+      ],
+      "workplace": "放送局",
+      "tools": "進行台本・音声機器",
+      "related": [
+        "film-director",
+        "voice-actor",
+        "actor",
+        "announcer",
+        "editor"
+      ],
+      "image": {
+        "path": "assets/jobs/radio-director.webp",
+        "status": "pending"
+      },
+      "review": {
+        "status": "draft",
+        "sources": [],
+        "researchLinks": [
+          "https://shigoto.mhlw.go.jp/User/",
+          "https://shigoto.mhlw.go.jp/User/Search/Field?mode=Web"
+        ]
+      },
+      "detail": {
+        "aliases": []
+      }
+    },
+    {
+      "id": "proofreader",
+      "category": "media",
+      "name": "校正者",
+      "kana": "こうせいしゃ",
+      "summary": "文章の誤字や表記の誤りを確かめる。",
+      "tasks": [
+        "原稿照合",
+        "指摘",
+        "修正確認"
+      ],
+      "challenge": "細かな違いを見落とさない",
+      "subjects": "国語",
+      "tags": [
+        "観察する",
+        "正確に作業する",
+        "調べる"
+      ],
+      "workplace": "出版社・制作会社",
+      "tools": "原稿・辞書",
+      "related": [
+        "dubbing-editor",
+        "sound-engineer",
+        "announcer",
+        "camera-operator",
+        "editor"
+      ],
+      "image": {
+        "path": "assets/jobs/proofreader.webp",
+        "status": "pending"
+      },
+      "review": {
+        "status": "draft",
+        "sources": [],
+        "researchLinks": [
+          "https://shigoto.mhlw.go.jp/User/",
+          "https://shigoto.mhlw.go.jp/User/Search/Field?mode=Web"
+        ]
+      },
+      "detail": {
+        "aliases": []
+      }
+    },
+    {
+      "id": "dubbing-editor",
+      "category": "media",
+      "name": "音声編集者",
+      "kana": "おんせいへんしゅうしゃ",
+      "summary": "録音された声や音を整理して作品に仕上げる。",
+      "tasks": [
+        "素材整理",
+        "音声編集",
+        "確認"
+      ],
+      "challenge": "聞き取りやすさと作品の意図を調整する",
+      "subjects": "音楽・情報",
+      "tags": [
+        "作る",
+        "観察する",
+        "正確に作業する"
+      ],
+      "workplace": "制作会社・スタジオ",
+      "tools": "音声編集ソフト・ヘッドホン",
+      "related": [
+        "sound-engineer",
+        "camera-operator",
+        "proofreader",
+        "announcer",
+        "scriptwriter"
+      ],
+      "image": {
+        "path": "assets/jobs/dubbing-editor.webp",
+        "status": "pending"
+      },
+      "review": {
+        "status": "draft",
+        "sources": [],
+        "researchLinks": [
+          "https://shigoto.mhlw.go.jp/User/",
+          "https://shigoto.mhlw.go.jp/User/Search/Field?mode=Web"
+        ]
+      },
+      "detail": {
+        "aliases": []
+      }
+    },
+    {
+      "id": "publishing-sales",
+      "category": "media",
+      "name": "出版営業担当者",
+      "kana": "しゅっぱんえいぎょうたんとうしゃ",
+      "summary": "本を読者に届けるため書店などと連携する。",
+      "tasks": [
+        "商品説明",
+        "販売計画",
+        "情報収集"
+      ],
+      "challenge": "読者の需要と流通条件を考える",
+      "subjects": "国語・社会",
+      "tags": [
+        "話す",
+        "調べる",
+        "考える"
+      ],
+      "workplace": "出版社・書店",
+      "tools": "書籍情報・販売資料",
+      "related": [
+        "producer",
+        "editor",
+        "film-director",
+        "journalist",
+        "radio-director"
+      ],
+      "image": {
+        "path": "assets/jobs/publishing-sales.webp",
+        "status": "pending"
+      },
+      "review": {
+        "status": "draft",
+        "sources": [],
+        "researchLinks": [
+          "https://shigoto.mhlw.go.jp/User/",
+          "https://shigoto.mhlw.go.jp/User/Search/Field?mode=Web"
+        ]
+      },
+      "detail": {
+        "aliases": []
+      }
+    },
+    {
+      "id": "tofu-maker",
+      "category": "food",
+      "name": "豆腐製造職人",
+      "kana": "とうふせいぞうしょくにん",
+      "summary": "大豆から豆腐を作る。",
+      "tasks": [
+        "原料準備",
+        "加工",
+        "品質確認"
+      ],
+      "challenge": "温度や原料の違いを管理する",
+      "subjects": "理科・家庭科",
+      "tags": [
+        "作る",
+        "正確に作業する",
+        "観察する"
+      ],
+      "workplace": "豆腐工場・店舗",
+      "tools": "製造設備・温度計",
+      "related": [
+        "baker",
+        "miso-maker",
+        "sushi-chef",
+        "tea-processor",
+        "barista"
+      ],
+      "image": {
+        "path": "assets/jobs/tofu-maker.webp",
+        "status": "pending"
+      },
+      "review": {
+        "status": "draft",
+        "sources": [],
+        "researchLinks": [
+          "https://shigoto.mhlw.go.jp/User/",
+          "https://shigoto.mhlw.go.jp/User/Search/Field?mode=Web"
+        ]
+      },
+      "detail": {
+        "aliases": []
+      }
+    },
+    {
+      "id": "sushi-chef",
+      "category": "food",
+      "name": "すし職人",
+      "kana": "すししょくにん",
+      "summary": "魚や米などを使ってすしを作る。",
+      "tasks": [
+        "仕込み",
+        "調理",
+        "提供"
+      ],
+      "challenge": "鮮度と衛生に注意する",
+      "subjects": "家庭科・理科",
+      "tags": [
+        "作る",
+        "正確に作業する",
+        "観察する"
+      ],
+      "workplace": "飲食店",
+      "tools": "調理器具・食材",
+      "related": [
+        "baker",
+        "miso-maker",
+        "tea-processor",
+        "tofu-maker",
+        "barista"
+      ],
+      "image": {
+        "path": "assets/jobs/sushi-chef.webp",
+        "status": "pending"
+      },
+      "review": {
+        "status": "draft",
+        "sources": [],
+        "researchLinks": [
+          "https://shigoto.mhlw.go.jp/User/",
+          "https://shigoto.mhlw.go.jp/User/Search/Field?mode=Web"
+        ]
+      },
+      "detail": {
+        "aliases": []
+      }
+    },
+    {
+      "id": "wagashi-maker",
+      "category": "food",
+      "name": "和菓子職人",
+      "kana": "わがししょくにん",
+      "summary": "季節や文化に合わせた和菓子を作る。",
+      "tasks": [
+        "材料調整",
+        "成形",
+        "仕上げ"
+      ],
+      "challenge": "材料の状態や繊細な形を整える",
+      "subjects": "美術・家庭科",
+      "tags": [
+        "作る",
+        "表現する",
+        "正確に作業する"
+      ],
+      "workplace": "菓子店・工房",
+      "tools": "製菓用具・型",
+      "related": [
+        "pastry",
+        "baker",
+        "barista",
+        "butcher",
+        "cook"
+      ],
+      "image": {
+        "path": "assets/jobs/wagashi-maker.webp",
+        "status": "pending"
+      },
+      "review": {
+        "status": "draft",
+        "sources": [],
+        "researchLinks": [
+          "https://shigoto.mhlw.go.jp/User/",
+          "https://shigoto.mhlw.go.jp/User/Search/Field?mode=Web"
+        ]
+      },
+      "detail": {
+        "aliases": []
+      }
+    },
+    {
+      "id": "tea-processor",
+      "category": "food",
+      "name": "製茶作業員",
+      "kana": "せいちゃさぎょういん",
+      "summary": "茶の葉を加工してお茶を作る。",
+      "tasks": [
+        "原料確認",
+        "加工",
+        "乾燥と選別"
+      ],
+      "challenge": "葉の状態に合わせ品質を保つ",
+      "subjects": "理科・社会",
+      "tags": [
+        "作る",
+        "観察する",
+        "正確に作業する"
+      ],
+      "workplace": "製茶工場",
+      "tools": "製茶機械・測定器",
+      "related": [
+        "baker",
+        "miso-maker",
+        "sushi-chef",
+        "tofu-maker",
+        "barista"
+      ],
+      "image": {
+        "path": "assets/jobs/tea-processor.webp",
+        "status": "pending"
+      },
+      "review": {
+        "status": "draft",
+        "sources": [],
+        "researchLinks": [
+          "https://shigoto.mhlw.go.jp/User/",
+          "https://shigoto.mhlw.go.jp/User/Search/Field?mode=Web"
+        ]
+      },
+      "detail": {
+        "aliases": []
+      }
+    },
+    {
+      "id": "miso-maker",
+      "category": "food",
+      "name": "みそ製造作業員",
+      "kana": "みそせいぞうさぎょういん",
+      "summary": "大豆などを発酵させてみそを作る。",
+      "tasks": [
+        "材料準備",
+        "発酵管理",
+        "品質確認"
+      ],
+      "challenge": "発酵状態と衛生を管理する",
+      "subjects": "理科・家庭科",
+      "tags": [
+        "作る",
+        "観察する",
+        "正確に作業する"
+      ],
+      "workplace": "食品工場・蔵",
+      "tools": "発酵設備・記録",
+      "related": [
+        "baker",
+        "sushi-chef",
+        "tea-processor",
+        "tofu-maker",
+        "barista"
+      ],
+      "image": {
+        "path": "assets/jobs/miso-maker.webp",
+        "status": "pending"
+      },
+      "review": {
+        "status": "draft",
+        "sources": [],
+        "researchLinks": [
+          "https://shigoto.mhlw.go.jp/User/",
+          "https://shigoto.mhlw.go.jp/User/Search/Field?mode=Web"
+        ]
+      },
+      "detail": {
+        "aliases": []
+      }
+    },
+    {
+      "id": "butcher",
+      "category": "food",
+      "name": "食肉加工員",
+      "kana": "しょくにくかこういん",
+      "summary": "食肉を用途に合う形に加工する。",
+      "tasks": [
+        "材料確認",
+        "加工",
+        "包装"
+      ],
+      "challenge": "冷温管理と器具の安全",
+      "subjects": "家庭科・理科",
+      "tags": [
+        "作る",
+        "守る",
+        "正確に作業する"
+      ],
+      "workplace": "食肉加工施設",
+      "tools": "加工用具・衛生服",
+      "related": [
+        "fish-processor",
+        "food-factory",
+        "baker",
+        "barista",
+        "cook"
+      ],
+      "image": {
+        "path": "assets/jobs/butcher.webp",
+        "status": "pending"
+      },
+      "review": {
+        "status": "draft",
+        "sources": [],
+        "researchLinks": [
+          "https://shigoto.mhlw.go.jp/User/",
+          "https://shigoto.mhlw.go.jp/User/Search/Field?mode=Web"
+        ]
+      },
+      "detail": {
+        "aliases": []
+      }
+    },
+    {
+      "id": "fish-processor",
+      "category": "food",
+      "name": "水産加工員",
+      "kana": "すいさんかこういん",
+      "summary": "魚介類を食品として加工し出荷する。",
+      "tasks": [
+        "選別",
+        "加工",
+        "包装"
+      ],
+      "challenge": "鮮度・衛生・品質を保つ",
+      "subjects": "家庭科・理科",
+      "tags": [
+        "作る",
+        "守る",
+        "正確に作業する"
+      ],
+      "workplace": "水産加工工場",
+      "tools": "加工機器・衛生服",
+      "related": [
+        "butcher",
+        "food-factory",
+        "baker",
+        "barista",
+        "cook"
+      ],
+      "image": {
+        "path": "assets/jobs/fish-processor.webp",
+        "status": "pending"
+      },
+      "review": {
+        "status": "draft",
+        "sources": [],
+        "researchLinks": [
+          "https://shigoto.mhlw.go.jp/User/",
+          "https://shigoto.mhlw.go.jp/User/Search/Field?mode=Web"
+        ]
+      },
+      "detail": {
+        "aliases": []
+      }
+    },
+    {
+      "id": "restaurant-manager",
+      "category": "food",
+      "name": "飲食店店長",
+      "kana": "いんしょくてんてんちょう",
+      "summary": "飲食店の運営と働く人の活動を支える。",
+      "tasks": [
+        "仕入れ確認",
+        "人員調整",
+        "衛生管理"
+      ],
+      "challenge": "接客・品質・労働環境を調整する",
+      "subjects": "数学・社会",
+      "tags": [
+        "考える",
+        "話す",
+        "守る"
+      ],
+      "workplace": "飲食店",
+      "tools": "売上資料・勤務表",
+      "related": [
+        "barista",
+        "butcher",
+        "fish-processor",
+        "food-developer",
+        "food-factory"
+      ],
+      "image": {
+        "path": "assets/jobs/restaurant-manager.webp",
+        "status": "pending"
+      },
+      "review": {
+        "status": "draft",
+        "sources": [],
+        "researchLinks": [
+          "https://shigoto.mhlw.go.jp/User/",
+          "https://shigoto.mhlw.go.jp/User/Search/Field?mode=Web"
+        ]
+      },
+      "detail": {
+        "aliases": []
+      }
+    },
+    {
+      "id": "plant-factory",
+      "category": "nature",
+      "name": "植物工場栽培担当者",
+      "kana": "しょくぶつこうじょうさいばいたんとうしゃ",
+      "summary": "管理された室内環境で作物を育てる。",
+      "tasks": [
+        "生育観察",
+        "環境管理",
+        "収穫"
+      ],
+      "challenge": "光や水などの条件を調整する",
+      "subjects": "理科・技術",
+      "tags": [
+        "自然",
+        "観察する",
+        "正確に作業する"
+      ],
+      "workplace": "植物工場",
+      "tools": "照明・栽培設備",
+      "related": [
+        "aquaculture",
+        "farmer",
+        "forest-survey",
+        "horticulturist",
+        "soil-technician"
+      ],
+      "image": {
+        "path": "assets/jobs/plant-factory.webp",
+        "status": "pending"
+      },
+      "review": {
+        "status": "draft",
+        "sources": [],
+        "researchLinks": [
+          "https://shigoto.mhlw.go.jp/User/",
+          "https://shigoto.mhlw.go.jp/User/Search/Field?mode=Web"
+        ]
+      },
+      "detail": {
+        "aliases": []
+      }
+    },
+    {
+      "id": "agri-advisor",
+      "category": "nature",
+      "name": "農業普及指導員",
+      "kana": "のうぎょうふきゅうしどういん",
+      "summary": "農業を営む人の技術や経営の改善を支える。",
+      "tasks": [
+        "現地相談",
+        "技術情報提供",
+        "調査"
+      ],
+      "challenge": "地域や農家の条件に合わせる",
+      "subjects": "理科・社会",
+      "tags": [
+        "自然",
+        "話す",
+        "調べる"
+      ],
+      "workplace": "普及指導機関",
+      "tools": "栽培資料・調査記録",
+      "related": [
+        "environment",
+        "horticulturist",
+        "park-ranger",
+        "soil-technician",
+        "aquaculture"
+      ],
+      "image": {
+        "path": "assets/jobs/agri-advisor.webp",
+        "status": "pending"
+      },
+      "review": {
+        "status": "draft",
+        "sources": [],
+        "researchLinks": [
+          "https://shigoto.mhlw.go.jp/User/",
+          "https://shigoto.mhlw.go.jp/User/Search/Field?mode=Web"
+        ]
+      },
+      "detail": {
+        "aliases": []
+      }
+    },
+    {
+      "id": "aquaculture",
+      "category": "nature",
+      "name": "養殖業従事者",
+      "kana": "ようしょくぎょうじゅうじしゃ",
+      "summary": "魚や貝などを育て生産する。",
+      "tasks": [
+        "給餌",
+        "水質や生育確認",
+        "出荷"
+      ],
+      "challenge": "水環境や病気の変化に対応する",
+      "subjects": "理科・社会",
+      "tags": [
+        "自然",
+        "観察する",
+        "体を動かす"
+      ],
+      "workplace": "養殖施設",
+      "tools": "飼育設備・測定器",
+      "related": [
+        "farmer",
+        "forest-survey",
+        "fisher",
+        "forester",
+        "horticulturist"
+      ],
+      "image": {
+        "path": "assets/jobs/aquaculture.webp",
+        "status": "pending"
+      },
+      "review": {
+        "status": "draft",
+        "sources": [],
+        "researchLinks": [
+          "https://shigoto.mhlw.go.jp/User/",
+          "https://shigoto.mhlw.go.jp/User/Search/Field?mode=Web"
+        ]
+      },
+      "detail": {
+        "aliases": []
+      }
+    },
+    {
+      "id": "park-ranger",
+      "category": "nature",
+      "name": "自然保護官",
+      "kana": "しぜんほごかん",
+      "summary": "国立公園などの自然保護や利用の調整を担う。",
+      "tasks": [
+        "現地確認",
+        "保全活動",
+        "関係者調整"
+      ],
+      "challenge": "保全と利用者の安全を考える",
+      "subjects": "理科・社会",
+      "tags": [
+        "自然",
+        "守る",
+        "話す"
+      ],
+      "workplace": "自然公園・行政機関",
+      "tools": "地図・調査記録",
+      "related": [
+        "agri-advisor",
+        "environment",
+        "fisher",
+        "forester",
+        "aquaculture"
+      ],
+      "image": {
+        "path": "assets/jobs/park-ranger.webp",
+        "status": "pending"
+      },
+      "review": {
+        "status": "draft",
+        "sources": [],
+        "researchLinks": [
+          "https://shigoto.mhlw.go.jp/User/",
+          "https://shigoto.mhlw.go.jp/User/Search/Field?mode=Web"
+        ]
+      },
+      "detail": {
+        "aliases": []
+      }
+    },
+    {
+      "id": "sewage-operator",
+      "category": "nature",
+      "name": "下水処理施設管理員",
+      "kana": "げすいしょりしせつかんりいん",
+      "summary": "生活排水などを処理する設備を管理する。",
+      "tasks": [
+        "設備監視",
+        "水質確認",
+        "点検"
+      ],
+      "challenge": "水質変化と設備の異常に対応する",
+      "subjects": "理科・技術",
+      "tags": [
+        "守る",
+        "調べる",
+        "正確に作業する"
+      ],
+      "workplace": "下水処理施設",
+      "tools": "監視装置・測定器",
+      "related": [
+        "water-plant",
+        "environment",
+        "recycling-worker",
+        "soil-technician",
+        "agri-advisor"
+      ],
+      "image": {
+        "path": "assets/jobs/sewage-operator.webp",
+        "status": "pending"
+      },
+      "review": {
+        "status": "draft",
+        "sources": [],
+        "researchLinks": [
+          "https://shigoto.mhlw.go.jp/User/",
+          "https://shigoto.mhlw.go.jp/User/Search/Field?mode=Web"
+        ]
+      },
+      "detail": {
+        "aliases": []
+      }
+    },
+    {
+      "id": "recycling-worker",
+      "category": "nature",
+      "name": "資源リサイクル作業員",
+      "kana": "しげんりさいくるさぎょういん",
+      "summary": "回収した資源を選別し再利用につなぐ。",
+      "tasks": [
+        "選別",
+        "異物確認",
+        "設備操作"
+      ],
+      "challenge": "混入物や機械作業の危険を防ぐ",
+      "subjects": "社会・理科",
+      "tags": [
+        "守る",
+        "体を動かす",
+        "正確に作業する"
+      ],
+      "workplace": "資源処理施設",
+      "tools": "選別設備・保護具",
+      "related": [
+        "fisher",
+        "forester",
+        "sewage-operator",
+        "waste-worker",
+        "water-plant"
+      ],
+      "image": {
+        "path": "assets/jobs/recycling-worker.webp",
+        "status": "pending"
+      },
+      "review": {
+        "status": "draft",
+        "sources": [],
+        "researchLinks": [
+          "https://shigoto.mhlw.go.jp/User/",
+          "https://shigoto.mhlw.go.jp/User/Search/Field?mode=Web"
+        ]
+      },
+      "detail": {
+        "aliases": []
+      }
+    },
+    {
+      "id": "soil-technician",
+      "category": "nature",
+      "name": "土壌分析担当者",
+      "kana": "どじょうぶんせきたんとうしゃ",
+      "summary": "土の性質を測定し農業や環境の判断を支える。",
+      "tasks": [
+        "試料採取",
+        "測定",
+        "報告"
+      ],
+      "challenge": "試料の取り扱いと測定条件をそろえる",
+      "subjects": "理科・数学",
+      "tags": [
+        "自然",
+        "調べる",
+        "正確に作業する"
+      ],
+      "workplace": "分析施設・農地",
+      "tools": "採取器具・分析機器",
+      "related": [
+        "agri-advisor",
+        "environment",
+        "horticulturist",
+        "plant-factory",
+        "sewage-operator"
+      ],
+      "image": {
+        "path": "assets/jobs/soil-technician.webp",
+        "status": "pending"
+      },
+      "review": {
+        "status": "draft",
+        "sources": [],
+        "researchLinks": [
+          "https://shigoto.mhlw.go.jp/User/",
+          "https://shigoto.mhlw.go.jp/User/Search/Field?mode=Web"
+        ]
+      },
+      "detail": {
+        "aliases": []
+      }
+    },
+    {
+      "id": "forest-survey",
+      "category": "nature",
+      "name": "森林調査員",
+      "kana": "しんりんちょうさいん",
+      "summary": "森の木や地形などを調べる。",
+      "tasks": [
+        "現地調査",
+        "測定",
+        "地図記録"
+      ],
+      "challenge": "地形や天候に応じた安全管理",
+      "subjects": "理科・地理",
+      "tags": [
+        "自然",
+        "観察する",
+        "体を動かす"
+      ],
+      "workplace": "森林・調査会社",
+      "tools": "測量用具・地図",
+      "related": [
+        "aquaculture",
+        "farmer",
+        "fisher",
+        "forester",
+        "horticulturist"
+      ],
+      "image": {
+        "path": "assets/jobs/forest-survey.webp",
+        "status": "pending"
+      },
+      "review": {
+        "status": "draft",
+        "sources": [],
+        "researchLinks": [
+          "https://shigoto.mhlw.go.jp/User/",
+          "https://shigoto.mhlw.go.jp/User/Search/Field?mode=Web"
+        ]
+      },
+      "detail": {
+        "aliases": []
+      }
+    },
+    {
+      "id": "guide-dog-instructor",
+      "category": "animals",
+      "name": "盲導犬訓練士",
+      "kana": "もうどうけんくんれんし",
+      "summary": "盲導犬の育成や訓練を支える。",
+      "tasks": [
+        "犬の行動観察",
+        "訓練",
+        "評価"
+      ],
+      "challenge": "犬と利用者双方の安全を考える",
+      "subjects": "理科・保健",
+      "tags": [
+        "自然",
+        "観察する",
+        "人を助ける"
+      ],
+      "workplace": "盲導犬育成施設",
+      "tools": "ハーネス・訓練記録",
+      "related": [
+        "animal-nurse",
+        "animal-shelter",
+        "dog-trainer",
+        "vet",
+        "aquarist"
+      ],
+      "image": {
+        "path": "assets/jobs/guide-dog-instructor.webp",
+        "status": "pending"
+      },
+      "review": {
+        "status": "draft",
+        "sources": [],
+        "researchLinks": [
+          "https://shigoto.mhlw.go.jp/User/",
+          "https://shigoto.mhlw.go.jp/User/Search/Field?mode=Web"
+        ]
+      },
+      "detail": {
+        "aliases": []
+      }
+    },
+    {
+      "id": "farrier",
+      "category": "animals",
+      "name": "装蹄師",
+      "kana": "そうていし",
+      "summary": "馬のひづめを整え必要に応じて蹄鉄を装着する。",
+      "tasks": [
+        "ひづめ確認",
+        "手入れ",
+        "装蹄"
+      ],
+      "challenge": "馬の状態や作業時の安全に配慮する",
+      "subjects": "理科・技術",
+      "tags": [
+        "自然",
+        "正確に作業する",
+        "観察する"
+      ],
+      "workplace": "厩舎・牧場",
+      "tools": "装蹄用具・保護具",
+      "related": [
+        "animal-nurse",
+        "animal-shelter",
+        "aquarist",
+        "beekeeping",
+        "dog-trainer"
+      ],
+      "image": {
+        "path": "assets/jobs/farrier.webp",
+        "status": "pending"
+      },
+      "review": {
+        "status": "draft",
+        "sources": [],
+        "researchLinks": [
+          "https://shigoto.mhlw.go.jp/User/",
+          "https://shigoto.mhlw.go.jp/User/Search/Field?mode=Web"
+        ]
+      },
+      "detail": {
+        "aliases": []
+      }
+    },
+    {
+      "id": "beekeeping",
+      "category": "animals",
+      "name": "養蜂家",
+      "kana": "ようほうか",
+      "summary": "ミツバチを育て蜂蜜などの生産を支える。",
+      "tasks": [
+        "巣箱管理",
+        "蜂群観察",
+        "採蜜"
+      ],
+      "challenge": "季節や蜂群の健康を管理する",
+      "subjects": "理科・社会",
+      "tags": [
+        "自然",
+        "観察する",
+        "体を動かす"
+      ],
+      "workplace": "養蜂場",
+      "tools": "巣箱・防護服",
+      "related": [
+        "livestock",
+        "racehorse-groom",
+        "zookeeper",
+        "animal-nurse",
+        "animal-shelter"
+      ],
+      "image": {
+        "path": "assets/jobs/beekeeping.webp",
+        "status": "pending"
+      },
+      "review": {
+        "status": "draft",
+        "sources": [],
+        "researchLinks": [
+          "https://shigoto.mhlw.go.jp/User/",
+          "https://shigoto.mhlw.go.jp/User/Search/Field?mode=Web"
+        ]
+      },
+      "detail": {
+        "aliases": []
+      }
+    },
+    {
+      "id": "animal-shelter",
+      "category": "animals",
+      "name": "動物保護施設スタッフ",
+      "kana": "どうぶつほごしせつすたっふ",
+      "summary": "保護された動物の生活と新しい飼い主探しを支える。",
+      "tasks": [
+        "飼育管理",
+        "健康観察",
+        "譲渡支援"
+      ],
+      "challenge": "動物の福祉と譲渡の適切さに配慮する",
+      "subjects": "理科・社会",
+      "tags": [
+        "自然",
+        "人を助ける",
+        "観察する"
+      ],
+      "workplace": "動物保護施設",
+      "tools": "飼育用具・記録",
+      "related": [
+        "animal-nurse",
+        "dog-trainer",
+        "guide-dog-instructor",
+        "vet",
+        "aquarist"
+      ],
+      "image": {
+        "path": "assets/jobs/animal-shelter.webp",
+        "status": "pending"
+      },
+      "review": {
+        "status": "draft",
+        "sources": [],
+        "researchLinks": [
+          "https://shigoto.mhlw.go.jp/User/",
+          "https://shigoto.mhlw.go.jp/User/Search/Field?mode=Web"
+        ]
+      },
+      "detail": {
+        "aliases": []
+      }
+    },
+    {
+      "id": "pet-shop",
+      "category": "animals",
+      "name": "ペットショップスタッフ",
+      "kana": "ぺっとしょっぷすたっふ",
+      "summary": "動物の世話や飼育に関する説明をする。",
+      "tasks": [
+        "飼育管理",
+        "清掃",
+        "接客"
+      ],
+      "challenge": "動物の健康と適切な飼育に配慮する",
+      "subjects": "理科・国語",
+      "tags": [
+        "自然",
+        "話す",
+        "守る"
+      ],
+      "workplace": "ペットショップ",
+      "tools": "飼育設備・説明資料",
+      "related": [
+        "aquarist",
+        "wildlife-rehab",
+        "animal-feed",
+        "animal-nurse",
+        "animal-shelter"
+      ],
+      "image": {
+        "path": "assets/jobs/pet-shop.webp",
+        "status": "pending"
+      },
+      "review": {
+        "status": "draft",
+        "sources": [],
+        "researchLinks": [
+          "https://shigoto.mhlw.go.jp/User/",
+          "https://shigoto.mhlw.go.jp/User/Search/Field?mode=Web"
+        ]
+      },
+      "detail": {
+        "aliases": []
+      }
+    },
+    {
+      "id": "animal-feed",
+      "category": "animals",
+      "name": "飼料開発担当者",
+      "kana": "しりょうかいはつたんとうしゃ",
+      "summary": "家畜などの栄養に合う飼料を考える。",
+      "tasks": [
+        "原料検討",
+        "試作",
+        "品質確認"
+      ],
+      "challenge": "栄養と安全性を確認する",
+      "subjects": "理科・数学",
+      "tags": [
+        "自然",
+        "調べる",
+        "作る"
+      ],
+      "workplace": "飼料メーカー",
+      "tools": "分析資料・試作設備",
+      "related": [
+        "groomer",
+        "wildlife",
+        "animal-nurse",
+        "animal-shelter",
+        "aquarist"
+      ],
+      "image": {
+        "path": "assets/jobs/animal-feed.webp",
+        "status": "pending"
+      },
+      "review": {
+        "status": "draft",
+        "sources": [],
+        "researchLinks": [
+          "https://shigoto.mhlw.go.jp/User/",
+          "https://shigoto.mhlw.go.jp/User/Search/Field?mode=Web"
+        ]
+      },
+      "detail": {
+        "aliases": []
+      }
+    },
+    {
+      "id": "racehorse-groom",
+      "category": "animals",
+      "name": "厩務員",
+      "kana": "きゅうむいん",
+      "summary": "競走馬などの世話と健康管理を支える。",
+      "tasks": [
+        "給餌",
+        "手入れ",
+        "馬の状態確認"
+      ],
+      "challenge": "馬の小さな変化と安全に注意する",
+      "subjects": "理科・体育",
+      "tags": [
+        "自然",
+        "観察する",
+        "体を動かす"
+      ],
+      "workplace": "厩舎",
+      "tools": "飼育用具・手入れ道具",
+      "related": [
+        "beekeeping",
+        "livestock",
+        "zookeeper",
+        "animal-nurse",
+        "animal-shelter"
+      ],
+      "image": {
+        "path": "assets/jobs/racehorse-groom.webp",
+        "status": "pending"
+      },
+      "review": {
+        "status": "draft",
+        "sources": [],
+        "researchLinks": [
+          "https://shigoto.mhlw.go.jp/User/",
+          "https://shigoto.mhlw.go.jp/User/Search/Field?mode=Web"
+        ]
+      },
+      "detail": {
+        "aliases": []
+      }
+    },
+    {
+      "id": "wildlife-rehab",
+      "category": "animals",
+      "name": "野生動物救護スタッフ",
+      "kana": "やせいどうぶつきゅうごすたっふ",
+      "summary": "傷ついた野生動物の救護活動を支える。",
+      "tasks": [
+        "受入れ補助",
+        "飼育管理",
+        "記録"
+      ],
+      "challenge": "専門家と連携し野生復帰の条件を考える",
+      "subjects": "理科・社会",
+      "tags": [
+        "自然",
+        "守る",
+        "観察する"
+      ],
+      "workplace": "救護施設",
+      "tools": "飼育設備・保護具",
+      "related": [
+        "aquarist",
+        "animal-nurse",
+        "animal-shelter",
+        "beekeeping",
+        "dog-trainer"
+      ],
+      "image": {
+        "path": "assets/jobs/wildlife-rehab.webp",
+        "status": "pending"
+      },
+      "review": {
+        "status": "draft",
+        "sources": [],
+        "researchLinks": [
+          "https://shigoto.mhlw.go.jp/User/",
+          "https://shigoto.mhlw.go.jp/User/Search/Field?mode=Web"
+        ]
+      },
+      "detail": {
+        "aliases": []
+      }
+    },
+    {
+      "id": "plasterer",
+      "category": "architecture",
+      "name": "左官",
+      "kana": "さかん",
+      "summary": "建物の壁や床などを塗って仕上げる。",
+      "tasks": [
+        "下地確認",
+        "材料調整",
+        "塗り仕上げ"
+      ],
+      "challenge": "厚みや表面の状態を整える",
+      "subjects": "理科・美術",
+      "tags": [
+        "作る",
+        "正確に作業する",
+        "体を動かす"
+      ],
+      "workplace": "建築現場",
+      "tools": "こて・材料",
+      "related": [
+        "carpenter",
+        "rebar-worker",
+        "building-painter",
+        "cad-operator",
+        "electrician"
+      ],
+      "image": {
+        "path": "assets/jobs/plasterer.webp",
+        "status": "pending"
+      },
+      "review": {
+        "status": "draft",
+        "sources": [],
+        "researchLinks": [
+          "https://shigoto.mhlw.go.jp/User/",
+          "https://shigoto.mhlw.go.jp/User/Search/Field?mode=Web"
+        ]
+      },
+      "detail": {
+        "aliases": []
+      }
+    },
+    {
+      "id": "roofer",
+      "category": "architecture",
+      "name": "屋根工",
+      "kana": "やねこう",
+      "summary": "建物の屋根を施工・修理する。",
+      "tasks": [
+        "下地確認",
+        "屋根材施工",
+        "点検"
+      ],
+      "challenge": "高所や天候に応じた安全管理",
+      "subjects": "技術・理科",
+      "tags": [
+        "作る",
+        "守る",
+        "体を動かす"
+      ],
+      "workplace": "建築現場",
+      "tools": "屋根材・保護具",
+      "related": [
+        "architect",
+        "building-painter",
+        "carpenter",
+        "civil-engineer",
+        "electrician"
+      ],
+      "image": {
+        "path": "assets/jobs/roofer.webp",
+        "status": "pending"
+      },
+      "review": {
+        "status": "draft",
+        "sources": [],
+        "researchLinks": [
+          "https://shigoto.mhlw.go.jp/User/",
+          "https://shigoto.mhlw.go.jp/User/Search/Field?mode=Web"
+        ]
+      },
+      "detail": {
+        "aliases": []
+      }
+    },
+    {
+      "id": "rebar-worker",
+      "category": "architecture",
+      "name": "鉄筋工",
+      "kana": "てっきんこう",
+      "summary": "建物などの骨組みになる鉄筋を組み立てる。",
+      "tasks": [
+        "図面確認",
+        "加工",
+        "組立て"
+      ],
+      "challenge": "位置と寸法を正確に確認する",
+      "subjects": "数学・技術",
+      "tags": [
+        "作る",
+        "正確に作業する",
+        "体を動かす"
+      ],
+      "workplace": "建設現場",
+      "tools": "鉄筋・加工工具",
+      "related": [
+        "carpenter",
+        "plasterer",
+        "building-painter",
+        "cad-operator",
+        "electrician"
+      ],
+      "image": {
+        "path": "assets/jobs/rebar-worker.webp",
+        "status": "pending"
+      },
+      "review": {
+        "status": "draft",
+        "sources": [],
+        "researchLinks": [
+          "https://shigoto.mhlw.go.jp/User/",
+          "https://shigoto.mhlw.go.jp/User/Search/Field?mode=Web"
+        ]
+      },
+      "detail": {
+        "aliases": []
+      }
+    },
+    {
+      "id": "formwork",
+      "category": "architecture",
+      "name": "型枠大工",
+      "kana": "かたわくだいく",
+      "summary": "コンクリートを所定の形にする型枠を作る。",
+      "tasks": [
+        "図面確認",
+        "型枠製作",
+        "設置確認"
+      ],
+      "challenge": "構造と施工時の安全を考える",
+      "subjects": "数学・技術",
+      "tags": [
+        "作る",
+        "正確に作業する",
+        "守る"
+      ],
+      "workplace": "建設現場",
+      "tools": "型枠材・測定工具",
+      "related": [
+        "building-painter",
+        "electrician",
+        "plumber",
+        "architect",
+        "building-manager"
+      ],
+      "image": {
+        "path": "assets/jobs/formwork.webp",
+        "status": "pending"
+      },
+      "review": {
+        "status": "draft",
+        "sources": [],
+        "researchLinks": [
+          "https://shigoto.mhlw.go.jp/User/",
+          "https://shigoto.mhlw.go.jp/User/Search/Field?mode=Web"
+        ]
+      },
+      "detail": {
+        "aliases": []
+      }
+    },
+    {
+      "id": "building-painter",
+      "category": "architecture",
+      "name": "建築塗装工",
+      "kana": "けんちくとそうこう",
+      "summary": "建物の表面を塗装して保護する。",
+      "tasks": [
+        "下地調整",
+        "塗装",
+        "仕上がり確認"
+      ],
+      "challenge": "材料の性質と作業環境に注意する",
+      "subjects": "理科・美術",
+      "tags": [
+        "作る",
+        "正確に作業する",
+        "守る"
+      ],
+      "workplace": "建築現場",
+      "tools": "塗装用具・保護具",
+      "related": [
+        "electrician",
+        "formwork",
+        "plumber",
+        "architect",
+        "building-manager"
+      ],
+      "image": {
+        "path": "assets/jobs/building-painter.webp",
+        "status": "pending"
+      },
+      "review": {
+        "status": "draft",
+        "sources": [],
+        "researchLinks": [
+          "https://shigoto.mhlw.go.jp/User/",
+          "https://shigoto.mhlw.go.jp/User/Search/Field?mode=Web"
+        ]
+      },
+      "detail": {
+        "aliases": []
+      }
+    },
+    {
+      "id": "hvac-technician",
+      "category": "architecture",
+      "name": "空調設備技術者",
+      "kana": "くうちょうせつびぎじゅつしゃ",
+      "summary": "建物の温度や空気を調整する設備を整える。",
+      "tasks": [
+        "設置",
+        "試運転",
+        "保守点検"
+      ],
+      "challenge": "快適さと省エネ、安全を考える",
+      "subjects": "理科・技術",
+      "tags": [
+        "作る",
+        "守る",
+        "考える"
+      ],
+      "workplace": "建物・設備現場",
+      "tools": "測定器・整備工具",
+      "related": [
+        "architect",
+        "civil-engineer",
+        "building-painter",
+        "cad-operator",
+        "construction-manager"
+      ],
+      "image": {
+        "path": "assets/jobs/hvac-technician.webp",
+        "status": "pending"
+      },
+      "review": {
+        "status": "draft",
+        "sources": [],
+        "researchLinks": [
+          "https://shigoto.mhlw.go.jp/User/",
+          "https://shigoto.mhlw.go.jp/User/Search/Field?mode=Web"
+        ]
+      },
+      "detail": {
+        "aliases": []
+      }
+    },
+    {
+      "id": "cad-operator",
+      "category": "architecture",
+      "name": "CADオペレーター",
+      "kana": "きゃどおぺれーたー",
+      "summary": "設計者の指示に沿ってデジタル図面を作る。",
+      "tasks": [
+        "図面作成",
+        "寸法確認",
+        "修正"
+      ],
+      "challenge": "図面と仕様の整合性を確認する",
+      "subjects": "数学・情報",
+      "tags": [
+        "作る",
+        "正確に作業する",
+        "考える"
+      ],
+      "workplace": "設計事務所・メーカー",
+      "tools": "CADソフト・図面",
+      "related": [
+        "architect",
+        "building-painter",
+        "carpenter",
+        "civil-engineer",
+        "electrician"
+      ],
+      "image": {
+        "path": "assets/jobs/cad-operator.webp",
+        "status": "pending"
+      },
+      "review": {
+        "status": "draft",
+        "sources": [],
+        "researchLinks": [
+          "https://shigoto.mhlw.go.jp/User/",
+          "https://shigoto.mhlw.go.jp/User/Search/Field?mode=Web"
+        ]
+      },
+      "detail": {
+        "aliases": []
+      }
+    },
+    {
+      "id": "building-manager",
+      "category": "architecture",
+      "name": "建物設備管理員",
+      "kana": "たてものせつびかんりいん",
+      "summary": "建物の電気や水、空調などの設備を管理する。",
+      "tasks": [
+        "巡回",
+        "設備点検",
+        "修繕調整"
+      ],
+      "challenge": "利用者の安全と設備の継続運転",
+      "subjects": "理科・技術",
+      "tags": [
+        "守る",
+        "観察する",
+        "正確に作業する"
+      ],
+      "workplace": "オフィス・施設",
+      "tools": "点検表・測定器",
+      "related": [
+        "building-painter",
+        "electrician",
+        "formwork",
+        "plumber",
+        "architect"
+      ],
+      "image": {
+        "path": "assets/jobs/building-manager.webp",
+        "status": "pending"
+      },
+      "review": {
+        "status": "draft",
+        "sources": [],
+        "researchLinks": [
+          "https://shigoto.mhlw.go.jp/User/",
+          "https://shigoto.mhlw.go.jp/User/Search/Field?mode=Web"
+        ]
+      },
+      "detail": {
+        "aliases": []
+      }
+    },
+    {
+      "id": "watch-repair",
+      "category": "making",
+      "name": "時計修理技術者",
+      "kana": "とけいしゅうりぎじゅつしゃ",
+      "summary": "時計を分解点検し機能を整える。",
+      "tasks": [
+        "故障確認",
+        "修理",
+        "動作検査"
+      ],
+      "challenge": "小さな部品を丁寧に扱う",
+      "subjects": "理科・技術",
+      "tags": [
+        "作る",
+        "観察する",
+        "正確に作業する"
+      ],
+      "workplace": "修理工房",
+      "tools": "精密工具・測定器",
+      "related": [
+        "textile-machine",
+        "electronics",
+        "furniture-maker",
+        "machinist",
+        "mechanic"
+      ],
+      "image": {
+        "path": "assets/jobs/watch-repair.webp",
+        "status": "pending"
+      },
+      "review": {
+        "status": "draft",
+        "sources": [],
+        "researchLinks": [
+          "https://shigoto.mhlw.go.jp/User/",
+          "https://shigoto.mhlw.go.jp/User/Search/Field?mode=Web"
+        ]
+      },
+      "detail": {
+        "aliases": []
+      }
+    },
+    {
+      "id": "metal-casting",
+      "category": "making",
+      "name": "鋳造作業員",
+      "kana": "ちゅうぞうさぎょういん",
+      "summary": "溶かした金属を型に入れて部品を作る。",
+      "tasks": [
+        "型準備",
+        "鋳造",
+        "検査"
+      ],
+      "challenge": "高温設備の安全と製品品質",
+      "subjects": "理科・技術",
+      "tags": [
+        "作る",
+        "守る",
+        "正確に作業する"
+      ],
+      "workplace": "鋳造工場",
+      "tools": "鋳造設備・保護具",
+      "related": [
+        "machinist",
+        "mechanic",
+        "plastic-molding",
+        "electronics",
+        "furniture-maker"
+      ],
+      "image": {
+        "path": "assets/jobs/metal-casting.webp",
+        "status": "pending"
+      },
+      "review": {
+        "status": "draft",
+        "sources": [],
+        "researchLinks": [
+          "https://shigoto.mhlw.go.jp/User/",
+          "https://shigoto.mhlw.go.jp/User/Search/Field?mode=Web"
+        ]
+      },
+      "detail": {
+        "aliases": []
+      }
+    },
+    {
+      "id": "plastic-molding",
+      "category": "making",
+      "name": "プラスチック成形作業員",
+      "kana": "ぷらすちっくせいけいさぎょういん",
+      "summary": "樹脂を成形して製品や部品を作る。",
+      "tasks": [
+        "材料準備",
+        "機械操作",
+        "検査"
+      ],
+      "challenge": "温度や成形条件を管理する",
+      "subjects": "理科・技術",
+      "tags": [
+        "作る",
+        "正確に作業する",
+        "守る"
+      ],
+      "workplace": "製造工場",
+      "tools": "成形機・測定器",
+      "related": [
+        "machinist",
+        "mechanic",
+        "metal-casting",
+        "electronics",
+        "furniture-maker"
+      ],
+      "image": {
+        "path": "assets/jobs/plastic-molding.webp",
+        "status": "pending"
+      },
+      "review": {
+        "status": "draft",
+        "sources": [],
+        "researchLinks": [
+          "https://shigoto.mhlw.go.jp/User/",
+          "https://shigoto.mhlw.go.jp/User/Search/Field?mode=Web"
+        ]
+      },
+      "detail": {
+        "aliases": []
+      }
+    },
+    {
+      "id": "semiconductor-fab",
+      "category": "making",
+      "name": "半導体製造技術者",
+      "kana": "はんどうたいせいぞうぎじゅつしゃ",
+      "summary": "電子機器の中核となる半導体の製造工程を支える。",
+      "tasks": [
+        "工程管理",
+        "設備確認",
+        "品質改善"
+      ],
+      "challenge": "微細な汚れや工程条件に注意する",
+      "subjects": "理科・数学",
+      "tags": [
+        "作る",
+        "考える",
+        "正確に作業する"
+      ],
+      "workplace": "半導体工場",
+      "tools": "製造装置・防塵服",
+      "related": [
+        "electronics",
+        "furniture-maker",
+        "industrial-designer",
+        "industrial-robot-operator",
+        "machinist"
+      ],
+      "image": {
+        "path": "assets/jobs/semiconductor-fab.webp",
+        "status": "pending"
+      },
+      "review": {
+        "status": "draft",
+        "sources": [],
+        "researchLinks": [
+          "https://shigoto.mhlw.go.jp/User/",
+          "https://shigoto.mhlw.go.jp/User/Search/Field?mode=Web"
+        ]
+      },
+      "detail": {
+        "aliases": []
+      }
+    },
+    {
+      "id": "furniture-maker",
+      "category": "making",
+      "name": "家具製造職人",
+      "kana": "かぐせいぞうしょくにん",
+      "summary": "木材などで家具を作る。",
+      "tasks": [
+        "材料加工",
+        "組立て",
+        "仕上げ"
+      ],
+      "challenge": "強度や使いやすさを確かめる",
+      "subjects": "図工・数学",
+      "tags": [
+        "作る",
+        "正確に作業する",
+        "表現する"
+      ],
+      "workplace": "家具工房・工場",
+      "tools": "木工工具・測定器",
+      "related": [
+        "electronics",
+        "machinist",
+        "mechanic",
+        "metal-casting",
+        "plastic-molding"
+      ],
+      "image": {
+        "path": "assets/jobs/furniture-maker.webp",
+        "status": "pending"
+      },
+      "review": {
+        "status": "draft",
+        "sources": [],
+        "researchLinks": [
+          "https://shigoto.mhlw.go.jp/User/",
+          "https://shigoto.mhlw.go.jp/User/Search/Field?mode=Web"
+        ]
+      },
+      "detail": {
+        "aliases": []
+      }
+    },
+    {
+      "id": "textile-machine",
+      "category": "making",
+      "name": "繊維製造作業員",
+      "kana": "せんいせいぞうさぎょういん",
+      "summary": "糸や布を作る機械を操作する。",
+      "tasks": [
+        "材料確認",
+        "機械操作",
+        "検品"
+      ],
+      "challenge": "糸や布の状態と機械の安全",
+      "subjects": "理科・技術",
+      "tags": [
+        "作る",
+        "観察する",
+        "正確に作業する"
+      ],
+      "workplace": "繊維工場",
+      "tools": "紡績・織機設備",
+      "related": [
+        "watch-repair",
+        "electronics",
+        "furniture-maker",
+        "machinist",
+        "mechanic"
+      ],
+      "image": {
+        "path": "assets/jobs/textile-machine.webp",
+        "status": "pending"
+      },
+      "review": {
+        "status": "draft",
+        "sources": [],
+        "researchLinks": [
+          "https://shigoto.mhlw.go.jp/User/",
+          "https://shigoto.mhlw.go.jp/User/Search/Field?mode=Web"
+        ]
+      },
+      "detail": {
+        "aliases": []
+      }
+    },
+    {
+      "id": "industrial-robot-operator",
+      "category": "making",
+      "name": "産業用ロボット運用担当者",
+      "kana": "さんぎょうようろぼっとうんようたんとうしゃ",
+      "summary": "工場でロボットを使う工程を管理する。",
+      "tasks": [
+        "動作確認",
+        "工程調整",
+        "安全点検"
+      ],
+      "challenge": "人と機械の作業範囲を安全に管理する",
+      "subjects": "技術・情報",
+      "tags": [
+        "守る",
+        "考える",
+        "正確に作業する"
+      ],
+      "workplace": "製造工場",
+      "tools": "ロボット・操作盤",
+      "related": [
+        "maintenance",
+        "electronics",
+        "machinist",
+        "mechanic",
+        "metal-casting"
+      ],
+      "image": {
+        "path": "assets/jobs/industrial-robot-operator.webp",
+        "status": "pending"
+      },
+      "review": {
+        "status": "draft",
+        "sources": [],
+        "researchLinks": [
+          "https://shigoto.mhlw.go.jp/User/",
+          "https://shigoto.mhlw.go.jp/User/Search/Field?mode=Web"
+        ]
+      },
+      "detail": {
+        "aliases": []
+      }
+    },
+    {
+      "id": "ship-captain",
+      "category": "transport",
+      "name": "船長",
+      "kana": "せんちょう",
+      "summary": "船の運航と乗組員の安全を管理する。",
+      "tasks": [
+        "航行計画",
+        "操船指揮",
+        "安全確認"
+      ],
+      "challenge": "海象や船の状態に応じて判断する",
+      "subjects": "地理・理科",
+      "tags": [
+        "守る",
+        "考える",
+        "話す"
+      ],
+      "workplace": "船舶",
+      "tools": "海図・航海計器",
+      "related": [
+        "air-traffic",
+        "bus-driver",
+        "pilot",
+        "railway-conductor",
+        "station-staff"
+      ],
+      "image": {
+        "path": "assets/jobs/ship-captain.webp",
+        "status": "pending"
+      },
+      "review": {
+        "status": "draft",
+        "sources": [],
+        "researchLinks": [
+          "https://shigoto.mhlw.go.jp/User/",
+          "https://shigoto.mhlw.go.jp/User/Search/Field?mode=Web"
+        ]
+      },
+      "detail": {
+        "aliases": []
+      }
+    },
+    {
+      "id": "ship-engineer",
+      "category": "transport",
+      "name": "船舶機関士",
+      "kana": "せんぱくきかんし",
+      "summary": "船のエンジンや機械設備を管理する。",
+      "tasks": [
+        "機器点検",
+        "運転監視",
+        "整備"
+      ],
+      "challenge": "限られた空間で設備を安全に保つ",
+      "subjects": "理科・技術",
+      "tags": [
+        "守る",
+        "作る",
+        "正確に作業する"
+      ],
+      "workplace": "船舶",
+      "tools": "機関設備・点検工具",
+      "related": [
+        "air-maintenance",
+        "air-traffic",
+        "delivery-worker",
+        "pilot",
+        "port-worker"
+      ],
+      "image": {
+        "path": "assets/jobs/ship-engineer.webp",
+        "status": "pending"
+      },
+      "review": {
+        "status": "draft",
+        "sources": [],
+        "researchLinks": [
+          "https://shigoto.mhlw.go.jp/User/",
+          "https://shigoto.mhlw.go.jp/User/Search/Field?mode=Web"
+        ]
+      },
+      "detail": {
+        "aliases": []
+      }
+    },
+    {
+      "id": "railway-conductor",
+      "category": "transport",
+      "name": "鉄道車掌",
+      "kana": "てつどうしゃしょう",
+      "summary": "列車の安全確認や乗客案内を行う。",
+      "tasks": [
+        "乗降確認",
+        "案内",
+        "運行時の連携"
+      ],
+      "challenge": "乗客と列車の状況に注意する",
+      "subjects": "社会・国語",
+      "tags": [
+        "守る",
+        "話す",
+        "観察する"
+      ],
+      "workplace": "列車・駅",
+      "tools": "通信機器・運行資料",
+      "related": [
+        "bus-driver",
+        "taxi-driver",
+        "ship-captain",
+        "station-staff",
+        "train-driver"
+      ],
+      "image": {
+        "path": "assets/jobs/railway-conductor.webp",
+        "status": "pending"
+      },
+      "review": {
+        "status": "draft",
+        "sources": [],
+        "researchLinks": [
+          "https://shigoto.mhlw.go.jp/User/",
+          "https://shigoto.mhlw.go.jp/User/Search/Field?mode=Web"
+        ]
+      },
+      "detail": {
+        "aliases": []
+      }
+    },
+    {
+      "id": "station-staff",
+      "category": "transport",
+      "name": "駅係員",
+      "kana": "えきかかりいん",
+      "summary": "駅で乗客の移動や案内を支える。",
+      "tasks": [
+        "案内",
+        "改札対応",
+        "安全確認"
+      ],
+      "challenge": "混雑や多様な利用者に対応する",
+      "subjects": "国語・社会",
+      "tags": [
+        "話す",
+        "人を助ける",
+        "守る"
+      ],
+      "workplace": "鉄道駅",
+      "tools": "案内設備・通信機器",
+      "related": [
+        "bus-driver",
+        "railway-conductor",
+        "ship-captain",
+        "taxi-driver",
+        "air-maintenance"
+      ],
+      "image": {
+        "path": "assets/jobs/station-staff.webp",
+        "status": "pending"
+      },
+      "review": {
+        "status": "draft",
+        "sources": [],
+        "researchLinks": [
+          "https://shigoto.mhlw.go.jp/User/",
+          "https://shigoto.mhlw.go.jp/User/Search/Field?mode=Web"
+        ]
+      },
+      "detail": {
+        "aliases": []
+      }
+    },
+    {
+      "id": "taxi-driver",
+      "category": "transport",
+      "name": "タクシー運転手",
+      "kana": "たくしーうんてんしゅ",
+      "summary": "乗客を目的地へ安全に運ぶ。",
+      "tasks": [
+        "車両確認",
+        "運転",
+        "乗客対応"
+      ],
+      "challenge": "交通状況と体調管理",
+      "subjects": "社会・保健",
+      "tags": [
+        "守る",
+        "話す",
+        "観察する"
+      ],
+      "workplace": "道路・営業所",
+      "tools": "車両・地図",
+      "related": [
+        "bus-driver",
+        "railway-conductor",
+        "ship-captain",
+        "station-staff",
+        "train-driver"
+      ],
+      "image": {
+        "path": "assets/jobs/taxi-driver.webp",
+        "status": "pending"
+      },
+      "review": {
+        "status": "draft",
+        "sources": [],
+        "researchLinks": [
+          "https://shigoto.mhlw.go.jp/User/",
+          "https://shigoto.mhlw.go.jp/User/Search/Field?mode=Web"
+        ]
+      },
+      "detail": {
+        "aliases": []
+      }
+    },
+    {
+      "id": "delivery-worker",
+      "category": "transport",
+      "name": "宅配配達員",
+      "kana": "たくはいはいたついん",
+      "summary": "荷物を届け先へ運ぶ。",
+      "tasks": [
+        "荷物確認",
+        "配達",
+        "受渡し記録"
+      ],
+      "challenge": "誤配達と交通事故を防ぐ",
+      "subjects": "算数・社会",
+      "tags": [
+        "体を動かす",
+        "守る",
+        "正確に作業する"
+      ],
+      "workplace": "地域・配送拠点",
+      "tools": "配達端末・車両",
+      "related": [
+        "port-worker",
+        "truck",
+        "warehouse",
+        "air-maintenance",
+        "air-traffic"
+      ],
+      "image": {
+        "path": "assets/jobs/delivery-worker.webp",
+        "status": "pending"
+      },
+      "review": {
+        "status": "draft",
+        "sources": [],
+        "researchLinks": [
+          "https://shigoto.mhlw.go.jp/User/",
+          "https://shigoto.mhlw.go.jp/User/Search/Field?mode=Web"
+        ]
+      },
+      "detail": {
+        "aliases": []
+      }
+    },
+    {
+      "id": "port-worker",
+      "category": "transport",
+      "name": "港湾荷役作業員",
+      "kana": "こうわんにやくさぎょういん",
+      "summary": "港で船と陸の間の荷物の移動を支える。",
+      "tasks": [
+        "貨物確認",
+        "荷役",
+        "安全確認"
+      ],
+      "challenge": "大型設備と人の安全を確保する",
+      "subjects": "社会・技術",
+      "tags": [
+        "体を動かす",
+        "守る",
+        "正確に作業する"
+      ],
+      "workplace": "港湾",
+      "tools": "荷役機器・保護具",
+      "related": [
+        "delivery-worker",
+        "truck",
+        "warehouse",
+        "air-maintenance",
+        "air-traffic"
+      ],
+      "image": {
+        "path": "assets/jobs/port-worker.webp",
+        "status": "pending"
+      },
+      "review": {
+        "status": "draft",
+        "sources": [],
+        "researchLinks": [
+          "https://shigoto.mhlw.go.jp/User/",
+          "https://shigoto.mhlw.go.jp/User/Search/Field?mode=Web"
+        ]
+      },
+      "detail": {
+        "aliases": []
+      }
+    },
+    {
+      "id": "coast-guard",
+      "category": "safety",
+      "name": "海上保安官",
+      "kana": "かいじょうほあんかん",
+      "summary": "海上で人命救助や安全確保などを担う。",
+      "tasks": [
+        "巡視",
+        "救難対応",
+        "情報連携"
+      ],
+      "challenge": "海況や緊急事態に対応する",
+      "subjects": "社会・理科",
+      "tags": [
+        "守る",
+        "人を助ける",
+        "体を動かす"
+      ],
+      "workplace": "海上・海上保安部署",
+      "tools": "巡視船・救命用具",
+      "related": [
+        "firefighter",
+        "mountain-rescue",
+        "lifeguard",
+        "paramedic",
+        "police"
+      ],
+      "image": {
+        "path": "assets/jobs/coast-guard.webp",
+        "status": "pending"
+      },
+      "review": {
+        "status": "draft",
+        "sources": [],
+        "researchLinks": [
+          "https://shigoto.mhlw.go.jp/User/",
+          "https://shigoto.mhlw.go.jp/User/Search/Field?mode=Web"
+        ]
+      },
+      "detail": {
+        "aliases": []
+      }
+    },
+    {
+      "id": "fire-inspector",
+      "category": "safety",
+      "name": "消防設備点検担当者",
+      "kana": "しょうぼうせつびてんけんたんとうしゃ",
+      "summary": "火災に備える設備が正常か確認する。",
+      "tasks": [
+        "設備確認",
+        "点検",
+        "報告"
+      ],
+      "challenge": "設備の異常を見落とさない",
+      "subjects": "理科・技術",
+      "tags": [
+        "守る",
+        "観察する",
+        "正確に作業する"
+      ],
+      "workplace": "建物・点検会社",
+      "tools": "点検器具・記録",
+      "related": [
+        "building-inspector",
+        "lifeguard",
+        "paramedic",
+        "security-guard",
+        "traffic-controller"
+      ],
+      "image": {
+        "path": "assets/jobs/fire-inspector.webp",
+        "status": "pending"
+      },
+      "review": {
+        "status": "draft",
+        "sources": [],
+        "researchLinks": [
+          "https://shigoto.mhlw.go.jp/User/",
+          "https://shigoto.mhlw.go.jp/User/Search/Field?mode=Web"
+        ]
+      },
+      "detail": {
+        "aliases": []
+      }
+    },
+    {
+      "id": "emergency-dispatch",
+      "category": "safety",
+      "name": "消防指令担当者",
+      "kana": "しょうぼうしれいたんとうしゃ",
+      "summary": "通報の内容を確認し消防や救急の出動を支える。",
+      "tasks": [
+        "通報受付",
+        "情報整理",
+        "出動指令"
+      ],
+      "challenge": "限られた情報を正確に扱う",
+      "subjects": "国語・社会",
+      "tags": [
+        "守る",
+        "話す",
+        "考える"
+      ],
+      "workplace": "消防指令センター",
+      "tools": "通信設備・地図",
+      "related": [
+        "disaster-planner",
+        "food-hygiene",
+        "police",
+        "safety-manager",
+        "security-guard"
+      ],
+      "image": {
+        "path": "assets/jobs/emergency-dispatch.webp",
+        "status": "pending"
+      },
+      "review": {
+        "status": "draft",
+        "sources": [],
+        "researchLinks": [
+          "https://shigoto.mhlw.go.jp/User/",
+          "https://shigoto.mhlw.go.jp/User/Search/Field?mode=Web"
+        ]
+      },
+      "detail": {
+        "aliases": []
+      }
+    },
+    {
+      "id": "mountain-rescue",
+      "category": "safety",
+      "name": "山岳救助担当者",
+      "kana": "さんがくきゅうじょたんとうしゃ",
+      "summary": "山での遭難やけがに対する救助活動に関わる。",
+      "tasks": [
+        "訓練",
+        "情報確認",
+        "救助活動"
+      ],
+      "challenge": "天候・地形とチームの安全を考える",
+      "subjects": "体育・理科",
+      "tags": [
+        "守る",
+        "体を動かす",
+        "人を助ける"
+      ],
+      "workplace": "山岳地域",
+      "tools": "救助用具・地図",
+      "related": [
+        "coast-guard",
+        "firefighter",
+        "lifeguard",
+        "paramedic",
+        "police"
+      ],
+      "image": {
+        "path": "assets/jobs/mountain-rescue.webp",
+        "status": "pending"
+      },
+      "review": {
+        "status": "draft",
+        "sources": [],
+        "researchLinks": [
+          "https://shigoto.mhlw.go.jp/User/",
+          "https://shigoto.mhlw.go.jp/User/Search/Field?mode=Web"
+        ]
+      },
+      "detail": {
+        "aliases": []
+      }
+    },
+    {
+      "id": "traffic-controller",
+      "category": "safety",
+      "name": "交通誘導警備員",
+      "kana": "こうつうゆうどうけいびいん",
+      "summary": "工事現場などで通行する人や車を安全に案内する。",
+      "tasks": [
+        "現場確認",
+        "誘導",
+        "連携"
+      ],
+      "challenge": "周囲の動きに注意する",
+      "subjects": "社会・保健",
+      "tags": [
+        "守る",
+        "観察する",
+        "話す"
+      ],
+      "workplace": "工事現場・道路",
+      "tools": "誘導用具・無線機",
+      "related": [
+        "security-guard",
+        "disaster-planner",
+        "emergency-dispatch",
+        "fire-inspector",
+        "food-hygiene"
+      ],
+      "image": {
+        "path": "assets/jobs/traffic-controller.webp",
+        "status": "pending"
+      },
+      "review": {
+        "status": "draft",
+        "sources": [],
+        "researchLinks": [
+          "https://shigoto.mhlw.go.jp/User/",
+          "https://shigoto.mhlw.go.jp/User/Search/Field?mode=Web"
+        ]
+      },
+      "detail": {
+        "aliases": []
+      }
+    },
+    {
+      "id": "food-hygiene",
+      "category": "safety",
+      "name": "食品衛生監視員",
+      "kana": "しょくひんえいせいかんしいん",
+      "summary": "食品の衛生を守るため施設などを確認する。",
+      "tasks": [
+        "立入確認",
+        "衛生指導",
+        "記録"
+      ],
+      "challenge": "基準と現場の状況を適切に確認する",
+      "subjects": "理科・社会",
+      "tags": [
+        "守る",
+        "調べる",
+        "話す"
+      ],
+      "workplace": "行政機関・食品施設",
+      "tools": "衛生資料・検査用具",
+      "related": [
+        "safety-manager",
+        "building-inspector",
+        "disaster-planner",
+        "emergency-dispatch",
+        "police"
+      ],
+      "image": {
+        "path": "assets/jobs/food-hygiene.webp",
+        "status": "pending"
+      },
+      "review": {
+        "status": "draft",
+        "sources": [],
+        "researchLinks": [
+          "https://shigoto.mhlw.go.jp/User/",
+          "https://shigoto.mhlw.go.jp/User/Search/Field?mode=Web"
+        ]
+      },
+      "detail": {
+        "aliases": []
+      }
+    },
+    {
+      "id": "building-inspector",
+      "category": "safety",
+      "name": "建築物検査担当者",
+      "kana": "けんちくぶつけんさたんとうしゃ",
+      "summary": "建物の状態や関連基準への適合を確認する。",
+      "tasks": [
+        "書類確認",
+        "現地確認",
+        "記録"
+      ],
+      "challenge": "法令と現場の状態を丁寧に照合する",
+      "subjects": "数学・社会",
+      "tags": [
+        "守る",
+        "調べる",
+        "正確に作業する"
+      ],
+      "workplace": "検査機関など",
+      "tools": "図面・測定器",
+      "related": [
+        "fire-inspector",
+        "food-hygiene",
+        "safety-manager",
+        "coast-guard",
+        "disaster-planner"
+      ],
+      "image": {
+        "path": "assets/jobs/building-inspector.webp",
+        "status": "pending"
+      },
+      "review": {
+        "status": "draft",
+        "sources": [],
+        "researchLinks": [
+          "https://shigoto.mhlw.go.jp/User/",
+          "https://shigoto.mhlw.go.jp/User/Search/Field?mode=Web"
+        ]
+      },
+      "detail": {
+        "aliases": []
+      }
+    },
+    {
+      "id": "prosecutor",
+      "category": "public",
+      "name": "検察官",
+      "kana": "けんさつかん",
+      "summary": "事件について捜査し法に基づく手続を担う。",
+      "tasks": [
+        "証拠確認",
+        "法的判断",
+        "公判対応"
+      ],
+      "challenge": "人権と公正な手続を重視する",
+      "subjects": "国語・社会",
+      "tags": [
+        "調べる",
+        "考える",
+        "正確に作業する"
+      ],
+      "workplace": "検察庁・裁判所",
+      "tools": "法律資料・記録",
+      "related": [
+        "judge",
+        "patent-attorney",
+        "statistics-officer",
+        "administrative-scrivener",
+        "court-clerk"
+      ],
+      "image": {
+        "path": "assets/jobs/prosecutor.webp",
+        "status": "pending"
+      },
+      "review": {
+        "status": "draft",
+        "sources": [],
+        "researchLinks": [
+          "https://shigoto.mhlw.go.jp/User/",
+          "https://shigoto.mhlw.go.jp/User/Search/Field?mode=Web"
+        ]
+      },
+      "detail": {
+        "aliases": []
+      }
+    },
+    {
+      "id": "administrative-scrivener",
+      "category": "public",
+      "name": "行政書士",
+      "kana": "ぎょうせいしょし",
+      "summary": "行政への申請など法令で定められた書類手続を支える。",
+      "tasks": [
+        "相談",
+        "資料確認",
+        "書類作成"
+      ],
+      "challenge": "業務範囲と制度を正確に確認する",
+      "subjects": "国語・社会",
+      "tags": [
+        "調べる",
+        "話す",
+        "正確に作業する"
+      ],
+      "workplace": "行政書士事務所",
+      "tools": "制度資料・書類",
+      "related": [
+        "tax-officer",
+        "consumer-adviser",
+        "court-clerk",
+        "customs",
+        "diplomat"
+      ],
+      "image": {
+        "path": "assets/jobs/administrative-scrivener.webp",
+        "status": "pending"
+      },
+      "review": {
+        "status": "draft",
+        "sources": [],
+        "researchLinks": [
+          "https://shigoto.mhlw.go.jp/User/",
+          "https://shigoto.mhlw.go.jp/User/Search/Field?mode=Web"
+        ]
+      },
+      "detail": {
+        "aliases": []
+      }
+    },
+    {
+      "id": "patent-attorney",
+      "category": "public",
+      "name": "弁理士",
+      "kana": "べんりし",
+      "summary": "発明や商標などの知的財産に関する手続を支える。",
+      "tasks": [
+        "資料調査",
+        "出願書類作成",
+        "相談"
+      ],
+      "challenge": "技術と法律の両方を理解する",
+      "subjects": "理科・国語",
+      "tags": [
+        "考える",
+        "調べる",
+        "正確に作業する"
+      ],
+      "workplace": "特許事務所・企業",
+      "tools": "技術資料・法令",
+      "related": [
+        "judge",
+        "prosecutor",
+        "statistics-officer",
+        "administrative-scrivener",
+        "court-clerk"
+      ],
+      "image": {
+        "path": "assets/jobs/patent-attorney.webp",
+        "status": "pending"
+      },
+      "review": {
+        "status": "draft",
+        "sources": [],
+        "researchLinks": [
+          "https://shigoto.mhlw.go.jp/User/",
+          "https://shigoto.mhlw.go.jp/User/Search/Field?mode=Web"
+        ]
+      },
+      "detail": {
+        "aliases": []
+      }
+    },
+    {
+      "id": "labor-consultant",
+      "category": "public",
+      "name": "社会保険労務士",
+      "kana": "しゃかいほけんろうむし",
+      "summary": "労働や社会保険に関する手続・相談を支える。",
+      "tasks": [
+        "相談",
+        "書類作成",
+        "制度確認"
+      ],
+      "challenge": "制度変更と個人情報に注意する",
+      "subjects": "社会・国語",
+      "tags": [
+        "調べる",
+        "人を助ける",
+        "正確に作業する"
+      ],
+      "workplace": "事務所・企業",
+      "tools": "法令・労務資料",
+      "related": [
+        "judicial-scrivener",
+        "administrative-scrivener",
+        "consumer-adviser",
+        "court-clerk",
+        "customs"
+      ],
+      "image": {
+        "path": "assets/jobs/labor-consultant.webp",
+        "status": "pending"
+      },
+      "review": {
+        "status": "draft",
+        "sources": [],
+        "researchLinks": [
+          "https://shigoto.mhlw.go.jp/User/",
+          "https://shigoto.mhlw.go.jp/User/Search/Field?mode=Web"
+        ]
+      },
+      "detail": {
+        "aliases": []
+      }
+    },
+    {
+      "id": "diplomat",
+      "category": "public",
+      "name": "外交官",
+      "kana": "がいこうかん",
+      "summary": "外国との交渉や関係づくりに携わる。",
+      "tasks": [
+        "情報収集",
+        "交渉支援",
+        "報告"
+      ],
+      "challenge": "文化や立場の違いを理解する",
+      "subjects": "社会・外国語",
+      "tags": [
+        "調べる",
+        "話す",
+        "考える"
+      ],
+      "workplace": "外務省・在外公館",
+      "tools": "外交資料・通信設備",
+      "related": [
+        "administrative-scrivener",
+        "consumer-adviser",
+        "judge",
+        "lawyer",
+        "municipal"
+      ],
+      "image": {
+        "path": "assets/jobs/diplomat.webp",
+        "status": "pending"
+      },
+      "review": {
+        "status": "draft",
+        "sources": [],
+        "researchLinks": [
+          "https://shigoto.mhlw.go.jp/User/",
+          "https://shigoto.mhlw.go.jp/User/Search/Field?mode=Web"
+        ]
+      },
+      "detail": {
+        "aliases": []
+      }
+    },
+    {
+      "id": "statistics-officer",
+      "category": "public",
+      "name": "公的統計担当者",
+      "kana": "こうてきとうけいたんとうしゃ",
+      "summary": "社会の状況を調べ統計としてまとめる。",
+      "tasks": [
+        "調査設計",
+        "集計",
+        "公表準備"
+      ],
+      "challenge": "調査の精度と秘密保持",
+      "subjects": "数学・社会",
+      "tags": [
+        "調べる",
+        "正確に作業する",
+        "考える"
+      ],
+      "workplace": "行政機関",
+      "tools": "統計資料・分析ソフト",
+      "related": [
+        "judge",
+        "patent-attorney",
+        "prosecutor",
+        "administrative-scrivener",
+        "court-clerk"
+      ],
+      "image": {
+        "path": "assets/jobs/statistics-officer.webp",
+        "status": "pending"
+      },
+      "review": {
+        "status": "draft",
+        "sources": [],
+        "researchLinks": [
+          "https://shigoto.mhlw.go.jp/User/",
+          "https://shigoto.mhlw.go.jp/User/Search/Field?mode=Web"
+        ]
+      },
+      "detail": {
+        "aliases": []
+      }
+    },
+    {
+      "id": "consumer-adviser",
+      "category": "public",
+      "name": "消費生活相談員",
+      "kana": "しょうひせいかつそうだんいん",
+      "summary": "商品や契約などの困りごとの相談に対応する。",
+      "tasks": [
+        "相談受付",
+        "情報確認",
+        "解決支援"
+      ],
+      "challenge": "相談者の状況と制度を丁寧に確認する",
+      "subjects": "社会・国語",
+      "tags": [
+        "人を助ける",
+        "話す",
+        "調べる"
+      ],
+      "workplace": "消費生活センターなど",
+      "tools": "制度資料・相談記録",
+      "related": [
+        "lawyer",
+        "administrative-scrivener",
+        "diplomat",
+        "judicial-scrivener",
+        "labor-consultant"
+      ],
+      "image": {
+        "path": "assets/jobs/consumer-adviser.webp",
+        "status": "pending"
+      },
+      "review": {
+        "status": "draft",
+        "sources": [],
+        "researchLinks": [
+          "https://shigoto.mhlw.go.jp/User/",
+          "https://shigoto.mhlw.go.jp/User/Search/Field?mode=Web"
+        ]
+      },
+      "detail": {
+        "aliases": []
+      }
+    },
+    {
+      "id": "psychologist",
+      "category": "welfare",
+      "name": "公認心理師",
+      "kana": "こうにんしんりし",
+      "summary": "心理面の困りごとの理解と支援に関わる。",
+      "tasks": [
+        "面接",
+        "心理的支援",
+        "連携"
+      ],
+      "challenge": "本人の意思と秘密保持を大切にする",
+      "subjects": "保健・国語",
+      "tags": [
+        "人を助ける",
+        "話す",
+        "観察する"
+      ],
+      "workplace": "医療・教育・福祉など",
+      "tools": "相談室・記録",
+      "related": [
+        "caregiver",
+        "home-helper",
+        "job-coach",
+        "speech-therapist",
+        "care-manager"
+      ],
+      "image": {
+        "path": "assets/jobs/psychologist.webp",
+        "status": "pending"
+      },
+      "review": {
+        "status": "draft",
+        "sources": [],
+        "researchLinks": [
+          "https://shigoto.mhlw.go.jp/User/",
+          "https://shigoto.mhlw.go.jp/User/Search/Field?mode=Web"
+        ]
+      },
+      "detail": {
+        "aliases": []
+      }
+    },
+    {
+      "id": "mental-social-worker",
+      "category": "welfare",
+      "name": "精神保健福祉士",
+      "kana": "せいしんほけんふくしし",
+      "summary": "精神保健福祉の相談や生活支援を行う。",
+      "tasks": [
+        "相談",
+        "制度案内",
+        "関係機関との連携"
+      ],
+      "challenge": "本人の希望や地域の資源を尊重する",
+      "subjects": "社会・保健",
+      "tags": [
+        "人を助ける",
+        "話す",
+        "調べる"
+      ],
+      "workplace": "医療機関・福祉施設",
+      "tools": "相談資料・記録",
+      "related": [
+        "child-welfare",
+        "social-worker",
+        "braille-transcriber",
+        "care-manager",
+        "caregiver"
+      ],
+      "image": {
+        "path": "assets/jobs/mental-social-worker.webp",
+        "status": "pending"
+      },
+      "review": {
+        "status": "draft",
+        "sources": [],
+        "researchLinks": [
+          "https://shigoto.mhlw.go.jp/User/",
+          "https://shigoto.mhlw.go.jp/User/Search/Field?mode=Web"
+        ]
+      },
+      "detail": {
+        "aliases": []
+      }
+    },
+    {
+      "id": "home-helper",
+      "category": "welfare",
+      "name": "訪問介護員",
+      "kana": "ほうもんかいごいん",
+      "summary": "利用者の自宅で日常生活を支援する。",
+      "tasks": [
+        "訪問",
+        "生活や身体の支援",
+        "記録"
+      ],
+      "challenge": "生活習慣や本人の意向に配慮する",
+      "subjects": "家庭科・保健",
+      "tags": [
+        "人を助ける",
+        "観察する",
+        "話す"
+      ],
+      "workplace": "利用者の自宅",
+      "tools": "介護用具・記録",
+      "related": [
+        "caregiver",
+        "job-coach",
+        "psychologist",
+        "speech-therapist",
+        "care-manager"
+      ],
+      "image": {
+        "path": "assets/jobs/home-helper.webp",
+        "status": "pending"
+      },
+      "review": {
+        "status": "draft",
+        "sources": [],
+        "researchLinks": [
+          "https://shigoto.mhlw.go.jp/User/",
+          "https://shigoto.mhlw.go.jp/User/Search/Field?mode=Web"
+        ]
+      },
+      "detail": {
+        "aliases": []
+      }
+    },
+    {
+      "id": "job-coach",
+      "category": "welfare",
+      "name": "職場適応援助者",
+      "kana": "しょくばてきおうえんじょしゃ",
+      "summary": "障害のある人と職場の双方を支援する。",
+      "tasks": [
+        "作業環境確認",
+        "相談",
+        "支援調整"
+      ],
+      "challenge": "本人の意思と職場の合理的な配慮を考える",
+      "subjects": "社会・国語",
+      "tags": [
+        "人を助ける",
+        "観察する",
+        "話す"
+      ],
+      "workplace": "職場・支援機関",
+      "tools": "支援計画・作業資料",
+      "related": [
+        "caregiver",
+        "home-helper",
+        "psychologist",
+        "speech-therapist",
+        "care-manager"
+      ],
+      "image": {
+        "path": "assets/jobs/job-coach.webp",
+        "status": "pending"
+      },
+      "review": {
+        "status": "draft",
+        "sources": [],
+        "researchLinks": [
+          "https://shigoto.mhlw.go.jp/User/",
+          "https://shigoto.mhlw.go.jp/User/Search/Field?mode=Web"
+        ]
+      },
+      "detail": {
+        "aliases": []
+      }
+    },
+    {
+      "id": "sign-interpreter",
+      "category": "welfare",
+      "name": "手話通訳者",
+      "kana": "しゅわつうやくしゃ",
+      "summary": "手話と音声言語の間で情報の伝達を支える。",
+      "tasks": [
+        "準備",
+        "通訳",
+        "用語確認"
+      ],
+      "challenge": "情報を正確に伝え秘密を守る",
+      "subjects": "国語・社会",
+      "tags": [
+        "話す",
+        "人を助ける",
+        "正確に作業する"
+      ],
+      "workplace": "公共施設・会議など",
+      "tools": "資料・記録",
+      "related": [
+        "braille-transcriber",
+        "care-manager",
+        "caregiver",
+        "child-welfare",
+        "home-helper"
+      ],
+      "image": {
+        "path": "assets/jobs/sign-interpreter.webp",
+        "status": "pending"
+      },
+      "review": {
+        "status": "draft",
+        "sources": [],
+        "researchLinks": [
+          "https://shigoto.mhlw.go.jp/User/",
+          "https://shigoto.mhlw.go.jp/User/Search/Field?mode=Web"
+        ]
+      },
+      "detail": {
+        "aliases": []
+      }
+    },
+    {
+      "id": "braille-transcriber",
+      "category": "welfare",
+      "name": "点訳担当者",
+      "kana": "てんやくたんとうしゃ",
+      "summary": "文字資料を点字で読める形に整える。",
+      "tasks": [
+        "原文確認",
+        "点訳",
+        "校正"
+      ],
+      "challenge": "情報を誤りなく読みやすくする",
+      "subjects": "国語・情報",
+      "tags": [
+        "正確に作業する",
+        "人を助ける",
+        "調べる"
+      ],
+      "workplace": "図書館・福祉団体など",
+      "tools": "点訳ソフト・点字資料",
+      "related": [
+        "child-welfare",
+        "mental-social-worker",
+        "sign-interpreter",
+        "social-worker",
+        "care-manager"
+      ],
+      "image": {
+        "path": "assets/jobs/braille-transcriber.webp",
+        "status": "pending"
+      },
+      "review": {
+        "status": "draft",
+        "sources": [],
+        "researchLinks": [
+          "https://shigoto.mhlw.go.jp/User/",
+          "https://shigoto.mhlw.go.jp/User/Search/Field?mode=Web"
+        ]
+      },
+      "detail": {
+        "aliases": []
+      }
+    },
+    {
+      "id": "welfare-equipment",
+      "category": "welfare",
+      "name": "福祉用具専門相談員",
+      "kana": "ふくしようぐせんもんそうだんいん",
+      "summary": "生活に合う福祉用具の選択や利用を支える。",
+      "tasks": [
+        "相談",
+        "用具選定",
+        "使用確認"
+      ],
+      "challenge": "本人の生活環境と希望を確認する",
+      "subjects": "保健・家庭科",
+      "tags": [
+        "人を助ける",
+        "考える",
+        "観察する"
+      ],
+      "workplace": "福祉用具事業所",
+      "tools": "福祉用具・資料",
+      "related": [
+        "care-manager",
+        "caregiver",
+        "disability-support",
+        "home-helper",
+        "job-coach"
+      ],
+      "image": {
+        "path": "assets/jobs/welfare-equipment.webp",
+        "status": "pending"
+      },
+      "review": {
+        "status": "draft",
+        "sources": [],
+        "researchLinks": [
+          "https://shigoto.mhlw.go.jp/User/",
+          "https://shigoto.mhlw.go.jp/User/Search/Field?mode=Web"
+        ]
+      },
+      "detail": {
+        "aliases": []
+      }
+    },
+    {
+      "id": "insurance-staff",
+      "category": "business",
+      "name": "保険営業担当者",
+      "kana": "ほけんえいぎょうたんとうしゃ",
+      "summary": "保険の内容や契約について説明する。",
+      "tasks": [
+        "希望確認",
+        "商品説明",
+        "手続支援"
+      ],
+      "challenge": "誤解のない説明と適切な提案",
+      "subjects": "社会・数学",
+      "tags": [
+        "話す",
+        "人を助ける",
+        "正確に作業する"
+      ],
+      "workplace": "保険会社・代理店",
+      "tools": "契約資料・説明資料",
+      "related": [
+        "banker",
+        "hr",
+        "office-clerk",
+        "tax-accountant",
+        "accountant"
+      ],
+      "image": {
+        "path": "assets/jobs/insurance-staff.webp",
+        "status": "pending"
+      },
+      "review": {
+        "status": "draft",
+        "sources": [],
+        "researchLinks": [
+          "https://shigoto.mhlw.go.jp/User/",
+          "https://shigoto.mhlw.go.jp/User/Search/Field?mode=Web"
+        ]
+      },
+      "detail": {
+        "aliases": []
+      }
+    },
+    {
+      "id": "financial-planner",
+      "category": "business",
+      "name": "ファイナンシャルプランナー",
+      "kana": "ふぁいなんしゃるぷらんなー",
+      "summary": "家計や将来の資金計画を考える支援をする。",
+      "tasks": [
+        "相談",
+        "収支整理",
+        "計画検討"
+      ],
+      "challenge": "相談者の事情と制度を確認する",
+      "subjects": "数学・社会",
+      "tags": [
+        "考える",
+        "話す",
+        "調べる"
+      ],
+      "workplace": "相談事務所・金融機関",
+      "tools": "家計資料・計算表",
+      "related": [
+        "corporate-sales",
+        "purchasing",
+        "accountant",
+        "actuary",
+        "hr"
+      ],
+      "image": {
+        "path": "assets/jobs/financial-planner.webp",
+        "status": "pending"
+      },
+      "review": {
+        "status": "draft",
+        "sources": [],
+        "researchLinks": [
+          "https://shigoto.mhlw.go.jp/User/",
+          "https://shigoto.mhlw.go.jp/User/Search/Field?mode=Web"
+        ]
+      },
+      "detail": {
+        "aliases": []
+      }
+    },
+    {
+      "id": "actuary",
+      "category": "business",
+      "name": "アクチュアリー",
+      "kana": "あくちゅありー",
+      "summary": "保険などの不確かな将来の費用を数理的に分析する。",
+      "tasks": [
+        "データ分析",
+        "数理計算",
+        "報告"
+      ],
+      "challenge": "仮定や推計の不確かさを扱う",
+      "subjects": "数学・情報",
+      "tags": [
+        "調べる",
+        "考える",
+        "正確に作業する"
+      ],
+      "workplace": "保険会社など",
+      "tools": "統計資料・計算機",
+      "related": [
+        "accountant",
+        "bookkeeper",
+        "corporate-sales",
+        "financial-planner",
+        "logistics-planner"
+      ],
+      "image": {
+        "path": "assets/jobs/actuary.webp",
+        "status": "pending"
+      },
+      "review": {
+        "status": "draft",
+        "sources": [],
+        "researchLinks": [
+          "https://shigoto.mhlw.go.jp/User/",
+          "https://shigoto.mhlw.go.jp/User/Search/Field?mode=Web"
+        ]
+      },
+      "detail": {
+        "aliases": []
+      }
+    },
+    {
+      "id": "purchasing",
+      "category": "business",
+      "name": "購買担当者",
+      "kana": "こうばいたんとうしゃ",
+      "summary": "会社が必要な材料やサービスを調達する。",
+      "tasks": [
+        "条件確認",
+        "見積比較",
+        "発注"
+      ],
+      "challenge": "品質・価格・納期の調整",
+      "subjects": "数学・社会",
+      "tags": [
+        "調べる",
+        "考える",
+        "話す"
+      ],
+      "workplace": "企業",
+      "tools": "見積書・調達管理システム",
+      "related": [
+        "corporate-sales",
+        "financial-planner",
+        "accountant",
+        "actuary",
+        "hr"
+      ],
+      "image": {
+        "path": "assets/jobs/purchasing.webp",
+        "status": "pending"
+      },
+      "review": {
+        "status": "draft",
+        "sources": [],
+        "researchLinks": [
+          "https://shigoto.mhlw.go.jp/User/",
+          "https://shigoto.mhlw.go.jp/User/Search/Field?mode=Web"
+        ]
+      },
+      "detail": {
+        "aliases": []
+      }
+    },
+    {
+      "id": "logistics-planner",
+      "category": "business",
+      "name": "物流企画担当者",
+      "kana": "ぶつりゅうきかくたんとうしゃ",
+      "summary": "荷物を効率よく安全に運ぶ仕組みを考える。",
+      "tasks": [
+        "輸送計画",
+        "費用分析",
+        "改善"
+      ],
+      "challenge": "納期と安全、環境負荷を調整する",
+      "subjects": "数学・社会",
+      "tags": [
+        "考える",
+        "調べる",
+        "守る"
+      ],
+      "workplace": "物流会社・企業",
+      "tools": "地図・物流データ",
+      "related": [
+        "accountant",
+        "actuary",
+        "bookkeeper",
+        "corporate-sales",
+        "financial-planner"
+      ],
+      "image": {
+        "path": "assets/jobs/logistics-planner.webp",
+        "status": "pending"
+      },
+      "review": {
+        "status": "draft",
+        "sources": [],
+        "researchLinks": [
+          "https://shigoto.mhlw.go.jp/User/",
+          "https://shigoto.mhlw.go.jp/User/Search/Field?mode=Web"
+        ]
+      },
+      "detail": {
+        "aliases": []
+      }
+    },
+    {
+      "id": "corporate-sales",
+      "category": "business",
+      "name": "法人営業担当者",
+      "kana": "ほうじんえいぎょうたんとうしゃ",
+      "summary": "企業の課題を聞き必要な商品やサービスを提案する。",
+      "tasks": [
+        "訪問や相談",
+        "提案",
+        "契約調整"
+      ],
+      "challenge": "相手の課題を正しく理解する",
+      "subjects": "国語・社会",
+      "tags": [
+        "話す",
+        "調べる",
+        "考える"
+      ],
+      "workplace": "企業",
+      "tools": "提案資料・顧客記録",
+      "related": [
+        "financial-planner",
+        "purchasing",
+        "accountant",
+        "actuary",
+        "hr"
+      ],
+      "image": {
+        "path": "assets/jobs/corporate-sales.webp",
+        "status": "pending"
+      },
+      "review": {
+        "status": "draft",
+        "sources": [],
+        "researchLinks": [
+          "https://shigoto.mhlw.go.jp/User/",
+          "https://shigoto.mhlw.go.jp/User/Search/Field?mode=Web"
+        ]
+      },
+      "detail": {
+        "aliases": []
+      }
+    },
+    {
+      "id": "office-clerk",
+      "category": "business",
+      "name": "一般事務員",
+      "kana": "いっぱんじむいん",
+      "summary": "書類や情報を整理し組織の業務を支える。",
+      "tasks": [
+        "書類作成",
+        "入力",
+        "連絡調整"
+      ],
+      "challenge": "期限と情報の取り扱いに注意する",
+      "subjects": "国語・情報",
+      "tags": [
+        "正確に作業する",
+        "話す",
+        "守る"
+      ],
+      "workplace": "企業・団体",
+      "tools": "PC・文書",
+      "related": [
+        "banker",
+        "bookkeeper",
+        "insurance-staff",
+        "accountant",
+        "actuary"
+      ],
+      "image": {
+        "path": "assets/jobs/office-clerk.webp",
+        "status": "pending"
+      },
+      "review": {
+        "status": "draft",
+        "sources": [],
+        "researchLinks": [
+          "https://shigoto.mhlw.go.jp/User/",
+          "https://shigoto.mhlw.go.jp/User/Search/Field?mode=Web"
+        ]
+      },
+      "detail": {
+        "aliases": []
+      }
+    },
+    {
+      "id": "barber",
+      "category": "service",
+      "name": "理容師",
+      "kana": "りようし",
+      "summary": "髪やひげを整えるなどの理容サービスを行う。",
+      "tasks": [
+        "相談",
+        "施術",
+        "衛生管理"
+      ],
+      "challenge": "衛生と利用者の希望に配慮する",
+      "subjects": "家庭科・美術",
+      "tags": [
+        "作る",
+        "話す",
+        "正確に作業する"
+      ],
+      "workplace": "理容店",
+      "tools": "はさみ・理容用具",
+      "related": [
+        "event-planner",
+        "funeral-staff",
+        "hairdresser",
+        "nail-technician",
+        "receptionist"
+      ],
+      "image": {
+        "path": "assets/jobs/barber.webp",
+        "status": "pending"
+      },
+      "review": {
+        "status": "draft",
+        "sources": [],
+        "researchLinks": [
+          "https://shigoto.mhlw.go.jp/User/",
+          "https://shigoto.mhlw.go.jp/User/Search/Field?mode=Web"
+        ]
+      },
+      "detail": {
+        "aliases": []
+      }
+    },
+    {
+      "id": "nail-technician",
+      "category": "service",
+      "name": "ネイリスト",
+      "kana": "ねいりすと",
+      "summary": "爪の手入れや装飾を行う。",
+      "tasks": [
+        "相談",
+        "手入れ",
+        "装飾"
+      ],
+      "challenge": "爪の状態と衛生に配慮する",
+      "subjects": "美術・家庭科",
+      "tags": [
+        "作る",
+        "表現する",
+        "正確に作業する"
+      ],
+      "workplace": "ネイルサロン",
+      "tools": "施術用具・材料",
+      "related": [
+        "barber",
+        "hairdresser",
+        "shoe-repair",
+        "cleaner",
+        "event-planner"
+      ],
+      "image": {
+        "path": "assets/jobs/nail-technician.webp",
+        "status": "pending"
+      },
+      "review": {
+        "status": "draft",
+        "sources": [],
+        "researchLinks": [
+          "https://shigoto.mhlw.go.jp/User/",
+          "https://shigoto.mhlw.go.jp/User/Search/Field?mode=Web"
+        ]
+      },
+      "detail": {
+        "aliases": []
+      }
+    },
+    {
+      "id": "laundry-worker",
+      "category": "service",
+      "name": "クリーニング作業員",
+      "kana": "くりーにんぐさぎょういん",
+      "summary": "衣類を素材に合う方法で洗浄し仕上げる。",
+      "tasks": [
+        "素材確認",
+        "洗浄",
+        "仕上げ"
+      ],
+      "challenge": "素材の傷みや汚れの違いに対応する",
+      "subjects": "理科・家庭科",
+      "tags": [
+        "守る",
+        "観察する",
+        "正確に作業する"
+      ],
+      "workplace": "クリーニング店・工場",
+      "tools": "洗浄設備・仕上げ用具",
+      "related": [
+        "cleaner",
+        "shoe-repair",
+        "barber",
+        "funeral-staff",
+        "nail-technician"
+      ],
+      "image": {
+        "path": "assets/jobs/laundry-worker.webp",
+        "status": "pending"
+      },
+      "review": {
+        "status": "draft",
+        "sources": [],
+        "researchLinks": [
+          "https://shigoto.mhlw.go.jp/User/",
+          "https://shigoto.mhlw.go.jp/User/Search/Field?mode=Web"
+        ]
+      },
+      "detail": {
+        "aliases": []
+      }
+    },
+    {
+      "id": "shoe-repair",
+      "category": "service",
+      "name": "靴修理職人",
+      "kana": "くつしゅうりしょくにん",
+      "summary": "靴を点検し傷んだ部分を修理する。",
+      "tasks": [
+        "状態確認",
+        "加工",
+        "仕上げ"
+      ],
+      "challenge": "靴の構造と素材に合わせる",
+      "subjects": "図工・技術",
+      "tags": [
+        "作る",
+        "観察する",
+        "正確に作業する"
+      ],
+      "workplace": "修理店",
+      "tools": "修理工具・材料",
+      "related": [
+        "barber",
+        "laundry-worker",
+        "nail-technician",
+        "cleaner",
+        "event-planner"
+      ],
+      "image": {
+        "path": "assets/jobs/shoe-repair.webp",
+        "status": "pending"
+      },
+      "review": {
+        "status": "draft",
+        "sources": [],
+        "researchLinks": [
+          "https://shigoto.mhlw.go.jp/User/",
+          "https://shigoto.mhlw.go.jp/User/Search/Field?mode=Web"
+        ]
+      },
+      "detail": {
+        "aliases": []
+      }
+    },
+    {
+      "id": "event-planner",
+      "category": "service",
+      "name": "イベント企画担当者",
+      "kana": "いべんときかくたんとうしゃ",
+      "summary": "人が集まる催しの内容や運営を考える。",
+      "tasks": [
+        "企画",
+        "会場調整",
+        "進行確認"
+      ],
+      "challenge": "予算・参加者・安全を調整する",
+      "subjects": "国語・社会",
+      "tags": [
+        "考える",
+        "話す",
+        "作る"
+      ],
+      "workplace": "イベント会社",
+      "tools": "企画書・進行表",
+      "related": [
+        "barber",
+        "hairdresser",
+        "hotel",
+        "repair",
+        "customer-support"
+      ],
+      "image": {
+        "path": "assets/jobs/event-planner.webp",
+        "status": "pending"
+      },
+      "review": {
+        "status": "draft",
+        "sources": [],
+        "researchLinks": [
+          "https://shigoto.mhlw.go.jp/User/",
+          "https://shigoto.mhlw.go.jp/User/Search/Field?mode=Web"
+        ]
+      },
+      "detail": {
+        "aliases": []
+      }
+    },
+    {
+      "id": "funeral-staff",
+      "category": "service",
+      "name": "葬祭スタッフ",
+      "kana": "そうさいすたっふ",
+      "summary": "葬儀の準備や遺族の希望に沿った進行を支える。",
+      "tasks": [
+        "相談",
+        "会場準備",
+        "進行支援"
+      ],
+      "challenge": "遺族の気持ちや文化の違いに配慮する",
+      "subjects": "国語・社会",
+      "tags": [
+        "人を助ける",
+        "話す",
+        "正確に作業する"
+      ],
+      "workplace": "葬祭施設など",
+      "tools": "進行資料・会場設備",
+      "related": [
+        "receptionist",
+        "retail",
+        "barber",
+        "customer-support",
+        "hotel"
+      ],
+      "image": {
+        "path": "assets/jobs/funeral-staff.webp",
+        "status": "pending"
+      },
+      "review": {
+        "status": "draft",
+        "sources": [],
+        "researchLinks": [
+          "https://shigoto.mhlw.go.jp/User/",
+          "https://shigoto.mhlw.go.jp/User/Search/Field?mode=Web"
+        ]
+      },
+      "detail": {
+        "aliases": []
+      }
+    },
+    {
+      "id": "receptionist",
+      "category": "service",
+      "name": "受付係",
+      "kana": "うけつけがかり",
+      "summary": "施設や会社で訪れた人を案内する。",
+      "tasks": [
+        "来訪確認",
+        "案内",
+        "連絡"
+      ],
+      "challenge": "相手の状況と情報管理に配慮する",
+      "subjects": "国語・外国語",
+      "tags": [
+        "話す",
+        "人を助ける",
+        "正確に作業する"
+      ],
+      "workplace": "企業・公共施設",
+      "tools": "受付端末・案内資料",
+      "related": [
+        "funeral-staff",
+        "retail",
+        "barber",
+        "customer-support",
+        "hotel"
+      ],
+      "image": {
+        "path": "assets/jobs/receptionist.webp",
+        "status": "pending"
+      },
+      "review": {
+        "status": "draft",
+        "sources": [],
+        "researchLinks": [
+          "https://shigoto.mhlw.go.jp/User/",
+          "https://shigoto.mhlw.go.jp/User/Search/Field?mode=Web"
+        ]
+      },
+      "detail": {
+        "aliases": []
+      }
+    },
+    {
+      "id": "swim-instructor",
+      "category": "sports",
+      "name": "水泳指導者",
+      "kana": "すいえいしどうしゃ",
+      "summary": "泳ぎ方や水中での安全を教える。",
+      "tasks": [
+        "練習計画",
+        "指導",
+        "安全確認"
+      ],
+      "challenge": "泳力や体調に合わせて指導する",
+      "subjects": "体育・保健",
+      "tags": [
+        "体を動かす",
+        "話す",
+        "守る"
+      ],
+      "workplace": "プール",
+      "tools": "指導用具・救助用具",
+      "related": [
+        "coach",
+        "dance-instructor",
+        "fitness-instructor",
+        "groundskeeper",
+        "outdoor-guide"
+      ],
+      "image": {
+        "path": "assets/jobs/swim-instructor.webp",
+        "status": "pending"
+      },
+      "review": {
+        "status": "draft",
+        "sources": [],
+        "researchLinks": [
+          "https://shigoto.mhlw.go.jp/User/",
+          "https://shigoto.mhlw.go.jp/User/Search/Field?mode=Web"
+        ]
+      },
+      "detail": {
+        "aliases": []
+      }
+    },
+    {
+      "id": "fitness-instructor",
+      "category": "sports",
+      "name": "フィットネスインストラクター",
+      "kana": "ふぃっとねすいんすとらくたー",
+      "summary": "運動教室などで体を動かす活動を指導する。",
+      "tasks": [
+        "プログラム準備",
+        "指導",
+        "状態確認"
+      ],
+      "challenge": "無理のない運動と安全な環境",
+      "subjects": "体育・保健",
+      "tags": [
+        "体を動かす",
+        "話す",
+        "人を助ける"
+      ],
+      "workplace": "運動施設",
+      "tools": "運動用具・指導資料",
+      "related": [
+        "coach",
+        "dance-instructor",
+        "swim-instructor",
+        "trainer",
+        "athlete"
+      ],
+      "image": {
+        "path": "assets/jobs/fitness-instructor.webp",
+        "status": "pending"
+      },
+      "review": {
+        "status": "draft",
+        "sources": [],
+        "researchLinks": [
+          "https://shigoto.mhlw.go.jp/User/",
+          "https://shigoto.mhlw.go.jp/User/Search/Field?mode=Web"
+        ]
+      },
+      "detail": {
+        "aliases": []
+      }
+    },
+    {
+      "id": "dance-instructor",
+      "category": "sports",
+      "name": "ダンス指導者",
+      "kana": "だんすしどうしゃ",
+      "summary": "音楽に合わせた動きや表現を教える。",
+      "tasks": [
+        "振付準備",
+        "指導",
+        "練習確認"
+      ],
+      "challenge": "参加者の経験や体調に配慮する",
+      "subjects": "体育・音楽",
+      "tags": [
+        "体を動かす",
+        "表現する",
+        "話す"
+      ],
+      "workplace": "教室・施設",
+      "tools": "音響機器・映像",
+      "related": [
+        "athlete",
+        "coach",
+        "fitness-instructor",
+        "sports-journalist",
+        "swim-instructor"
+      ],
+      "image": {
+        "path": "assets/jobs/dance-instructor.webp",
+        "status": "pending"
+      },
+      "review": {
+        "status": "draft",
+        "sources": [],
+        "researchLinks": [
+          "https://shigoto.mhlw.go.jp/User/",
+          "https://shigoto.mhlw.go.jp/User/Search/Field?mode=Web"
+        ]
+      },
+      "detail": {
+        "aliases": []
+      }
+    },
+    {
+      "id": "groundskeeper",
+      "category": "sports",
+      "name": "競技場グラウンド整備員",
+      "kana": "きょうぎじょうぐらうんどせいびいん",
+      "summary": "競技場の芝や地面を整え安全な利用を支える。",
+      "tasks": [
+        "状態確認",
+        "整備",
+        "設備管理"
+      ],
+      "challenge": "天候や競技条件に合わせる",
+      "subjects": "理科・体育",
+      "tags": [
+        "自然",
+        "守る",
+        "体を動かす"
+      ],
+      "workplace": "競技場",
+      "tools": "整備機械・測定器",
+      "related": [
+        "outdoor-guide",
+        "swim-instructor",
+        "athlete",
+        "coach",
+        "dance-instructor"
+      ],
+      "image": {
+        "path": "assets/jobs/groundskeeper.webp",
+        "status": "pending"
+      },
+      "review": {
+        "status": "draft",
+        "sources": [],
+        "researchLinks": [
+          "https://shigoto.mhlw.go.jp/User/",
+          "https://shigoto.mhlw.go.jp/User/Search/Field?mode=Web"
+        ]
+      },
+      "detail": {
+        "aliases": []
+      }
+    },
+    {
+      "id": "sports-analyst",
+      "category": "sports",
+      "name": "スポーツデータ分析担当者",
+      "kana": "すぽーつでーたぶんせきたんとうしゃ",
+      "summary": "試合や練習のデータから競技の特徴を調べる。",
+      "tasks": [
+        "データ収集",
+        "分析",
+        "報告"
+      ],
+      "challenge": "数値の背景や分析の限界を考える",
+      "subjects": "数学・体育",
+      "tags": [
+        "調べる",
+        "考える",
+        "観察する"
+      ],
+      "workplace": "チーム・関連企業",
+      "tools": "試合映像・分析ソフト",
+      "related": [
+        "sports-scientist",
+        "equipment-maker",
+        "athlete",
+        "referee",
+        "sports-event"
+      ],
+      "image": {
+        "path": "assets/jobs/sports-analyst.webp",
+        "status": "pending"
+      },
+      "review": {
+        "status": "draft",
+        "sources": [],
+        "researchLinks": [
+          "https://shigoto.mhlw.go.jp/User/",
+          "https://shigoto.mhlw.go.jp/User/Search/Field?mode=Web"
+        ]
+      },
+      "detail": {
+        "aliases": []
+      }
+    },
+    {
+      "id": "sports-journalist",
+      "category": "sports",
+      "name": "スポーツ記者",
+      "kana": "すぽーつきしゃ",
+      "summary": "競技の出来事や選手の活動を取材して伝える。",
+      "tasks": [
+        "取材",
+        "事実確認",
+        "記事作成"
+      ],
+      "challenge": "正確さと取材対象への配慮",
+      "subjects": "国語・体育",
+      "tags": [
+        "調べる",
+        "話す",
+        "表現する"
+      ],
+      "workplace": "報道機関",
+      "tools": "取材ノート・録音機",
+      "related": [
+        "dance-instructor",
+        "athlete",
+        "coach",
+        "equipment-maker",
+        "fitness-instructor"
+      ],
+      "image": {
+        "path": "assets/jobs/sports-journalist.webp",
+        "status": "pending"
+      },
+      "review": {
+        "status": "draft",
+        "sources": [],
+        "researchLinks": [
+          "https://shigoto.mhlw.go.jp/User/",
+          "https://shigoto.mhlw.go.jp/User/Search/Field?mode=Web"
+        ]
+      },
+      "detail": {
+        "aliases": []
+      }
+    },
+    {
+      "id": "outdoor-guide",
+      "category": "sports",
+      "name": "アウトドア活動指導者",
+      "kana": "あうとどあかつどうしどうしゃ",
+      "summary": "野外活動の学びと安全を支える。",
+      "tasks": [
+        "活動計画",
+        "案内",
+        "安全確認"
+      ],
+      "challenge": "天候や参加者の経験に応じて判断する",
+      "subjects": "体育・理科",
+      "tags": [
+        "自然",
+        "守る",
+        "話す"
+      ],
+      "workplace": "野外活動施設など",
+      "tools": "地図・活動用具",
+      "related": [
+        "groundskeeper",
+        "sports-event",
+        "swim-instructor",
+        "coach",
+        "dance-instructor"
+      ],
+      "image": {
+        "path": "assets/jobs/outdoor-guide.webp",
+        "status": "pending"
+      },
+      "review": {
+        "status": "draft",
+        "sources": [],
+        "researchLinks": [
+          "https://shigoto.mhlw.go.jp/User/",
+          "https://shigoto.mhlw.go.jp/User/Search/Field?mode=Web"
+        ]
+      },
+      "detail": {
+        "aliases": []
+      }
+    },
+    {
+      "id": "airport-ground",
+      "category": "international",
+      "name": "空港グランドスタッフ",
+      "kana": "くうこうぐらんどすたっふ",
+      "summary": "空港で搭乗手続や旅客案内を支える。",
+      "tasks": [
+        "受付",
+        "案内",
+        "搭乗対応"
+      ],
+      "challenge": "運航の変更や多様な乗客への対応",
+      "subjects": "外国語・国語",
+      "tags": [
+        "話す",
+        "人を助ける",
+        "正確に作業する"
+      ],
+      "workplace": "空港",
+      "tools": "予約端末・案内資料",
+      "related": [
+        "ryokan-staff",
+        "cabin-crew",
+        "international-aid",
+        "international-logistics",
+        "interpreter"
+      ],
+      "image": {
+        "path": "assets/jobs/airport-ground.webp",
+        "status": "pending"
+      },
+      "review": {
+        "status": "draft",
+        "sources": [],
+        "researchLinks": [
+          "https://shigoto.mhlw.go.jp/User/",
+          "https://shigoto.mhlw.go.jp/User/Search/Field?mode=Web"
+        ]
+      },
+      "detail": {
+        "aliases": []
+      }
+    },
+    {
+      "id": "air-ramp",
+      "category": "international",
+      "name": "航空機地上支援作業員",
+      "kana": "こうくうきちじょうしえんさぎょういん",
+      "summary": "空港で航空機の地上での運航準備を支える。",
+      "tasks": [
+        "貨物取扱い",
+        "地上支援",
+        "安全確認"
+      ],
+      "challenge": "航空機周辺の安全と作業時間",
+      "subjects": "技術・社会",
+      "tags": [
+        "守る",
+        "体を動かす",
+        "正確に作業する"
+      ],
+      "workplace": "空港",
+      "tools": "地上支援機器・保護具",
+      "related": [
+        "airport-ground",
+        "cabin-crew",
+        "international-logistics",
+        "ryokan-staff",
+        "trade"
+      ],
+      "image": {
+        "path": "assets/jobs/air-ramp.webp",
+        "status": "pending"
+      },
+      "review": {
+        "status": "draft",
+        "sources": [],
+        "researchLinks": [
+          "https://shigoto.mhlw.go.jp/User/",
+          "https://shigoto.mhlw.go.jp/User/Search/Field?mode=Web"
+        ]
+      },
+      "detail": {
+        "aliases": []
+      }
+    },
+    {
+      "id": "travel-conductor",
+      "category": "international",
+      "name": "旅行添乗員",
+      "kana": "りょこうてんじょういん",
+      "summary": "旅行中の行程や参加者の活動を支える。",
+      "tasks": [
+        "日程確認",
+        "案内",
+        "変更時の調整"
+      ],
+      "challenge": "予定変更と参加者の安全に対応する",
+      "subjects": "地理・外国語",
+      "tags": [
+        "話す",
+        "考える",
+        "守る"
+      ],
+      "workplace": "旅行先",
+      "tools": "行程表・通信機器",
+      "related": [
+        "cabin-crew",
+        "japanese-language-teacher",
+        "tourism-promotion",
+        "travel-planner",
+        "air-ramp"
+      ],
+      "image": {
+        "path": "assets/jobs/travel-conductor.webp",
+        "status": "pending"
+      },
+      "review": {
+        "status": "draft",
+        "sources": [],
+        "researchLinks": [
+          "https://shigoto.mhlw.go.jp/User/",
+          "https://shigoto.mhlw.go.jp/User/Search/Field?mode=Web"
+        ]
+      },
+      "detail": {
+        "aliases": []
+      }
+    },
+    {
+      "id": "ryokan-staff",
+      "category": "international",
+      "name": "旅館接客スタッフ",
+      "kana": "りょかんせっきゃくすたっふ",
+      "summary": "旅館で宿泊客の滞在を支える。",
+      "tasks": [
+        "案内",
+        "客室準備",
+        "接客"
+      ],
+      "challenge": "文化や希望の違いに配慮する",
+      "subjects": "国語・外国語",
+      "tags": [
+        "話す",
+        "人を助ける",
+        "正確に作業する"
+      ],
+      "workplace": "旅館",
+      "tools": "案内資料・客室用品",
+      "related": [
+        "airport-ground",
+        "cabin-crew",
+        "international-aid",
+        "international-logistics",
+        "interpreter"
+      ],
+      "image": {
+        "path": "assets/jobs/ryokan-staff.webp",
+        "status": "pending"
+      },
+      "review": {
+        "status": "draft",
+        "sources": [],
+        "researchLinks": [
+          "https://shigoto.mhlw.go.jp/User/",
+          "https://shigoto.mhlw.go.jp/User/Search/Field?mode=Web"
+        ]
+      },
+      "detail": {
+        "aliases": []
+      }
+    },
+    {
+      "id": "tourism-promotion",
+      "category": "international",
+      "name": "観光振興担当者",
+      "kana": "かんこうしんこうたんとうしゃ",
+      "summary": "地域の魅力と観光の仕組みを考える。",
+      "tasks": [
+        "地域調査",
+        "情報発信",
+        "事業調整"
+      ],
+      "challenge": "住民の生活と観光客の需要を考える",
+      "subjects": "社会・外国語",
+      "tags": [
+        "話す",
+        "考える",
+        "調べる"
+      ],
+      "workplace": "自治体・観光団体",
+      "tools": "観光資料・統計",
+      "related": [
+        "travel-planner",
+        "international-aid",
+        "international-logistics",
+        "interpreter",
+        "japanese-language-teacher"
+      ],
+      "image": {
+        "path": "assets/jobs/tourism-promotion.webp",
+        "status": "pending"
+      },
+      "review": {
+        "status": "draft",
+        "sources": [],
+        "researchLinks": [
+          "https://shigoto.mhlw.go.jp/User/",
+          "https://shigoto.mhlw.go.jp/User/Search/Field?mode=Web"
+        ]
+      },
+      "detail": {
+        "aliases": []
+      }
+    },
+    {
+      "id": "international-logistics",
+      "category": "international",
+      "name": "国際物流手配担当者",
+      "kana": "こくさいぶつりゅうてはいたんとうしゃ",
+      "summary": "国境を越える荷物の輸送を調整する。",
+      "tasks": [
+        "輸送手配",
+        "書類確認",
+        "関係者連絡"
+      ],
+      "challenge": "輸送条件や各国の手続を確認する",
+      "subjects": "外国語・地理",
+      "tags": [
+        "話す",
+        "正確に作業する",
+        "調べる"
+      ],
+      "workplace": "物流会社",
+      "tools": "輸送書類・管理システム",
+      "related": [
+        "trade",
+        "airport-ground",
+        "international-aid",
+        "interpreter",
+        "ryokan-staff"
+      ],
+      "image": {
+        "path": "assets/jobs/international-logistics.webp",
+        "status": "pending"
+      },
+      "review": {
+        "status": "draft",
+        "sources": [],
+        "researchLinks": [
+          "https://shigoto.mhlw.go.jp/User/",
+          "https://shigoto.mhlw.go.jp/User/Search/Field?mode=Web"
+        ]
+      },
+      "detail": {
+        "aliases": []
+      }
+    },
+    {
+      "id": "japanese-language-teacher",
+      "category": "international",
+      "name": "日本語教師",
+      "kana": "にほんごきょうし",
+      "summary": "日本語を学ぶ人の言葉の習得を支える。",
+      "tasks": [
+        "授業準備",
+        "指導",
+        "理解度確認"
+      ],
+      "challenge": "学習目的や言語背景の違いに対応する",
+      "subjects": "国語・外国語",
+      "tags": [
+        "話す",
+        "人を助ける",
+        "考える"
+      ],
+      "workplace": "日本語教育機関など",
+      "tools": "教材・学習記録",
+      "related": [
+        "airport-ground",
+        "cabin-crew",
+        "international-aid",
+        "interpreter",
+        "ryokan-staff"
+      ],
+      "image": {
+        "path": "assets/jobs/japanese-language-teacher.webp",
+        "status": "pending"
+      },
+      "review": {
+        "status": "draft",
+        "sources": [],
+        "researchLinks": [
+          "https://shigoto.mhlw.go.jp/User/",
+          "https://shigoto.mhlw.go.jp/User/Search/Field?mode=Web"
+        ]
+      },
+      "detail": {
+        "aliases": []
+      }
+    },
+    {
+      "id": "satellite-operator",
+      "category": "future",
+      "name": "衛星運用技術者",
+      "kana": "えいせいうんようぎじゅつしゃ",
+      "summary": "人工衛星の状態を確認し運用を支える。",
+      "tasks": [
+        "通信確認",
+        "運用計画",
+        "データ監視"
+      ],
+      "challenge": "限られた通信機会と機器の状態を考える",
+      "subjects": "理科・数学",
+      "tags": [
+        "守る",
+        "考える",
+        "正確に作業する"
+      ],
+      "workplace": "衛星運用施設",
+      "tools": "運用端末・通信設備",
+      "related": [
+        "drone-operator",
+        "energy-manager",
+        "ev-development",
+        "solar-installer",
+        "space-engineer"
+      ],
+      "image": {
+        "path": "assets/jobs/satellite-operator.webp",
+        "status": "pending"
+      },
+      "review": {
+        "status": "draft",
+        "sources": [],
+        "researchLinks": [
+          "https://shigoto.mhlw.go.jp/User/",
+          "https://shigoto.mhlw.go.jp/User/Search/Field?mode=Web"
+        ]
+      },
+      "detail": {
+        "aliases": []
+      }
+    },
+    {
+      "id": "solar-installer",
+      "category": "future",
+      "name": "太陽光発電設備施工担当者",
+      "kana": "たいようこうはつでんせつびせこうたんとうしゃ",
+      "summary": "太陽光発電設備の設置や点検に携わる。",
+      "tasks": [
+        "現地確認",
+        "施工",
+        "動作点検"
+      ],
+      "challenge": "電気設備や高所の安全",
+      "subjects": "理科・技術",
+      "tags": [
+        "作る",
+        "守る",
+        "正確に作業する"
+      ],
+      "workplace": "住宅・事業施設",
+      "tools": "施工工具・測定器",
+      "related": [
+        "battery-engineer",
+        "bioprocess-engineer",
+        "drone-operator",
+        "ev-development",
+        "renewable"
+      ],
+      "image": {
+        "path": "assets/jobs/solar-installer.webp",
+        "status": "pending"
+      },
+      "review": {
+        "status": "draft",
+        "sources": [],
+        "researchLinks": [
+          "https://shigoto.mhlw.go.jp/User/",
+          "https://shigoto.mhlw.go.jp/User/Search/Field?mode=Web"
+        ]
+      },
+      "detail": {
+        "aliases": []
+      }
+    },
+    {
+      "id": "wind-maintenance",
+      "category": "future",
+      "name": "風力発電設備保守担当者",
+      "kana": "ふうりょくはつでんせつびほしゅたんとうしゃ",
+      "summary": "風力発電機の点検と保守を行う。",
+      "tasks": [
+        "状態監視",
+        "点検",
+        "整備"
+      ],
+      "challenge": "高所や気象条件に対応する",
+      "subjects": "理科・技術",
+      "tags": [
+        "守る",
+        "観察する",
+        "正確に作業する"
+      ],
+      "workplace": "風力発電施設",
+      "tools": "点検工具・保護具",
+      "related": [
+        "drone-operator",
+        "satellite-operator",
+        "solar-installer",
+        "accessibility",
+        "battery-engineer"
+      ],
+      "image": {
+        "path": "assets/jobs/wind-maintenance.webp",
+        "status": "pending"
+      },
+      "review": {
+        "status": "draft",
+        "sources": [],
+        "researchLinks": [
+          "https://shigoto.mhlw.go.jp/User/",
+          "https://shigoto.mhlw.go.jp/User/Search/Field?mode=Web"
+        ]
+      },
+      "detail": {
+        "aliases": []
+      }
+    },
+    {
+      "id": "energy-manager",
+      "category": "future",
+      "name": "エネルギー管理担当者",
+      "kana": "えねるぎーかんりたんとうしゃ",
+      "summary": "施設のエネルギー使用を調べ効率化を考える。",
+      "tasks": [
+        "使用量測定",
+        "分析",
+        "改善計画"
+      ],
+      "challenge": "稼働条件と省エネ効果を比較する",
+      "subjects": "数学・理科",
+      "tags": [
+        "調べる",
+        "考える",
+        "守る"
+      ],
+      "workplace": "工場・建物",
+      "tools": "エネルギー計測資料",
+      "related": [
+        "ai-engineer",
+        "battery-engineer",
+        "ev-development",
+        "robotics",
+        "satellite-operator"
+      ],
+      "image": {
+        "path": "assets/jobs/energy-manager.webp",
+        "status": "pending"
+      },
+      "review": {
+        "status": "draft",
+        "sources": [],
+        "researchLinks": [
+          "https://shigoto.mhlw.go.jp/User/",
+          "https://shigoto.mhlw.go.jp/User/Search/Field?mode=Web"
+        ]
+      },
+      "detail": {
+        "aliases": []
+      }
+    },
+    {
+      "id": "bioprocess-engineer",
+      "category": "future",
+      "name": "バイオ製造技術者",
+      "kana": "ばいおせいぞうぎじゅつしゃ",
+      "summary": "生物の働きを活用する製造工程を開発・管理する。",
+      "tasks": [
+        "培養条件検討",
+        "工程確認",
+        "品質管理"
+      ],
+      "challenge": "衛生と工程の再現性を保つ",
+      "subjects": "理科・数学",
+      "tags": [
+        "作る",
+        "調べる",
+        "正確に作業する"
+      ],
+      "workplace": "研究施設・製造工場",
+      "tools": "培養設備・測定機器",
+      "related": [
+        "ai-engineer",
+        "battery-engineer",
+        "robotics",
+        "solar-installer",
+        "space-engineer"
+      ],
+      "image": {
+        "path": "assets/jobs/bioprocess-engineer.webp",
+        "status": "pending"
+      },
+      "review": {
+        "status": "draft",
+        "sources": [],
+        "researchLinks": [
+          "https://shigoto.mhlw.go.jp/User/",
+          "https://shigoto.mhlw.go.jp/User/Search/Field?mode=Web"
+        ]
+      },
+      "detail": {
+        "aliases": []
+      }
+    },
+    {
+      "id": "ev-development",
+      "category": "future",
+      "name": "電気自動車開発技術者",
+      "kana": "でんきじどうしゃかいはつぎじゅつしゃ",
+      "summary": "電気で走る車の機能や性能を開発する。",
+      "tasks": [
+        "設計",
+        "試験",
+        "性能改善"
+      ],
+      "challenge": "安全性・性能・使いやすさを調整する",
+      "subjects": "理科・数学",
+      "tags": [
+        "作る",
+        "考える",
+        "守る"
+      ],
+      "workplace": "自動車メーカー",
+      "tools": "設計ソフト・試験装置",
+      "related": [
+        "ai-engineer",
+        "battery-engineer",
+        "circular-design",
+        "energy-manager",
+        "renewable"
+      ],
+      "image": {
+        "path": "assets/jobs/ev-development.webp",
+        "status": "pending"
+      },
+      "review": {
+        "status": "draft",
+        "sources": [],
+        "researchLinks": [
+          "https://shigoto.mhlw.go.jp/User/",
+          "https://shigoto.mhlw.go.jp/User/Search/Field?mode=Web"
+        ]
+      },
+      "detail": {
+        "aliases": []
+      }
+    },
+    {
+      "id": "circular-design",
+      "category": "future",
+      "name": "循環型製品設計担当者",
+      "kana": "じゅんかんがたせいひんせっけいたんとうしゃ",
+      "summary": "修理や再利用を考慮した製品を設計する。",
+      "tasks": [
+        "素材調査",
+        "設計",
+        "再利用性の確認"
+      ],
+      "challenge": "製品の寿命や安全性と費用の両立",
+      "subjects": "理科・美術",
+      "tags": [
+        "自然",
+        "作る",
+        "考える"
+      ],
+      "workplace": "メーカー・設計会社",
+      "tools": "素材資料・試作品",
+      "related": [
+        "ai-engineer",
+        "ev-development",
+        "renewable",
+        "robotics",
+        "space-engineer"
+      ],
+      "image": {
+        "path": "assets/jobs/circular-design.webp",
+        "status": "pending"
+      },
+      "review": {
+        "status": "draft",
+        "sources": [],
+        "researchLinks": [
+          "https://shigoto.mhlw.go.jp/User/",
+          "https://shigoto.mhlw.go.jp/User/Search/Field?mode=Web"
         ]
       },
       "detail": {
