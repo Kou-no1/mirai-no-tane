@@ -4,12 +4,12 @@ export const futureProfile=id=>FUTURE_PROFILES.find(p=>p.job===id);
 export const futureScenario=id=>FUTURE_IMAGINED.find(p=>p.id===id);
 export function seriesEntries(id){return id==="imagine"?FUTURE_IMAGINED:FUTURE_PROFILES.filter(p=>p.groups.includes(id));}
 const norm=s=>String(s??"").normalize("NFKC").toLowerCase().replace(/[\u30a1-\u30f6]/g,c=>String.fromCharCode(c.charCodeAt(0)-0x60));
-export function filterSeries(id,query,getJob){
+export function filterSeries(id,query,getJob,skillId=""){
  const words=norm(query).trim().split(/\s+/).filter(Boolean);
  return seriesEntries(id).filter(p=>{
   const job=p.kind==="imagined"?null:getJob(p.job);
-  const content=[p.name,job?.name,job?.kana,job?.summary,p.easy,p.ai,p.human,p.scenario,p.work,...p.skills.map(k=>FUTURE_SKILLS.find(s=>s.id===k)?.name)].map(norm).join(" ");
-  return words.every(w=>content.includes(w));
+  const content=[p.name,job?.name,job?.kana,job?.summary,p.easy,p.ai,p.human,p.risk,p.question,p.scenario,p.work,...p.skills.map(k=>FUTURE_SKILLS.find(s=>s.id===k)?.name)].map(norm).join(" ");
+  return (!skillId||p.skills.includes(skillId))&&words.every(w=>content.includes(w));
  });
 }
 export function createFutureUI({main,esc,page,getJob,getStage,art,title,missing}){
@@ -38,16 +38,23 @@ export function createFutureUI({main,esc,page,getJob,getStage,art,title,missing}
   const s=FUTURE_SERIES.find(x=>x.id===id);if(!s)return missing();
   const imagined=id==="imagine";
   main.innerHTML=back()+page(esc(name(s)),esc(s.lead))+visualMarkup("future-series-"+s.id,{className:"future-series-banner",eager:true})+
-  '<section class="future-notice">'+(imagined?"ここは2040年を想像した教材です。実在する職業や、将来の求人・資格を保証するものではありません。":"ここで紹介するのは既存の職業と、その仕事の変化を考える教材例です。特集の所属は重複し、職業の優劣やAIへの耐性を示しません。")+'</section><label for="future-search">仕事・興味・必要な力から探す</label><input id="future-search" type="search" class="search" placeholder="例：医療、情報、対話"><p id="future-count" aria-live="polite"></p><div class="future-profile-grid" id="future-results"></div>';
-  const input=main.querySelector("#future-search"),draw=()=>{
-   const rows=filterSeries(id,input.value,getJob);
-   main.querySelector("#future-count").textContent=rows.length+"件";
-   main.querySelector("#future-results").innerHTML=rows.map(p=>{
+  '<section class="future-notice">'+(imagined?"ここは2040年を想像した教材です。実在する職業や、将来の求人・資格を保証するものではありません。":"ここで紹介するのは既存の職業と、その仕事の変化を考える教材例です。特集の所属は重複し、職業の優劣やAIへの耐性を示しません。")+'</section><label for="future-search">仕事・興味・必要な力から探す</label><input id="future-search" type="search" class="search" placeholder="例：医療、情報、対話"><div id="future-skill-filter" class="future-skill-links" role="group" aria-label="必要な力で絞り込む"><button type="button" class="future-chip selected" aria-pressed="true" data-future-skill="">すべての力</button>'+FUTURE_SKILLS.map(s=>'<button type="button" class="future-chip" aria-pressed="false" data-future-skill="'+s.id+'">'+esc(s.name)+'</button>').join("")+'</div><p id="future-count" aria-live="polite"></p><div class="future-profile-grid" id="future-results"></div><button type="button" id="future-more" hidden>もっと見る</button>';
+  const input=main.querySelector("#future-search"),filters=main.querySelector("#future-skill-filter"),more=main.querySelector("#future-more");
+  let skillId="",limit=24;
+  const draw=()=>{
+   const rows=filterSeries(id,input.value,getJob,skillId),shown=rows.slice(0,limit);
+   more.hidden=rows.length<=limit;
+   more.textContent="もっと見る（残り "+Math.max(0,rows.length-limit)+"件）";
+   main.querySelector("#future-count").textContent=rows.length+"件"+(rows.length>limit?"（"+shown.length+"件を表示）":"");
+   main.querySelector("#future-results").innerHTML=shown.map(p=>{
     if(imagined)return '<a class="card future-profile" href="#future-imagined/'+p.id+'"><span class="future-status">2040年の仮想の役割</span><h3>'+esc(young()?p.easy:p.name)+'</h3><p>'+esc(p.scenario)+'</p><span class="future-card-foot">未来を想像する →</span></a>';
     const j=getJob(p.job);if(!j)return "";
     return '<a class="card future-profile" href="#future-job/'+j.id+'">'+(j.image.status==="approved"?'<div class="future-profile-art">'+art(j)+'</div>':"")+'<span class="future-status">現在ある仕事・考察例</span><h3>'+title(j)+'</h3><p>'+esc(p.easy)+'</p><span class="future-card-foot">AI時代の仕事を考える →</span></a>';
    }).join("")||"<p>別の言葉で探してみよう。</p>";
-  };input.addEventListener("input",draw);draw();
+  };
+  input.addEventListener("input",()=>{limit=24;draw();});
+  filters.addEventListener("click",e=>{const b=e.target.closest("button[data-future-skill]");if(!b)return;skillId=b.dataset.futureSkill;limit=24;filters.querySelectorAll("button").forEach(x=>{const active=x===b;x.setAttribute("aria-pressed",String(active));x.classList.toggle("selected",active);});draw();});
+  more.addEventListener("click",()=>{limit+=24;draw();});draw();
  }
  function profile(id){
   const p=futureProfile(id),j=getJob(id);if(!p||!j)return missing();
