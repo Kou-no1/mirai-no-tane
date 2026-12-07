@@ -14,7 +14,7 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
-      - run: node --check app.mjs && node --check core.mjs && node --check compass-v3.mjs && node --check compass-bank.mjs && node --check learning-map.mjs && node --check sw.js
+      - run: node --check app.mjs && node --check core.mjs && node --check compass-v3.mjs && node --check compass-bank.mjs && node --check learning-map.mjs && node --check adventure-data.mjs && node --check adventure.mjs && node --check town-art.mjs && node --check sw.js
       - run: node --check tools/audit-images.mjs
       - run: node tools/audit-images.mjs
       - run: node --test tests/*.test.mjs
