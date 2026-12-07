@@ -58,8 +58,8 @@ export const LIFE_SOURCES=[
   {
     "id": "childcare",
     "title": "厚生労働省：児童福祉法",
-    "url": "https://www.mhlw.go.jp/web/t_doc?dataId=82060000&dataTy=",
-    "scope": "保育士の資格要件（第18条の6）",
+    "url": "https://www.mhlw.go.jp/web/t_doc?dataId=82060000",
+    "scope": "保育士の資格・登録（第18条の6・第18条の18等）",
     "checked": "2026-12-07"
   },
   {
@@ -159,6 +159,146 @@ export const LIFE_SOURCES=[
     "url": "https://www.check-roudou.mhlw.go.jp/lp/hotline/",
     "scope": "無料・匿名の労働条件相談",
     "checked": "2026-12-07"
+  },
+  {
+    "id": "radiology-law",
+    "title": "厚生労働省：診療放射線技師法",
+    "url": "https://www.mhlw.go.jp/web/t_doc?dataId=80012000",
+    "scope": "免許・国家試験・受験資格",
+    "checked": "2026-12-07"
+  },
+  {
+    "id": "clinical-law",
+    "title": "厚生労働省：臨床工学技士法",
+    "url": "https://www.mhlw.go.jp/web/t_doc?dataId=80029000&dataType=0&pageNo=1",
+    "scope": "免許・業務・受験資格",
+    "checked": "2026-12-07"
+  },
+  {
+    "id": "speech-law",
+    "title": "厚生労働省：言語聴覚士法",
+    "url": "https://www.mhlw.go.jp/web/t_doc?dataId=80998053&dataType=0&pageNo=1",
+    "scope": "免許・国家試験・受験資格・業務",
+    "checked": "2026-12-07"
+  },
+  {
+    "id": "dental-hygiene-law",
+    "title": "厚生労働省：歯科衛生士法",
+    "url": "https://www.mhlw.go.jp/web/t_doc?dataId=80067000&dataType=0&pageNo=1",
+    "scope": "免許・受験資格",
+    "checked": "2026-12-07"
+  },
+  {
+    "id": "dental-tech-law",
+    "title": "厚生労働省：歯科技工士法",
+    "url": "https://www.mhlw.go.jp/web/t_doc?dataId=80073000",
+    "scope": "免許・受験資格",
+    "checked": "2026-12-07"
+  },
+  {
+    "id": "orthoptist-law",
+    "title": "厚生労働省：視能訓練士法",
+    "url": "https://www.mhlw.go.jp/web/t_doc?dataId=80050000&dataType=0&pageNo=1",
+    "scope": "免許・国家試験・受験資格",
+    "checked": "2026-12-07"
+  },
+  {
+    "id": "animal-nursing-route",
+    "title": "農林水産省：愛玩動物看護師の受験資格",
+    "url": "https://www.maff.go.jp/j/syouan/tikusui/doubutsu_kango/220214.html",
+    "scope": "大学・指定養成所等の受験経路",
+    "checked": "2026-12-07"
+  },
+  {
+    "id": "animal-nursing-qa",
+    "title": "農林水産省：愛玩動物看護師法Q&A",
+    "url": "https://www.maff.go.jp/j/syouan/tikusui/doubutsu_kango/qanda.html",
+    "scope": "受験資格・名簿への登録",
+    "checked": "2026-12-07"
+  },
+  {
+    "id": "architecture-test",
+    "title": "建築技術教育普及センター：一級建築士試験",
+    "url": "https://www.jaeic.or.jp/shiken/1k/",
+    "scope": "試験・免許登録",
+    "checked": "2026-12-07"
+  },
+  {
+    "id": "architecture-eligibility",
+    "title": "建築技術教育普及センター：一級建築士試験受験資格",
+    "url": "https://www.jaeic.or.jp/shiken/1k/exam-qualifi-1k/",
+    "scope": "学歴・資格・登録時の実務経験審査",
+    "checked": "2026-12-07"
+  },
+  {
+    "id": "architecture-second",
+    "title": "建築技術教育普及センター：二級建築士試験",
+    "url": "https://www.jaeic.or.jp/shiken/2k/",
+    "scope": "二級建築士の受験・登録",
+    "checked": "2026-12-07"
+  },
+  {
+    "id": "hair-beauty",
+    "title": "厚生労働省：理容師・美容師免許の取得まで",
+    "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou/riyoushi/index.html",
+    "scope": "指定養成施設・国家試験・免許登録",
+    "checked": "2026-12-07"
+  },
+  {
+    "id": "welfare-law",
+    "title": "厚生労働省：社会福祉士及び介護福祉士法",
+    "url": "https://www.mhlw.go.jp/web/t_doc?dataId=82021000",
+    "scope": "資格・名称の使用制限",
+    "checked": "2026-12-07"
+  },
+  {
+    "id": "social-worker-route",
+    "title": "社会福祉振興・試験センター：社会福祉士の受験資格",
+    "url": "https://www.sssc.or.jp/shakai/shikaku/route.html",
+    "scope": "大学・養成施設・実務経路",
+    "checked": "2026-12-07"
+  },
+  {
+    "id": "caregiver-route",
+    "title": "社会福祉振興・試験センター：介護福祉士の受験資格",
+    "url": "https://www.sssc.or.jp/kaigo/shikaku/route.html",
+    "scope": "養成施設・実務経験等の受験経路",
+    "checked": "2026-12-07"
+  },
+  {
+    "id": "welfare-registration",
+    "title": "社会福祉振興・試験センター：新規登録の申請",
+    "url": "https://www.sssc.or.jp/touroku/shinki.html",
+    "scope": "資格登録・経過措置の確認先",
+    "checked": "2026-12-07"
+  },
+  {
+    "id": "fe-exam",
+    "title": "IPA：基本情報技術者試験",
+    "url": "https://www.ipa.go.jp/shiken/kubun/fe.html",
+    "scope": "対象者像・知識と技能",
+    "checked": "2026-12-07"
+  },
+  {
+    "id": "sg-exam",
+    "title": "IPA：情報セキュリティマネジメント試験",
+    "url": "https://www.ipa.go.jp/shiken/kubun/sg/index.html",
+    "scope": "情報管理の知識・試験概要",
+    "checked": "2026-12-07"
+  },
+  {
+    "id": "electric-work",
+    "title": "経済産業省：電気工事士",
+    "url": "https://www.meti.go.jp/information/license/c_text24.html",
+    "scope": "第一種・第二種の業務範囲",
+    "checked": "2026-12-07"
+  },
+  {
+    "id": "electric-test",
+    "title": "電気技術者試験センター：第二種電気工事士試験",
+    "url": "https://www.shiken.or.jp/construction/second/",
+    "scope": "試験の申込み・受験案内",
+    "checked": "2026-12-07"
   }
 ];
 export const QUALIFICATIONS=[
@@ -178,7 +318,15 @@ export const QUALIFICATIONS=[
       "otolaryngologist",
       "rehabilitation-doctor",
       "emergency-doctor",
-      "pathologist"
+      "pathologist",
+      "cardiologist",
+      "gastroenterologist",
+      "nephrologist",
+      "oncologist",
+      "neurosurgeon",
+      "obgyn",
+      "infectious-disease-doctor",
+      "palliative-doctor"
     ],
     "summary": "医師として働くための免許。",
     "steps": [
@@ -217,7 +365,9 @@ export const QUALIFICATIONS=[
     "type": "required",
     "jobs": [
       "nurse",
-      "home-care-nurse"
+      "home-care-nurse",
+      "hospital-discharge-support",
+      "infection-control-nurse"
     ],
     "summary": "看護師として働くための免許。",
     "steps": [
@@ -253,7 +403,7 @@ export const QUALIFICATIONS=[
     "id": "public-health-license",
     "name": "保健師免許",
     "category": "医療",
-    "type": "required",
+    "type": "title",
     "jobs": [
       "public-health-nurse"
     ],
@@ -291,7 +441,7 @@ export const QUALIFICATIONS=[
     "id": "pt-license",
     "name": "理学療法士免許",
     "category": "医療・福祉",
-    "type": "required",
+    "type": "title",
     "jobs": [
       "physio"
     ],
@@ -310,7 +460,7 @@ export const QUALIFICATIONS=[
     "id": "ot-license",
     "name": "作業療法士免許",
     "category": "医療・福祉",
-    "type": "required",
+    "type": "title",
     "jobs": [
       "occupational-therapist"
     ],
@@ -350,7 +500,10 @@ export const QUALIFICATIONS=[
     "category": "動物",
     "type": "required",
     "jobs": [
-      "vet"
+      "vet",
+      "fish-veterinarian",
+      "farm-veterinarian",
+      "zoo-veterinarian"
     ],
     "summary": "獣医師として働くための免許。",
     "steps": [
@@ -428,6 +581,305 @@ export const QUALIFICATIONS=[
     "caution": "掲載職業に一律に必要な就業免許ではない。採用条件や試験実施時期は個別に確認。",
     "sourceIds": [
       "it"
+    ]
+  },
+  {
+    "id": "radiology-license",
+    "name": "診療放射線技師免許",
+    "category": "医療",
+    "type": "required",
+    "jobs": [
+      "radiology-tech"
+    ],
+    "summary": "医師等の指示に基づく放射線を用いた診療業務に関わる免許。",
+    "steps": [
+      "指定された学校・養成所等で学ぶ",
+      "国家試験に合格する",
+      "所定の免許手続を行う"
+    ],
+    "caution": "業務範囲と受験経路は法令・養成校で確認する。",
+    "sourceIds": [
+      "radiology-law"
+    ]
+  },
+  {
+    "id": "clinical-license",
+    "name": "臨床工学技士免許",
+    "category": "医療・技術",
+    "type": "title",
+    "jobs": [
+      "clinical-engineer"
+    ],
+    "summary": "生命維持管理装置の操作・保守などに関わる専門職の免許。",
+    "steps": [
+      "指定養成課程などで学び受験資格を満たす",
+      "国家試験に合格する",
+      "免許を受ける"
+    ],
+    "caution": "指定された業務は医師の指示等の条件がある。一般の機器保守担当者と同じ資格要件とは限らない。",
+    "sourceIds": [
+      "clinical-law"
+    ]
+  },
+  {
+    "id": "speech-license",
+    "name": "言語聴覚士免許",
+    "category": "医療・福祉",
+    "type": "title",
+    "jobs": [
+      "speech-therapist"
+    ],
+    "summary": "音声・言語・聴覚などの専門的支援に関わる職業の免許。",
+    "steps": [
+      "指定の学校や養成所などで学び受験資格を得る",
+      "国家試験に合格する",
+      "免許を受ける"
+    ],
+    "caution": "医療上の特定業務には指示等の要件がある。すべての支援職にこの免許が必要という意味ではない。",
+    "sourceIds": [
+      "speech-law"
+    ]
+  },
+  {
+    "id": "dental-hygienist-license",
+    "name": "歯科衛生士免許",
+    "category": "医療",
+    "type": "required",
+    "jobs": [
+      "dental-hygienist"
+    ],
+    "summary": "歯科疾患の予防処置・診療補助・保健指導などに関わる免許。",
+    "steps": [
+      "指定の学校や養成所で学ぶ",
+      "国家試験に合格する",
+      "免許を受ける"
+    ],
+    "caution": "歯科医師の指導や業務範囲を定める法令も確認する。",
+    "sourceIds": [
+      "dental-hygiene-law"
+    ]
+  },
+  {
+    "id": "dental-technician-license",
+    "name": "歯科技工士免許",
+    "category": "医療・ものづくり",
+    "type": "required",
+    "jobs": [
+      "dental-technician"
+    ],
+    "summary": "歯科技工を行う専門職の免許。",
+    "steps": [
+      "指定の学校・養成所などで学ぶ",
+      "国家試験に合格する",
+      "免許を受ける"
+    ],
+    "caution": "歯科医師の指示や業務範囲が定められている。別の受験資格もある。",
+    "sourceIds": [
+      "dental-tech-law"
+    ]
+  },
+  {
+    "id": "orthoptist-license",
+    "name": "視能訓練士免許",
+    "category": "医療",
+    "type": "title",
+    "jobs": [
+      "orthoptist"
+    ],
+    "summary": "視機能の検査や訓練に関わる専門職の免許。",
+    "steps": [
+      "指定の養成課程等で学び受験資格を満たす",
+      "国家試験に合格する",
+      "免許を受ける"
+    ],
+    "caution": "医療業務は医師の指示や法令上の範囲を確認する。",
+    "sourceIds": [
+      "orthoptist-law"
+    ]
+  },
+  {
+    "id": "animal-nurse-license",
+    "name": "愛玩動物看護師免許",
+    "category": "動物",
+    "type": "required",
+    "jobs": [
+      "animal-nurse"
+    ],
+    "summary": "愛玩動物看護師としての仕事に必要な免許。",
+    "steps": [
+      "大学で指定科目を修めるか、指定養成所で必要な知識・技能を学ぶ",
+      "国家試験に合格する",
+      "愛玩動物看護師名簿に登録する"
+    ],
+    "caution": "経過措置・外国学校等の認定経路もある。対象動物・診療補助の範囲や最新案内を確認する。",
+    "sourceIds": [
+      "animal-nursing-route",
+      "animal-nursing-qa"
+    ]
+  },
+  {
+    "id": "architect-license",
+    "name": "建築士免許",
+    "category": "建築",
+    "type": "required",
+    "jobs": [
+      "architect"
+    ],
+    "summary": "建築士として、資格区分に応じた設計・工事監理などを担うための免許。",
+    "steps": [
+      "建築に関する指定科目や資格等、受験区分の条件を確認する",
+      "該当する建築士試験に合格する",
+      "実務経験等の登録条件を満たし免許登録する"
+    ],
+    "caution": "一級・二級・木造で受験資格や業務範囲が異なる。建築関連の全職務が同じ免許を要するわけではない。",
+    "sourceIds": [
+      "architecture-test",
+      "architecture-eligibility",
+      "architecture-second"
+    ]
+  },
+  {
+    "id": "beautician-license",
+    "name": "美容師免許",
+    "category": "生活・美容",
+    "type": "required",
+    "jobs": [
+      "hairdresser"
+    ],
+    "summary": "美容を業として行うための免許。",
+    "steps": [
+      "指定の美容師養成施設で学ぶ",
+      "美容師国家試験に合格する",
+      "美容師名簿に登録し免許を受ける"
+    ],
+    "caution": "養成課程や入所資格、管理美容師の要件は公式案内を確認する。",
+    "sourceIds": [
+      "hair-beauty"
+    ]
+  },
+  {
+    "id": "barber-license",
+    "name": "理容師免許",
+    "category": "生活・美容",
+    "type": "required",
+    "jobs": [
+      "barber"
+    ],
+    "summary": "理容を業として行うための免許。",
+    "steps": [
+      "指定の理容師養成施設で学ぶ",
+      "理容師国家試験に合格する",
+      "理容師名簿に登録し免許を受ける"
+    ],
+    "caution": "美容師免許とは制度が異なる。業務範囲と養成課程を確認する。",
+    "sourceIds": [
+      "hair-beauty"
+    ]
+  },
+  {
+    "id": "social-worker-qualification",
+    "name": "社会福祉士資格・登録",
+    "category": "福祉",
+    "type": "title",
+    "jobs": [
+      "social-worker"
+    ],
+    "summary": "社会福祉士という名称を使用するための国家資格と登録。",
+    "steps": [
+      "大学・養成施設等で受験資格を満たす",
+      "国家試験に合格する",
+      "資格登録を行う"
+    ],
+    "caution": "相談援助の仕事すべてに同資格が必須という意味ではない。学歴・実務経験別の経路を確認する。",
+    "sourceIds": [
+      "welfare-law",
+      "social-worker-route",
+      "welfare-registration"
+    ]
+  },
+  {
+    "id": "caregiver-qualification",
+    "name": "介護福祉士資格・登録",
+    "category": "福祉",
+    "type": "title",
+    "jobs": [
+      "caregiver"
+    ],
+    "summary": "介護福祉士という名称を使用するための国家資格と登録。",
+    "steps": [
+      "養成施設、実務経験と研修等から受験資格を確認する",
+      "原則として国家試験に合格する",
+      "資格登録を行う"
+    ],
+    "caution": "養成施設卒業者の経過措置がある。介護職すべてに一律に必要ではなく、業務ごとの条件を確認する。",
+    "sourceIds": [
+      "welfare-law",
+      "caregiver-route",
+      "welfare-registration"
+    ]
+  },
+  {
+    "id": "fe-qualification",
+    "name": "基本情報技術者試験",
+    "category": "IT",
+    "type": "knowledge",
+    "jobs": [
+      "developer",
+      "game-programmer",
+      "backend-developer",
+      "embedded-engineer",
+      "software-architect"
+    ],
+    "summary": "情報システムの設計・開発・運用などに関わる基礎知識と技能を示す試験。",
+    "steps": [
+      "情報技術・プログラム・システム等の基礎を学ぶ",
+      "IPAの最新試験案内を確認して受験する"
+    ],
+    "caution": "IT職の就業免許ではない。日程や受験方式は最新の案内を確認する。",
+    "sourceIds": [
+      "fe-exam"
+    ]
+  },
+  {
+    "id": "sg-qualification",
+    "name": "情報セキュリティマネジメント試験",
+    "category": "IT・ビジネス",
+    "type": "knowledge",
+    "jobs": [
+      "security",
+      "privacy-engineer",
+      "it-auditor",
+      "it-procurement",
+      "school-ict-support"
+    ],
+    "summary": "組織の情報を安全に利用・管理する基礎知識と技能を示す試験。",
+    "steps": [
+      "情報管理・セキュリティ・関連規程の基礎を学ぶ",
+      "IPAの試験案内を確認して受験する"
+    ],
+    "caution": "関連職業に必須の就業免許ではない。",
+    "sourceIds": [
+      "sg-exam"
+    ]
+  },
+  {
+    "id": "electrician-license",
+    "name": "第二種電気工事士免状",
+    "category": "電気・技術",
+    "type": "required",
+    "jobs": [
+      "electrician"
+    ],
+    "summary": "住宅などの一般用電気工作物等で、法令が定める電気工事を行うための資格の一つ。",
+    "steps": [
+      "第二種電気工事士の学科・技能の知識を学ぶ",
+      "試験等の所定条件を満たす",
+      "都道府県への免状交付申請を確認する"
+    ],
+    "caution": "第一種など別の資格を要する工事もある。無資格で工事を行わず、資格の業務範囲を確認する。",
+    "sourceIds": [
+      "electric-work",
+      "electric-test"
     ]
   }
 ];

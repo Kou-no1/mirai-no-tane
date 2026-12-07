@@ -12,3 +12,5 @@ export function saveBudget(s,kind,date){if(!["monthly","study"].includes(kind)||
 export function answerRight(s,id,index){const c=RIGHTS_CASES.find(x=>x.id===id);if(!c||!Number.isInteger(index)||c.options[index]===undefined)return s;return {...s,answers:{...s.answers,[id]:index}};}
 export function qualificationsForJob(id){return QUALIFICATIONS.filter(q=>q.jobs.includes(id));}
 export function searchQualifications(q){const words=String(q||"").normalize("NFKC").trim().toLowerCase().split(/\s+/).filter(Boolean);return QUALIFICATIONS.filter(x=>words.every(w=>[x.name,x.category,x.summary,...x.steps].join(" ").normalize("NFKC").toLowerCase().includes(w)));}
+
+export function qualificationTypeLabel(q){return q.type==="required"?"法令上の業務・職業名に必要な免許等":q.type==="title"?"資格名称を使うための免許・登録等":"知識・技能を示す試験（就業免許ではない）";}
