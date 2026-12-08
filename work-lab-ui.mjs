@@ -43,6 +43,11 @@ export function createWorkLabUI({main,esc,page,getJob,getStage,getState,setState
   }
   return '<p class="lab-live" aria-live="polite">活動時間：<strong>'+e.minutes+'</strong> / '+t.budget+'分 <span>'+(e.within?"時間内":"時間を超えています")+'</span></p><div class="lab-checks">'+t.required.map(tag=>'<span>'+(e.tags.includes(tag)?"✓ あり：":"○ まだ：")+esc(LESSON_TAGS[tag])+'</span>').join("")+'</div>'+t.phases.map((phase,i)=>'<fieldset class="lab-phase"><legend>'+esc(phase.label)+'：ひとつ選ぶ</legend><div class="lab-choice-grid">'+phase.options.map(o=>btn(o.label+"（"+o.minutes+"分）"+(d.selections[i]===o.id?" ✓":""),"choose",'data-index="'+i+'" data-value="'+esc(o.id)+'" aria-pressed="'+(d.selections[i]===o.id)+'"',"lab-choice")).join("")+'</div></fieldset>').join("");
  }
+ function checkedPlan(t,result){
+  if(t.type==="shelf")return '<div class="lab-snapshot"><strong>選んだ本の順番</strong>'+orderPreview(t,result)+'</div>';
+  if(t.type==="route")return '<div class="lab-snapshot"><strong>選んだ訪問順</strong><p>S → '+result.selections.map(esc).join(" → ")+' → S</p>'+orderPreview(t,result)+'</div>';
+  return '<div class="lab-snapshot"><strong>選んだ学習活動</strong><ol>'+t.phases.map((p,i)=>{const o=p.options.find(x=>x.id===result.selections[i]);return '<li>'+esc(p.label)+'：'+esc(o.label)+'（'+o.minutes+'分）</li>';}).join("")+'</ol></div>';
+ }
  function explanation(t,result){
   const e=evaluateWork(t.id,result);
   if(t.type==="shelf")return '<h3>'+ (e.met?"✓ ルールどおりに並びました":"並べ方を見直してみよう")+'</h3><p>棚のルールと同じ位置にある本：'+e.correct+' / '+e.total+'冊</p><p>並べ方の例：'+e.expected.map(id=>esc(numberLabel(t.items.find(x=>x.id===id)))).join(" → ")+'</p><p>番号が小さい順に並べ、同じ番号ではA・B・Cの順を使うと、利用者が探しやすくなります。この番号は架空の練習用です。</p>';
@@ -60,7 +65,7 @@ export function createWorkLabUI({main,esc,page,getJob,getStage,getState,setState
    $("#lab-controls").innerHTML=controls(t,p);
    $("#lab-check").disabled=!e.ready;
    $("#lab-condition").textContent=e.ready?"結果を確認できます。条件が合わない場合も考え直せます。":t.type==="lesson"?"導入・活動・振り返りを一つずつ選ぼう。":"すべてのカードを選ぶと結果を確認できます。";
-   $("#lab-result").innerHTML=r?'<article class="card lab-feedback"><div class="eyebrow">LAST CHECK / '+esc(r.date||"確認日未記録")+'</div><h2>前回確認した結果'+(same?"（今の計画）":"（編集前の計画）")+'</h2>'+explanation(t,r)+'<p class="lab-saved-note">記録した考え： '+esc(r.reflection||"未記入")+'</p></article>':"";
+   $("#lab-result").innerHTML=r?'<article class="card lab-feedback"><div class="eyebrow">LAST CHECK / '+esc(r.date||"確認日未記録")+'</div><h2>前回確認した結果'+(same?"（今の計画）":"（編集前の計画）")+'</h2>'+checkedPlan(t,r)+explanation(t,r)+'<p class="lab-saved-note">記録した考え： '+esc(r.reflection||"未記入")+'</p></article>':"";
    status();
   }
   main.querySelector(".lab-workspace").addEventListener("click",e=>{
@@ -76,7 +81,7 @@ export function createWorkLabUI({main,esc,page,getJob,getStage,getState,setState
  }
  function records(){
   const s=state(),entries=WORK_TASKS.filter(t=>s.results[t.id]);
-  main.innerHTML=back("#work-lab","おしごと体験ラボ")+page("おしごとラボの記録","最後に確認した計画と振り返り。仕事の適性や成績を表すものではありません。")+(entries.map(t=>{const r=s.results[t.id],g=workGroup(t.group);return '<article class="card lab-feedback"><small>'+esc(r.date)+' / '+title(getJob(g.job))+'</small><h2>'+esc(getName(t))+'</h2>'+explanation(t,r)+'<p class="lab-saved-note">自分の考え： '+esc(r.reflection||"未記入")+'</p>'+link("#work-task/"+t.id,"もう一度考える →","career-secondary")+'</article>';}).join("")||'<p>まだ確認した結果はありません。仕事体験を始めてみよう。</p>')+link("#work-lab","課題を選ぶ →","guide-primary");
+  main.innerHTML=back("#work-lab","おしごと体験ラボ")+page("おしごとラボの記録","最後に確認した計画と振り返り。仕事の適性や成績を表すものではありません。")+(entries.map(t=>{const r=s.results[t.id],g=workGroup(t.group);return '<article class="card lab-feedback"><small>'+esc(r.date)+' / '+title(getJob(g.job))+'</small><h2>'+esc(getName(t))+'</h2>'+checkedPlan(t,r)+explanation(t,r)+'<p class="lab-saved-note">自分の考え： '+esc(r.reflection||"未記入")+'</p>'+link("#work-task/"+t.id,"もう一度考える →","career-secondary")+'</article>';}).join("")||'<p>まだ確認した結果はありません。仕事体験を始めてみよう。</p>')+link("#work-lab","課題を選ぶ →","guide-primary");
  }
  return {hub,task,records,panel,recordPanel};
 }
