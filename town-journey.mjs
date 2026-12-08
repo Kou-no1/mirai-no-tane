@@ -1,4 +1,4 @@
-import {PLACES,DISTRICTS} from "./adventure-data.mjs";
+import {PLACES} from "./adventure-data.mjs";
 import {CAREER_TOURS,sourceByRoute,sourceStatus,tourById,tourProgress,cleanTours} from "./career-tour.mjs";
 import {stationOverview,townOverview,STATION_ACTIVITIES,stationForRoute} from "./town-stations.mjs";
 export const ENTRANCE_COPY={
@@ -105,7 +105,7 @@ export function recordedExperience(state,route){
  return {activity:s,place,next:nextExperience(state,route)};
 }
 export function recordedTour(state,id){
- const t=tourById(id),r=cleanTours(state?.careerTour).results[id];if(!t||!r)return null;
- const next=CAREER_TOURS.find(x=>x.id!==id&&!cleanTours(state?.careerTour).results[x.id]);
+ const t=tourById(id),results=cleanTours(state?.careerTour).results,r=results[id];if(!t||!r)return null;
+ const next=CAREER_TOURS.find(x=>x.id!==id&&!results[x.id]);
  return {tour:t,result:r,next:next?{route:"career-tour/"+next.id,label:next.title,reason:"別の仕事のつながりを探検しよう"}:{route:"town-passport",label:"探検パスポート",reason:"これまでの探検を振り返ろう"}};
 }

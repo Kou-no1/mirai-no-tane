@@ -93,3 +93,25 @@ jobs:
           path: ${{ runner.temp }}/mirai-cta-evidence/
           if-no-files-found: warn
           retention-days: 30
+
+
+  town-evidence:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm install --no-save --no-package-lock playwright@1.56.1
+      - run: npx playwright install --with-deps chromium
+      - run: node tests/browser/town-journey-evidence.mjs
+        env:
+          MIRAI_JOURNEY_EVIDENCE: ${{ runner.temp }}/mirai-journey-evidence
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: mirai-town-journey-preview
+          path: ${{ runner.temp }}/mirai-journey-evidence/
+          if-no-files-found: warn
+          retention-days: 30
