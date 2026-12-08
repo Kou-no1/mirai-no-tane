@@ -1,3 +1,4 @@
+import {createTownStationsUI} from "./town-stations-ui.mjs";
 import {createCareerTourUI} from "./career-tour-ui.mjs";
 import {createWorkLabUI} from "./work-lab-ui.mjs";
 import {WORK_LAB_GUIDE} from "./work-lab.mjs";
@@ -121,19 +122,17 @@ function saveAdventure(next){if(next!==state.adventure){state.adventure=next;per
 function adventureBack(href="#explore",label="しごと探検"){return '<a class="adv-back" href="'+href+'">← '+esc(label)+'</a>';}
 function progressStrip(){const p=adventureStats(state.adventure);return '<div class="adventure-progress">'+[["訪問した施設",p.visited,PLACES.length],["発見した仕事",p.discovered,jobs.length],["体験した仕事",p.missions,MISSIONS.length],["操作ミニゲーム",p.games,GAMES.length],["未来の設計ラボ",p.simulations,SIMULATIONS.length],["道具の発見",p.tools,TOOL_QUESTIONS.length],["仕事のつながり",p.chains,CHAINS.length]].map(([label,n,total])=>'<div><span>'+label+'</span><strong>'+n+'<small> / '+total+'</small></strong><span class="mini-track" aria-hidden="true"><span style="width:'+Math.min(100,n/Math.max(1,total)*100)+'%"></span></span></div>').join("")+'</div>';}
 function explore(){
- const young=stage()==="p12";
- main.innerHTML='<section class="town-hero'+(hasVisual("town-town")?"":" town-hero-text-only")+'"><div><div class="eyebrow">MIRAI TOWN / CAREER ADVENTURE</div><h1>'+(young?"まちを たんけんしよう":"しごと探検タウン")+'</h1><p>街の中には、まだ知らない仕事がたくさん。気になる施設を訪ねて、働く人を見つけよう。</p><a class="town-link" href="#discover">発見図鑑を見る →</a></div>'+(hasVisual("town-town")?'<div class="town-hero-art" aria-hidden="true">'+landmark("town")+'</div>':"")+'</section>'+
- progressStrip()+tourUI.panel()+
+ main.innerHTML=townStationsUI.gate()+townStationsUI.zones()+tourUI.panel()+
  '<section><div class="row space"><h2>あそびながら仕事を知ろう</h2><span class="muted">時間制限・順位なし</span></div><div class="grid adventure-games">'+[
  ["missions","01","おしごとミッション","職業の場面で考えてみよう。12の体験。","factory"],["tools","02","道具クイズ","どんな仕事で使う道具か考えよう。20問。","library"],["chains","03","仕事のつながり","商品やサービスを支える人を見つけよう。8テーマ。","station"],["games","04","おしごとミニゲーム","袋詰めや配達、授業づくり、動物観察、研究、農業などの操作体験。","market"],["simulations","05","未来の設計ラボ","予算や条件を変えて、自分だけの仕事の計画を考える。4種類。","library"],["discover","06","発見図鑑","自分が知った仕事や体験を振り返ろう。","school"]].map(([id,no,name,desc,p])=>'<a class="adv-game-card" href="#'+id+'"><div class="game-landmark">'+landmark(p)+'</div><div class="game-info"><span class="eyebrow">MISSION '+no+'</span><h3>'+esc(name)+'</h3><p>'+esc(desc)+'</p></div></a>').join("")+'</div></section>'+
- '<section class="town-map"><div class="row space"><h2>まちの施設を訪ねる</h2><span class="muted">架空のまちの案内図</span></div><div class="town-districts">'+DISTRICTS.map(d=>'<article class="town-district district-'+d.id+'"><div class="district-head"><span class="eyebrow">'+d.en+'</span><h3>'+esc(d.name)+'</h3></div><div class="district-places">'+PLACES.filter(p=>p.district===d.id).map(p=>'<a class="place-card" href="#place/'+p.id+'"><div class="place-art">'+landmark(p.id)+'</div><div class="place-caption"><strong>'+esc(young?p.kana:p.name)+'</strong><small>'+p.jobs.length+'職種'+(state.adventure.visited.includes(p.id)?" · 訪問済み":"")+'</small></div></a>').join("")+'</div></article>').join("")+'</div></section>'+
+ '<details class="station-archive"><summary>これまでの探検記録を見返す</summary>'+progressStrip()+'</details>'+
  '<p class="muted">施設は仕事を知るための例です。実際の職場や働き方はさまざまです。</p>';
 }
 function place(id){
  const p=PLACES.find(x=>x.id===id);if(!p)return missing();saveAdventure(markVisited(state.adventure,id));const young=stage()==="p12",found=p.jobs.filter(id=>state.adventure.discovered.some(x=>x.id===id)).length,ms=MISSIONS.filter(m=>m.place===p.id);
  main.innerHTML=adventureBack()+'<section class="place-hero'+(hasVisual("town-"+p.id)?"":" place-hero-text-only")+'">'+(hasVisual("town-"+p.id)?'<div class="place-hero-visual">'+landmark(p.id)+'</div>':"")+'<div><div class="eyebrow">TOWN / '+esc(p.district.toUpperCase())+'</div><h1>'+esc(young?p.kana:p.name)+'</h1><p>'+esc(p.summary)+'</p><p class="place-count">発見 '+found+' / '+p.jobs.length+'職種</p></div></section>'+
+ townStationsUI.placePanel(id)+
  '<section><h2>ここで出会う仕事の例</h2><p class="muted">仕事を開くと、発見図鑑に記録されるよ。</p><div class="grid encyclopedia-grid">'+p.jobs.map(getJob).filter(Boolean).map(jobCard).join("")+'</div></section>'+
- (ms.length?'<section class="book-panel"><h2>おしごと体験</h2><div class="grid">'+ms.map(missionCard).join("")+'</div></section>':"")+
  '<p class="muted">紹介する職業は、この施設や関連する場所で働く例です。すべての施設に同じ職業がいるとは限りません。</p><a href="#explore">ほかの施設を探検する →</a>';
 }
 function missionCard(m){
@@ -250,6 +249,7 @@ window.addEventListener("hashchange",()=>{if("speechSynthesis" in window)speechS
 const schoolUI=createSchoolUI({main,esc,btn,page,getState:()=>state,getJobs:()=>jobs,getJob,getStage:stage,searchJobs,saveSchool:next=>{state.school=next;persist();},go,render,say,storageOK:()=>storageOK,missing});
 const pathUI=createPathUI({main,esc,btn,page,getState:()=>state,getJobs:()=>jobs,getJob,searchJobs,savePath:next=>{state.path=next;persist();},go,render,say,missing});
 const lifeUI=createLifeUI({main,esc,btn,page,getState:()=>state,getJob,saveLife:next=>{state.life=next;persist();},go,render,say,storageOK:()=>storageOK,missing});
+const townStationsUI=createTownStationsUI({esc,getState:()=>state,getJob,getStage:stage,art,title});
 const tourUI=createCareerTourUI({main,esc,page,getState:()=>state,setState:v=>{state.careerTour=v;persist();},getJob,getStage:stage,art,title,missing,storageOK:()=>storageOK,say});
 const workLabUI=createWorkLabUI({main,esc,page,getJob,getStage:stage,getState:()=>state,setState:v=>{state.workLab=v;persist();},art,title,missing,storageOK:()=>storageOK,say});
 const guideUI=createCareerGuideUI({main,esc,page,getState:()=>state,getJob,art,missing,storageOK:()=>storageOK,saveReflection:(id,key,value)=>{state.careerGuide=updateGuideReflection(state.careerGuide,id,key,value);persist();}});
