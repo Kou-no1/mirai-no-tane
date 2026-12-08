@@ -80,6 +80,7 @@ jobs:
           node tests/browser/career-tour-smoke.mjs
           node tests/browser/town-stations-smoke.mjs
           node tests/browser/town-tickets-smoke.mjs
+          node tests/browser/town-journey-smoke.mjs
           node tests/browser/town-passport-smoke.mjs
       - name: Commit only validated image changes to main
         env:

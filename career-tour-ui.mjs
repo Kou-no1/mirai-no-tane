@@ -1,6 +1,6 @@
 import {CAREER_TOURS,collectionCards,tourById,tourProgress,tourDraft,setActiveTour,editTour,saveTour,activeReturn,TOUR_NOTE_LIMIT} from "./career-tour.mjs";
 import {PLACES} from "./adventure-data.mjs";
-export function createCareerTourUI({main,esc,page,getState,setState,getJob,getStage,art,title,missing,storageOK,say}){
+export function createCareerTourUI({main,esc,page,getState,setState,getJob,getStage,art,title,missing,storageOK,say,onRecorded=()=>{}}){
  const low=()=>["p12","p34"].includes(getStage()),name=t=>low()?t.easy:t.title;
  const link=(r,l,cls="")=>'<a href="#'+r+'" class="'+cls+'">'+esc(l)+'</a>';
  const button=(l,action,attrs="",cls="")=>'<button type="button" class="'+cls+'" data-tour-action="'+action+'" '+attrs+'>'+esc(l)+'</button>';
@@ -33,7 +33,7 @@ export function createCareerTourUI({main,esc,page,getState,setState,getJob,getSt
   main.querySelector('[data-tour-action="active"]').addEventListener("click",()=>{setState(setActiveTour(store(),store().active===id?"":id));tour(id);main.querySelector('[data-tour-action="active"]')?.focus();});
   main.querySelectorAll('[data-tour-action="answer"]').forEach(b=>b.addEventListener("click",()=>{setState(editTour(store(),id,"answer",b.dataset.value,Number(b.dataset.index)));draw();}));
   main.querySelector("#tour-reflection").addEventListener("input",e=>{setState(editTour(store(),id,"reflection",e.target.value));status();});
-  main.querySelector("#tour-save").addEventListener("click",()=>{const s=state(),next=saveTour(s,id,new Date().toLocaleDateString("ja-JP"));if(next===s.careerTour)return;setState(next);draw();const result=main.querySelector("#tour-result");result.setAttribute("tabindex","-1");result.focus({preventScroll:true});result.scrollIntoView({block:"nearest",behavior:"instant"});});
+  main.querySelector("#tour-save").addEventListener("click",()=>{const s=state(),next=saveTour(s,id,new Date().toLocaleDateString("ja-JP"));if(next===s.careerTour)return;setState(next);draw();onRecorded(id);const result=main.querySelector("#tour-result");result.setAttribute("tabindex","-1");result.focus({preventScroll:true});result.scrollIntoView({block:"nearest",behavior:"instant"});});
   draw();
  }
  function collection(){

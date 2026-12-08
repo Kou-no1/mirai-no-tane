@@ -1,6 +1,6 @@
 import {MAP_LIMIT} from "./career-map.mjs";
 import {WORK_GROUPS,WORK_TASKS,workTask,workGroup,workGroupForJob,labDraft,updateLab,checkLab,evaluateWork,labSummary,LESSON_TAGS,LAB_NOTE_LIMIT,guideCourseForTask,savedWorkResult} from "./work-lab.mjs";
-export function createWorkLabUI({main,esc,page,getJob,getStage,getState,setState,art,title,missing,storageOK,say}){
+export function createWorkLabUI({main,esc,page,getJob,getStage,getState,setState,art,title,missing,storageOK,say,onRecorded=()=>{}}){
  const low=()=>["p12","p34"].includes(getStage()),word=(a,b)=>low()?a:b;
  const link=(href,label,cls="")=>'<a href="'+href+'" class="'+cls+'">'+esc(label)+'</a>';
  const btn=(label,id,attrs="",cls="")=>'<button type="button" class="'+cls+'" data-lab-action="'+id+'" '+attrs+'>'+esc(label)+'</button>';
@@ -96,7 +96,7 @@ export function createWorkLabUI({main,esc,page,getJob,getStage,getState,setState
    target?.focus({preventScroll:true});
   });
   $("#lab-note").addEventListener("input",e=>{setState(updateLab(state(),id,"reflection",e.target.value));const heading=$("#lab-result h2");if(heading)heading.textContent="前回確認した結果（記録前の編集あり）";status();});
-  $("#lab-check").addEventListener("click",()=>{const current=state(),next=checkLab(current,id,new Date().toLocaleDateString("ja-JP"));if(next===current)return;setState(next);draw();const result=$("#lab-result");result.setAttribute("tabindex","-1");result.focus({preventScroll:true});result.scrollIntoView({block:"nearest",behavior:"instant"});});
+  $("#lab-check").addEventListener("click",()=>{const current=state(),next=checkLab(current,id,new Date().toLocaleDateString("ja-JP"));if(next===current)return;setState(next);draw();onRecorded(id);const result=$("#lab-result");result.setAttribute("tabindex","-1");result.focus({preventScroll:true});result.scrollIntoView({block:"nearest",behavior:"instant"});});
   draw();
  }
  function records(){
