@@ -54,6 +54,7 @@ jobs:
       - run: node tests/browser/portfolio-smoke.mjs
       - run: node tests/browser/work-lab-smoke.mjs
       - run: node tests/browser/work-artifacts-smoke.mjs
+      - run: node tests/browser/nature-lab-smoke.mjs
 
 
   cta-evidence:
