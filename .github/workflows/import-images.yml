@@ -71,6 +71,7 @@ jobs:
           node tests/browser/studio-smoke.mjs
           node tests/browser/classroom-smoke.mjs
           node tests/browser/deep-smoke.mjs
+          node tests/browser/career-entry-smoke.mjs
       - name: Commit only validated image changes to main
         env:
           IMPORT_MODE: ${{ steps.inbox.outputs.mode }}

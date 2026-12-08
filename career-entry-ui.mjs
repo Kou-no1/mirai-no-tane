@@ -1,0 +1,48 @@
+import {ENTRY_CARDS,INTEREST_CARDS} from "./career-entry-data.mjs";
+import {MAP_LIMIT,mapPairs,changeMapJob,editMap} from "./career-map.mjs";
+import {visualMarkup,hasVisual} from "./visuals.mjs";
+export function createCareerEntryUI({main,esc,page,getJobs,getJob,getStage,getState,searchJobs,art,title,saveMap,say,openInterest}){
+ const low=()=>["p12","p34"].includes(getStage()),word=(a,b)=>low()?a:b;
+ const ids=()=>new Set(getJobs().map(j=>j.id));
+ const link=(href,label,cls="")=>'<a href="'+href+'" class="'+cls+'">'+label+'</a>';
+ const exampleImage=id=>{const j=getJob(id);return j?.image?.status==="approved"?art(j):"";};
+ function preview(c){
+  if(hasVisual(c.visual))return visualMarkup(c.visual,{className:"career-preview-image"});
+  if(c.preview==="interests")return '<div class="career-mini-interest"><span>'+word("つくる","作る")+'</span><span>'+word("ひとを たすける","人を助ける")+'</span><span>'+word("しらべる","調べる")+'</span><small>↓ '+word("しごとを みつける","関連する職業へ")+'</small></div>';
+  if(c.preview==="workplace")return '<div class="career-mini-photo">'+exampleImage("teacher")+'<span>'+word("じゅぎょう・どうぐ","授業・道具・職場")+'</span></div>';
+  if(c.preview==="mission")return '<div class="career-mini-photo">'+exampleImage("baker")+'<span>'+word("パンやさんの たいけん","パンの袋詰め体験")+'</span></div>';
+  if(c.preview==="future")return '<div class="career-mini-future"><span>AI<br><b>'+word("あんを つくる","案をつくる")+'</b></span><strong aria-hidden="true">＋</strong><span>'+word("ひと","人")+'<br><b>'+word("たしかめる","確かめる")+'</b></span><small>2040 / '+word("みらいを そうぞう","未来を創造")+'</small></div>';
+  return '<div class="career-mini-map"><span>'+word("パンやさん","パン職人")+'</span><b>↔</b><span>'+word("のうか","農家")+'</span><small>'+word("しごとの つながり","仕事のつながりを考える")+'</small></div>';
+ }
+ function homeMarkup(){
+  const selected=getState().stage;
+  return '<section class="hero career-hero"><div class="hero-copy"><div class="eyebrow">CAREER EXPLORER</div><h1>'+word("すきから ひろがる、<br>きみの みらい。","好きから広がる、まだ知らない未来。")+'</h1><p>'+word("しごとを みつけて、みらいを かんがえよう。","夢を決めつけない。仕事を知り、可能性を広げよう。")+'</p></div>'+visualMarkup("hero-career-town",{className:"career-hero-art",eager:true})+'</section><section class="career-entry"><h2>'+word("なにを してみたい？","今日、何をしてみたい？")+'</h2><div class="career-entry-grid">'+ENTRY_CARDS.map(c=>'<a class="career-action career-'+c.theme+(c.id==="future"?" future-home-feature":"")+'" href="#'+c.id+'"><div class="career-preview" aria-hidden="true">'+preview(c)+'</div><div class="career-copy"><h3>'+esc(word(c.easy,c.title))+'</h3><p>'+esc(word(c.easyDesc,c.description))+'</p><span class="career-cta">'+esc(word(c.easyCta,c.cta))+' →</span></div></a>').join("")+'</div></section>'+
+  '<section class="career-more"><h2>'+word("もっと まなぶ","もっと学ぶ・記録する")+'</h2><div class="career-secondary-grid">'+[["library","1,000職業の図鑑を検索"],["compass","未来コンパスで興味を振り返る"],["compare","職業を比べる"],["study","教科と仕事のつながりを調べる"],["research","研究ノートを書く"],["saved","保存した記録を見る"],["path","進路の選択肢を調べる"],...(["junior","senior"].includes(getStage())?[["life","未来の生活設計を考える"]]:[])].map(([r,l])=>link("#"+r,esc(l)+" →","career-secondary")).join("")+'</div></section><section class="card career-adults"><h2>先生・保護者の方へ</h2><p>職業研究、授業案、配布教材を使えます。学習者の興味や発達段階に合わせて選んでください。</p><div class="row">'+link("#school","学校・探究教材を使う →","career-secondary")+link("#school-future","未来のキャリア授業案を開く →","career-secondary")+'</div><p class="career-mode-note">'+(selected?"表示モードをいつでも変更できます。":"初回は小5・6相当の表示です。学年を選ばなくても始められます。")+'</p>'+link("#mode","学年・表示を選ぶ →","career-secondary")+'</section>';
+ }
+ function interests(){
+  main.innerHTML=link("#home","← ホーム","future-back")+page(word("すきなことを えらぼう","好きな活動から仕事を探そう"),word("どれを えらんでも いいよ。しごとが きまる わけでは ないよ。","選んだ興味に関係する職業を表示します。適性や向き不向きの判定ではありません。"))+'<div class="interest-grid">'+INTEREST_CARDS.map(c=>{const sample=c.examples.find(id=>getJob(id)?.image?.status==="approved");const count=getJobs().filter(j=>j.tags.includes(c.tag)).length;return '<button class="interest-card" type="button" data-interest="'+esc(c.tag)+'">'+(sample?exampleImage(sample):"")+'<strong>'+esc(word(c.easy,c.tag))+'</strong><span>'+esc(c.desc)+'</span><small>'+c.examples.map(id=>esc(getJob(id).name)).join("・")+' など</small><span class="interest-count">'+count+'件の仕事をみる →</span></button>';}).join("")+'</div><div class="row career-section">'+link("#library","全部の仕事を検索する →","career-secondary")+link("#compass","自分の興味をさらに振り返る →","career-secondary")+'</div>';
+  main.querySelectorAll("[data-interest]").forEach(b=>b.addEventListener("click",()=>openInterest(b.dataset.interest)));
+ }
+ function mapPanel(){
+  return '<section class="card career-section"><h2>'+word("じぶんの みらいマップ","自分の未来マップ")+'</h2><p>職業を最大4件選び、仕事同士のつながりと今からの学びを考えよう。</p>'+link("#career-map","未来マップをつくる →","career-secondary")+'</section>';
+ }
+ function map(){
+  const s=getState().careerMap;
+  main.innerHTML=link("#home","← ホーム","future-back")+page(word("じぶんの みらいマップ","自分の未来マップ"),word("きになる しごとを つないでみよう。","職業をつなぎ、社会で協力する関係と自分の学びを考える。進路の判定ではありません。"))+
+  '<section class="card career-map-section"><h2>1. '+word("しごとを えらぶ","気になる仕事を選ぶ")+'</h2><p id="career-map-count" aria-live="polite"></p><div id="career-map-selected"></div><label for="career-map-search">職業を検索</label><input id="career-map-search" class="search" type="search" placeholder="例：先生、農家、動物"><div id="career-map-options" class="career-map-options"></div><p class="muted">最大4件。選び直すと外した職業のつながりメモも消えます。</p></section><section class="card career-map-section"><h2>2. '+word("しごとを つなぐ","仕事同士をつなぐ")+'</h2><p>どんな場面で協力できそう？ 自分で考えた関係を記録しよう。</p><div id="career-map-pairs"></div></section><section class="card career-map-section"><h2>3. '+word("つぎに まなびたいこと","次の学びを考える")+'</h2><label for="career-map-reflection">今から調べたいこと・やってみたいこと</label><textarea id="career-map-reflection" rows="4" maxlength="1200" placeholder="個人情報を書かないでね。">'+esc(s.reflection)+'</textarea><p class="muted">入力内容は端末内に自動保存。バックアップは設定から行えます。</p><div class="row">'+link("#saved","保存した学習記録を振り返る →","career-secondary")+link("#study","教科と仕事のつながりを調べる →","career-secondary")+'</div></section>';
+  const input=main.querySelector("#career-map-search");
+  function draw(){
+   const v=getState().careerMap,all=getJobs(),q=input.value.trim();
+   const choices=q?searchJobs(all,q).slice(0,12):[...new Set([...getState().favorites.slice(0,8),"teacher","vet","baker","architect","farmer","developer"])].map(getJob).filter(Boolean).slice(0,12);
+   main.querySelector("#career-map-count").textContent=v.jobs.length+" / "+MAP_LIMIT+"件";
+   main.querySelector("#career-map-selected").innerHTML=v.jobs.length?'<div class="career-map-nodes">'+v.jobs.map(id=>'<article><b>'+title(getJob(id))+'</b>'+link("#job/"+id,"図鑑を読む →")+'<button type="button" data-map-job="'+esc(id)+'" aria-label="'+esc(getJob(id).name)+'を外す">外す ×</button></article>').join("")+'</div>':"<p>下の候補から好きな仕事を選ぼう。</p>";
+   main.querySelector("#career-map-options").innerHTML=choices.map(j=>'<button type="button" data-map-job="'+esc(j.id)+'" aria-pressed="'+v.jobs.includes(j.id)+'" '+(!v.jobs.includes(j.id)&&v.jobs.length>=MAP_LIMIT?"disabled":"")+'>'+title(j)+'<small>'+(v.jobs.includes(j.id)?"選択済み":"＋ 選ぶ")+'</small></button>').join("")||"<p>別の言葉で探してみよう。</p>";
+   main.querySelector("#career-map-pairs").innerHTML=mapPairs(v.jobs).map(p=>'<div class="career-map-pair"><label for="pair-'+esc(p.key)+'">'+title(getJob(p.a))+' ↔ '+title(getJob(p.b))+'</label><textarea id="pair-'+esc(p.key)+'" data-map-pair="'+esc(p.key)+'" rows="2" maxlength="240" placeholder="どう協力する？">'+esc(v.links[p.key]||"")+'</textarea></div>').join("")||"<p>2件以上選ぶと、つながりを書けます。</p>";
+  }
+  input.addEventListener("input",draw);
+  for(const selector of ["#career-map-selected","#career-map-options"])main.querySelector(selector).addEventListener("click",e=>{const b=e.target.closest("[data-map-job]");if(!b)return;const v=getState().careerMap,id=b.dataset.mapJob;if(v.jobs.includes(id)&&mapPairs(v.jobs).some(p=>(p.a===id||p.b===id)&&v.links[p.key]?.trim())&&!confirm("この仕事と関連するつながりメモを外しますか？"))return;const next=changeMapJob(v,id,ids());if(next===v){say("最大4件です。");return;}saveMap(next);draw();const target=[...main.querySelectorAll("[data-map-job]")].find(x=>x.dataset.mapJob===id&&!x.disabled);(target||input).focus({preventScroll:true});});
+  main.querySelector("#career-map-pairs").addEventListener("input",e=>{const t=e.target;if(t.dataset.mapPair)saveMap(editMap(getState().careerMap,t.dataset.mapPair,t.value,ids()));});
+  main.querySelector("#career-map-reflection").addEventListener("input",e=>saveMap(editMap(getState().careerMap,"reflection",e.target.value,ids())));draw();
+ }
+ return {homeMarkup,interests,map,mapPanel};
+}
