@@ -51,6 +51,7 @@ jobs:
 
       - run: node tests/browser/career-entry-smoke.mjs
       - run: node tests/browser/guide-smoke.mjs
+      - run: node tests/browser/portfolio-smoke.mjs
 
 
   cta-evidence:

@@ -217,7 +217,15 @@ export function cleanCareerGuide(raw){
   const done=Array.isArray(p.done)?[...new Set(p.done.filter(id=>ids.has(id)))]:[];
   if(last||done.length)stages[g.id]={last,done};
  }
- return {stages};
+ const reflections={};
+ for(const g of CAREER_GUIDE)for(const c of g.courses){
+  const source=raw?.reflections?.[c.id];
+  if(!source||typeof source!=="object")continue;
+  const record={};
+  for(const key of ["learned","evidence","next"]){const v=source[key];if(typeof v==="string"&&v.trim())record[key]=v.slice(0,REFLECTION_LIMIT);}
+  if(Object.keys(record).length)reflections[c.id]=record;
+ }
+ return Object.keys(reflections).length?{stages,reflections}:{stages};
 }
 export function guideProgress(s,stage){return cleanCareerGuide(s).stages[stage]||{last:"",done:[]};}
 export function startGuide(s,id){
@@ -234,4 +242,334 @@ export function nextGuideCourse(s,stage){
  const g=guideStage(stage);if(!g)return null;
  const p=guideProgress(s,stage);
  return g.courses.find(c=>!p.done.includes(c.id))||null;
+}
+
+export const REFLECTION_LIMIT=400;
+export const GUIDE_PROMPTS={
+  "p12-near": {
+    "task": "がっこうで はたらく ひとの しごとを ひとつ みつけよう。",
+    "learned": "だれが、どんな ことを していた？",
+    "evidence": "だれが たすかるかな？",
+    "next": "ほかに どんな しごとを みたい？",
+    "routes": [
+      "place",
+      "job",
+      "job-deep",
+      "job-tools",
+      "job-tool",
+      "job-visual",
+      "job-deep-visual"
+    ]
+  },
+  "p12-likes": {
+    "task": "すきな ことを えらんで、でてきた しごとを みてみよう。",
+    "learned": "どんな しごとが きになった？",
+    "evidence": "どんな ところが すき？",
+    "next": "つぎに しりたい ことは？",
+    "routes": [
+      "interests",
+      "library",
+      "job",
+      "job-deep",
+      "job-tools",
+      "job-tool",
+      "job-visual",
+      "job-deep-visual",
+      "compare"
+    ]
+  },
+  "p12-tools": {
+    "task": "パンやさんの どうぐを ひとつ みつけよう。",
+    "learned": "なんという どうぐを みつけた？",
+    "evidence": "なにを する ときに つかう？",
+    "next": "ほかに みたい どうぐは？",
+    "routes": [
+      "job-deep",
+      "job-tools",
+      "job-tool",
+      "job",
+      "job-visual",
+      "job-deep-visual"
+    ]
+  },
+  "p12-share": {
+    "task": "きになる しごとを マップに いれてみよう。",
+    "learned": "マップに いれた しごとは？",
+    "evidence": "その しごとの どこが きになった？",
+    "next": "どんなことを まなびたい？",
+    "routes": [
+      "career-map",
+      "library",
+      "job",
+      "interests"
+    ]
+  },
+  "p34-town": {
+    "task": "商店街のしごとを調べて、まちのくらしとのつながりを考えよう。",
+    "learned": "どんなしごとを見つけた？",
+    "evidence": "まちの人のくらしをどう支えている？",
+    "next": "自分のまちでたしかめたいことは？",
+    "routes": [
+      "place",
+      "job",
+      "job-deep",
+      "job-tools",
+      "job-tool",
+      "job-visual",
+      "job-deep-visual"
+    ]
+  },
+  "p34-work": {
+    "task": "職場探検で二つの仕事の流れや道具をくらべよう。",
+    "learned": "どの仕事のどんなくふうに気づいた？",
+    "evidence": "道具や作業を比べて、何が分かった？",
+    "next": "次にくらべてみたい仕事は？",
+    "routes": [
+      "job-deep",
+      "job-tools",
+      "job-tool",
+      "job",
+      "job-visual",
+      "job-deep-visual",
+      "note"
+    ]
+  },
+  "p34-team": {
+    "task": "防災の仕事会議で三つの役割を考えよう。",
+    "learned": "どの仕事をチームに選んだ？",
+    "evidence": "選んだ理由と、必要なきょうりょくは？",
+    "next": "もっと力を借りたい仕事は？",
+    "routes": [
+      "future-meeting",
+      "future-meetings",
+      "future-meeting-result",
+      "future-meeting-records",
+      "job",
+      "job-deep"
+    ]
+  },
+  "p34-map": {
+    "task": "未来マップで二つ以上の仕事をつないでみよう。",
+    "learned": "どの仕事をつないだ？",
+    "evidence": "どんな場面で協力できると思う？",
+    "next": "次に調べたい仕事や教科は？",
+    "routes": [
+      "career-map",
+      "library",
+      "job",
+      "interests",
+      "study"
+    ]
+  },
+  "p56-subjects": {
+    "task": "一つの教科を選び、その学びを使う職業を調べよう。",
+    "learned": "どの教科と職業を調べた？",
+    "evidence": "授業で学んだことは仕事のどんな場面で役立つ？",
+    "next": "次に深めたい学習は？",
+    "routes": [
+      "study",
+      "job",
+      "job-deep",
+      "job-tools",
+      "job-tool",
+      "note"
+    ]
+  },
+  "p56-inquiry": {
+    "task": "職場探検から一つ選び、道具や仕事の流れを調べて研究ノートに記録しよう。",
+    "learned": "調べた職業と発見したことは？",
+    "evidence": "どの資料や作業場面を根拠に考えた？",
+    "next": "まだ分からないことや調べたいことは？",
+    "routes": [
+      "job-deep",
+      "job-tools",
+      "job-tool",
+      "job",
+      "job-visual",
+      "job-deep-visual",
+      "note",
+      "research"
+    ]
+  },
+  "p56-ai": {
+    "task": "仕事会議でチームを作り、AIの支援と人が確認することを考えよう。",
+    "learned": "どの社会課題と役割分担を考えた？",
+    "evidence": "AIに任せきりにしない理由・確認方法は？",
+    "next": "別の場面で考えてみたいことは？",
+    "routes": [
+      "future-meetings",
+      "future-meeting",
+      "future-meeting-result",
+      "future-meeting-records",
+      "job",
+      "job-deep",
+      "future-job"
+    ]
+  },
+  "p56-create": {
+    "task": "未来職業クリエイターで、誰かの困りごとを解決する職業を発明しよう。",
+    "learned": "発明した仕事と解決したい困りごとは？",
+    "evidence": "どんな工夫や安全への配慮をした？",
+    "next": "今から学べることや作品の改善点は？",
+    "routes": [
+      "future-studio",
+      "future-studio-edit",
+      "future-studio-view",
+      "job",
+      "library",
+      "future-series",
+      "future-imagined"
+    ]
+  },
+  "junior-self": {
+    "task": "未来コンパスで興味を振り返り、候補を一つに限定せず複数の職業を見てみよう。",
+    "learned": "興味や大切にしたいことは何だった？",
+    "evidence": "候補の仕事を調べて考えが変わったところは？",
+    "next": "今後試したい活動や調査は？",
+    "routes": [
+      "compass",
+      "library",
+      "job",
+      "job-deep",
+      "interests",
+      "compare"
+    ]
+  },
+  "junior-compare": {
+    "task": "図鑑で二つ以上の職業を選び、比較するボタンで仕事の違いを調べよう。",
+    "learned": "比較した職業と共通点・違いは？",
+    "evidence": "どの仕事内容や必要な力が判断の根拠になった？",
+    "next": "職場体験や資料で確かめたいことは？",
+    "routes": [
+      "library",
+      "job",
+      "job-deep",
+      "job-tools",
+      "job-tool",
+      "compare",
+      "note"
+    ]
+  },
+  "junior-change": {
+    "task": "AIとともに進化する仕事を二つ読み、作業ごとの支援と責任を比べよう。",
+    "learned": "調べた仕事とAIで変わりそうな作業は？",
+    "evidence": "人が確認・判断することと根拠の限界は？",
+    "next": "条件が変わった場合に調べたいことは？",
+    "routes": [
+      "future-series",
+      "future-job",
+      "future-sources",
+      "future",
+      "job",
+      "job-deep"
+    ]
+  },
+  "junior-plan": {
+    "task": "進路の地図で関心のある学問や仕事への経路を複数調べよう。",
+    "learned": "どの学問・進路の可能性を見つけた？",
+    "evidence": "どんな情報を比較し、何が未確認だった？",
+    "next": "次に調べたい学校・学び・体験は？",
+    "routes": [
+      "path",
+      "path-fields",
+      "path-field",
+      "path-routes",
+      "path-plan",
+      "path-compare",
+      "path-sources",
+      "job",
+      "life-qualifications",
+      "life-qualification"
+    ]
+  },
+  "senior-fields": {
+    "task": "進路の地図で学問・進学・仕事の複数の選択肢を検討しよう。",
+    "learned": "調べた学問・進路と関心のつながりは？",
+    "evidence": "情報源、条件、確認が必要な点は何か？",
+    "next": "次の調査や体験の計画は？",
+    "routes": [
+      "path",
+      "path-fields",
+      "path-field",
+      "path-routes",
+      "path-plan",
+      "path-compare",
+      "path-sources",
+      "job",
+      "life-qualifications",
+      "life-qualification"
+    ]
+  },
+  "senior-work": {
+    "task": "未来の仕事図鑑からAI社会の二つの職業を調べ、技術的可能性と実際の導入を区別しよう。",
+    "learned": "検討した職業と作業の変化は？",
+    "evidence": "根拠、責任、リスク、未確認点は？",
+    "next": "どんな情報で仮説を検証したい？",
+    "routes": [
+      "future",
+      "future-series",
+      "future-job",
+      "future-imagined",
+      "future-skills",
+      "future-sources",
+      "future-meeting",
+      "future-meetings",
+      "future-meeting-result",
+      "job"
+    ]
+  },
+  "senior-life": {
+    "task": "生活設計の教材から一つ選び、複数の条件や制度を確認しよう。",
+    "learned": "取り上げた生活・働き方の課題は？",
+    "evidence": "比較した条件と、公式資料で確認すべきことは？",
+    "next": "進路や生活のために次に調べたいことは？",
+    "routes": [
+      "life",
+      "life-qualifications",
+      "life-qualification",
+      "life-monthly",
+      "life-study",
+      "life-history",
+      "life-rights",
+      "life-right",
+      "life-sources",
+      "path"
+    ]
+  },
+  "senior-map": {
+    "task": "未来マップで仕事同士の関係と学びの計画をまとめ、発表用マップを確認しよう。",
+    "learned": "選んだ職業と社会でのつながりは？",
+    "evidence": "つながりを考えた根拠や別の可能性は？",
+    "next": "これからの調査・学習計画は？",
+    "routes": [
+      "career-map",
+      "library",
+      "job",
+      "study",
+      "interests"
+    ]
+  }
+};
+export function guideReflection(s,id){const r=cleanCareerGuide(s).reflections?.[id]||{};return {learned:r.learned||"",evidence:r.evidence||"",next:r.next||""};}
+export function updateGuideReflection(s,id,key,value){
+ if(!guideCourse(id)||!["learned","evidence","next"].includes(key)||typeof value!=="string")return s;
+ const r={...guideReflection(s,id),[key]:value.slice(0,REFLECTION_LIMIT)};
+ return cleanCareerGuide({...s,reflections:{...s.reflections,[id]:r}});
+}
+export function completeGuide(s,id){
+ const c=guideCourse(id);if(!c)return s;
+ const p=guideProgress(s,c.stage);
+ if(p.done.includes(id))return s;
+ return toggleGuideDone(s,id);
+}
+export function guidePortfolio(s,stage){
+ const g=guideStage(stage);if(!g)return null;
+ const p=guideProgress(s,g.id);
+ const courses=g.courses.map(c=>{const reflection=guideReflection(s,c.id);return {...c,done:p.done.includes(c.id),reflection,hasReflection:Object.values(reflection).some(v=>v.trim())};});
+ return {stage:g.id,label:g.label,courses,done:courses.filter(c=>c.done).length,written:courses.filter(c=>c.hasReflection).length};
+}
+export function guideReturnAllowed(id,route){
+ const prompt=GUIDE_PROMPTS[id];
+ if(!guideCourse(id)||typeof route!=="string")return false;
+ return !!prompt?.routes.includes(route.split("/")[0]);
 }
