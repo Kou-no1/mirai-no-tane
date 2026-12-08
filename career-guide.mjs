@@ -1,3 +1,4 @@
+import {WORK_LAB_GUIDE} from "./work-lab.mjs";
 // Developmental recommendations, not official grade-specific curriculum assignments.
 export const CAREER_GUIDE=[
   {
@@ -571,5 +572,6 @@ export function guidePortfolio(s,stage){
 export function guideReturnAllowed(id,route){
  const prompt=GUIDE_PROMPTS[id];
  if(!guideCourse(id)||typeof route!=="string")return false;
+ if(route.startsWith("work-task/"))return WORK_LAB_GUIDE[id]===route.split("/")[1];
  return !!prompt?.routes.includes(route.split("/")[0]);
 }
