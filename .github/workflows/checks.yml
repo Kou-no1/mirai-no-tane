@@ -49,3 +49,27 @@ jobs:
       - run: node tests/browser/deep-smoke.mjs
 
       - run: node tests/browser/career-entry-smoke.mjs
+
+
+  cta-evidence:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm install --no-save --no-package-lock playwright@1.56.1
+      - run: npx playwright install --with-deps chromium
+      - name: Prepare pre-v2.3 baseline (Phase 9B)
+        run: |
+          git fetch --no-tags --depth=1 origin 01fd959a3035f642f3b93d9c7e612cd02bead2d8
+          git worktree add --detach "$RUNNER_TEMP/mirai-cta-before" 01fd959a3035f642f3b93d9c7e612cd02bead2d8
+      - run: node tests/browser/cta-capture.mjs "$RUNNER_TEMP/mirai-cta-before" "$RUNNER_TEMP/mirai-cta-evidence"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: mirai-cta-before-after
+          path: ${{ runner.temp }}/mirai-cta-evidence/
+          if-no-files-found: warn
+          retention-days: 30
