@@ -57,6 +57,7 @@ jobs:
       - run: node tests/browser/nature-lab-smoke.mjs
       - run: node tests/browser/career-tour-smoke.mjs
       - run: node tests/browser/town-stations-smoke.mjs
+      - run: node tests/browser/town-tickets-smoke.mjs
 
 
   cta-evidence:

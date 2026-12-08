@@ -37,3 +37,13 @@ export function suggestedTour(state){
  const progress=tourProgress(state,t.id);
  return {tour:t,progress,next:progress.stops.find(p=>!p.done)||null,saved:!!state?.careerTour?.results?.[t.id]};
 }
+
+export const stationForRoute=route=>STATION_ACTIVITIES.find(a=>a.route===route)?.place||null;
+const normalize=v=>String(v??"").normalize("NFKC").toLowerCase().replace(/[\u30a1-\u30f6]/g,c=>String.fromCharCode(c.charCodeAt(0)-0x60));
+export function filterStationActivities(state,getJob,query="",district="all",status="all"){
+ const words=normalize(query).trim().split(/\s+/).filter(Boolean);
+ return STATION_ACTIVITIES.map(a=>{
+  const p=PLACES.find(p=>p.id===a.place),job=getJob(a.job),progress=sourceStatus(state,a.route);
+  return {...a,...progress,station:p,searchText:normalize([a.label,a.description,stationKindLabel(a.kind),job?.name,job?.kana,p?.name,p?.kana].join(" "))};
+ }).filter(a=>(district==="all"||a.station?.district===district)&&(status==="all"||status==="new"&&!a.done||status==="recorded"&&a.done)&&words.every(w=>a.searchText.includes(w))).sort((a,b)=>Number(a.done)-Number(b.done));
+}
