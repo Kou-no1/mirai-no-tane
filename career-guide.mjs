@@ -222,7 +222,7 @@ export function cleanCareerGuide(raw){
   const source=raw?.reflections?.[c.id];
   if(!source||typeof source!=="object")continue;
   const record={};
-  for(const key of ["learned","evidence","next"]){const v=source[key];if(typeof v==="string"&&v.trim())record[key]=v.slice(0,REFLECTION_LIMIT);}
+  for(const key of ["learned","evidence","next"]){const v=typeof source[key]==="string"?source[key].slice(0,REFLECTION_LIMIT):"";if(v.trim())record[key]=v;}
   if(Object.keys(record).length)reflections[c.id]=record;
  }
  return Object.keys(reflections).length?{stages,reflections}:{stages};
@@ -231,12 +231,12 @@ export function guideProgress(s,stage){return cleanCareerGuide(s).stages[stage]|
 export function startGuide(s,id){
  const c=guideCourse(id);if(!c)return s;
  const p=guideProgress(s,c.stage);
- return cleanCareerGuide({stages:{...s.stages,[c.stage]:{...p,last:c.id}}});
+ return cleanCareerGuide({...s,stages:{...s.stages,[c.stage]:{...p,last:c.id}}});
 }
 export function toggleGuideDone(s,id){
  const c=guideCourse(id);if(!c)return s;
  const p=guideProgress(s,c.stage),done=p.done.includes(id)?p.done.filter(x=>x!==id):[...p.done,id];
- return cleanCareerGuide({stages:{...s.stages,[c.stage]:{...p,done}}});
+ return cleanCareerGuide({...s,stages:{...s.stages,[c.stage]:{...p,done}}});
 }
 export function nextGuideCourse(s,stage){
  const g=guideStage(stage);if(!g)return null;
