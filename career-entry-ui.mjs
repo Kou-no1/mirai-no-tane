@@ -1,3 +1,4 @@
+import {workResultsForJob,describeWorkResult} from "./work-lab.mjs";
 import {ENTRY_CARDS,INTEREST_CARDS} from "./career-entry-data.mjs";
 import {MAP_LIMIT,mapPairs,changeMapJob,editMap,mapSummary} from "./career-map.mjs";
 import {visualMarkup,hasVisual} from "./visuals.mjs";
@@ -27,6 +28,10 @@ export function createCareerEntryUI({main,esc,page,getJobs,getJob,getStage,getSt
   const info=mapSummary(getState().careerMap);
   return '<section class="card career-section"><h2>'+word("じぶんの みらいマップ","自分の未来マップ")+'</h2><p>職業を最大4件選び、仕事同士のつながりと今からの学びを考えよう。</p><p>選んだ職業：'+info.jobs+'件 ／ 記録したつながり：'+info.connections+'件</p><div class="row">'+link("#career-map",info.jobs?"未来マップの続きを考える →":"未来マップをつくる →","career-secondary")+link("#career-map-paper","発表用マップを見る →","career-secondary")+link("#career-map-sheet","白紙ワークシート →","career-secondary")+'</div></section>';
  }
+ function relatedWork(id,print=false){
+  const items=workResultsForJob(getState().workLab,id);if(!items.length)return "";
+  return '<div class="career-map-work"><strong>体験した仕事の記録（最新の確認結果）</strong>'+items.map(({task,result})=>{const d=describeWorkResult(task.id,result);return '<div class="career-map-work-item"><p>'+esc(d.title)+'</p><small>'+esc(d.metric)+'</small>'+(print?"":link("#work-report/"+task.id,"体験レポートを見る →","career-map-work-link"))+'</div>';}).join("")+'</div>';
+ }
  function map(){
   const s=getState().careerMap;
   main.innerHTML=link("#home","← ホーム","future-back")+page(word("じぶんの みらいマップ","自分の未来マップ"),word("きになる しごとを つないでみよう。","職業をつなぎ、社会で協力する関係と自分の学びを考える。進路の判定ではありません。"))+
@@ -38,7 +43,7 @@ export function createCareerEntryUI({main,esc,page,getJobs,getJob,getStage,getSt
    const choices=q?searchJobs(all,q).slice(0,12):[...new Set([...getState().favorites.slice(0,8),"teacher","vet","baker","architect","farmer","developer"])].map(getJob).filter(Boolean).slice(0,12);
    main.querySelector("#career-map-count").textContent=v.jobs.length+" / "+MAP_LIMIT+"件";
    main.querySelector("#career-map-limit").textContent=v.jobs.length>=MAP_LIMIT?"4件選んでいます。新しい職業を加えるには一つ外してください。":"";showStorage();
-   main.querySelector("#career-map-selected").innerHTML=v.jobs.length?'<div class="career-map-nodes">'+v.jobs.map(id=>'<article>'+exampleImage(id)+'<b>'+title(getJob(id))+'</b>'+link("#job/"+id,"図鑑を読む →")+'<button type="button" data-map-job="'+esc(id)+'" aria-label="'+esc(getJob(id).name)+'を外す">外す ×</button></article>').join("")+'</div>':"<p>下の候補から好きな仕事を選ぼう。</p>";
+   main.querySelector("#career-map-selected").innerHTML=v.jobs.length?'<div class="career-map-nodes">'+v.jobs.map(id=>'<article>'+exampleImage(id)+'<b>'+title(getJob(id))+'</b>'+link("#job/"+id,"図鑑を読む →")+relatedWork(id)+'<button type="button" data-map-job="'+esc(id)+'" aria-label="'+esc(getJob(id).name)+'を外す">外す ×</button></article>').join("")+'</div>':"<p>下の候補から好きな仕事を選ぼう。</p>";
    main.querySelector("#career-map-options").innerHTML=choices.map(j=>'<button type="button" data-map-job="'+esc(j.id)+'" aria-pressed="'+v.jobs.includes(j.id)+'" '+(!v.jobs.includes(j.id)&&v.jobs.length>=MAP_LIMIT?"disabled":"")+'>'+title(j)+'<small>'+(v.jobs.includes(j.id)?"選択済み":"＋ 選ぶ")+'</small></button>').join("")||"<p>別の言葉で探してみよう。</p>";
    main.querySelector("#career-map-pairs").innerHTML=mapPairs(v.jobs).map(p=>'<div class="career-map-pair"><label for="pair-'+esc(p.key)+'">'+title(getJob(p.a))+' ↔ '+title(getJob(p.b))+'</label><textarea id="pair-'+esc(p.key)+'" data-map-pair="'+esc(p.key)+'" rows="2" maxlength="240" placeholder="どう協力する？">'+esc(v.links[p.key]||"")+'</textarea></div>').join("")||"<p>2件以上選ぶと、つながりを書けます。</p>";
   }
@@ -51,7 +56,7 @@ export function createCareerEntryUI({main,esc,page,getJobs,getJob,getStage,getSt
   const v=getState().careerMap,info=mapSummary(v),pairs=mapPairs(v.jobs);
   const name=id=>title(getJob(id));
   const lines=(n=2)=>'<div class="career-paper-lines" aria-hidden="true">'+Array.from({length:n},()=>'<i></i>').join("")+'</div>';
-  const fields=blank?Array.from({length:4},(_,i)=>'<article class="career-paper-job"><strong>しごと '+(i+1)+'</strong>'+lines(2)+'</article>').join(""):v.jobs.map(id=>'<article class="career-paper-job">'+exampleImage(id)+'<strong>'+name(id)+'</strong><p>'+esc(getJob(id).summary)+'</p></article>').join("");
+  const fields=blank?Array.from({length:4},(_,i)=>'<article class="career-paper-job"><strong>しごと '+(i+1)+'</strong>'+lines(2)+'</article>').join(""):v.jobs.map(id=>'<article class="career-paper-job">'+exampleImage(id)+'<strong>'+name(id)+'</strong><p>'+esc(getJob(id).summary)+'</p>'+relatedWork(id,true)+'</article>').join("");
   const written=blank?Array.from({length:3},(_,i)=>'<article class="career-paper-link"><h3>つながり '+(i+1)+'： ＿＿＿＿＿＿ ↔ ＿＿＿＿＿＿</h3>'+lines(2)+'</article>').join(""):pairs.map(p=>'<article class="career-paper-link"><h3>'+name(p.a)+' ↔ '+name(p.b)+'</h3><p>'+esc(v.links[p.key]?.trim()||"これから考える")+'</p></article>').join("");
   main.innerHTML='<div class="no-print career-paper-toolbar">'+link("#career-map","← 未来マップに戻る","future-back")+'<h2>A4印刷プレビュー</h2><p>ブラウザーの印刷画面でPDF保存もできます。長い記録は複数ページになる場合があります。</p><div class="row"><button type="button" class="primary" id="career-map-print">印刷・PDF保存</button>'+link(blank?"#career-map-paper":"#career-map-sheet",blank?"自分のマップを見る →":"白紙を印刷する →","career-secondary")+'</div></div><article class="career-paper'+(blank?" career-paper-blank":"")+'"><div class="career-paper-heading"><div class="eyebrow">MANABITANE / CAREER EXPLORER</div><h1>'+ (blank?"わたしの未来マップ・ワークシート":"わたしの未来マップ")+'</h1><p>'+ (blank?"気になる仕事を選び、どんな場面でつながるか考えよう。":"気になる職業 "+info.jobs+"件 ／ 自分で考えたつながり "+info.connections+"件")+'</p><p>進路や適性を決めるものではありません。記録に名前・連絡先などは不要です。</p></div><section><h2>1. 気になる仕事</h2><div class="career-paper-jobs">'+(fields||"<p>まだ職業を選んでいません。未来マップで選びましょう。</p>")+'</div></section><section><h2>2. 仕事同士のつながり</h2><p>自分で考えた協力の場面・理由</p>'+ (written||"<p>2件以上の仕事を選ぶと、つながりを記録できます。</p>")+'</section><section><h2>3. 今からできる学び</h2><div class="career-paper-reflection">'+(blank?lines(4):'<p>'+esc(v.reflection.trim()||"これから考える")+'</p>')+'</div></section><p class="career-paper-foot">まなびたね｜みらいのたね。掲載画像はAI制作イラストです。仕事の関係は学習者の考察で、事実と区別して調べましょう。</p></article>';
   main.querySelector("#career-map-print").addEventListener("click",()=>window.print());

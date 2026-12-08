@@ -1,4 +1,5 @@
-import {WORK_GROUPS,WORK_TASKS,workTask,workGroup,workGroupForJob,labDraft,updateLab,checkLab,evaluateWork,labSummary,LESSON_TAGS,LAB_NOTE_LIMIT} from "./work-lab.mjs";
+import {MAP_LIMIT} from "./career-map.mjs";
+import {WORK_GROUPS,WORK_TASKS,workTask,workGroup,workGroupForJob,labDraft,updateLab,checkLab,evaluateWork,labSummary,LESSON_TAGS,LAB_NOTE_LIMIT,guideCourseForTask,savedWorkResult} from "./work-lab.mjs";
 export function createWorkLabUI({main,esc,page,getJob,getStage,getState,setState,art,title,missing,storageOK,say}){
  const low=()=>["p12","p34"].includes(getStage()),word=(a,b)=>low()?a:b;
  const link=(href,label,cls="")=>'<a href="'+href+'" class="'+cls+'">'+esc(label)+'</a>';
@@ -43,6 +44,11 @@ export function createWorkLabUI({main,esc,page,getJob,getStage,getState,setState
   }
   return '<p class="lab-live" aria-live="polite">活動時間：<strong>'+e.minutes+'</strong> / '+t.budget+'分 <span>'+(e.within?"時間内":"時間を超えています")+'</span></p><div class="lab-checks">'+t.required.map(tag=>'<span>'+(e.tags.includes(tag)?"✓ あり：":"○ まだ：")+esc(LESSON_TAGS[tag])+'</span>').join("")+'</div>'+t.phases.map((phase,i)=>'<fieldset class="lab-phase"><legend>'+esc(phase.label)+'：ひとつ選ぶ</legend><div class="lab-choice-grid">'+phase.options.map(o=>btn(o.label+"（"+o.minutes+"分）"+(d.selections[i]===o.id?" ✓":""),"choose",'data-index="'+i+'" data-value="'+esc(o.id)+'" aria-pressed="'+(d.selections[i]===o.id)+'"',"lab-choice")).join("")+'</div></fieldset>').join("");
  }
+ function resultActions(t,printLink=true){
+  const s=getState(),g=workGroup(t.group),course=guideCourseForTask(t.id),selected=s.careerMap.jobs.includes(g.job),full=s.careerMap.jobs.length>=MAP_LIMIT;
+  const map=selected?link("#career-map","✓ 未来マップに追加済み・開く →","career-secondary"):full?link("#career-map","未来マップは上限・見直す →","career-secondary"):'<button type="button" class="career-secondary" data-action="map-add" data-id="'+esc(g.job)+'">この仕事を未来マップに追加 →</button>';
+  return '<div class="lab-result-actions no-print"><h3>体験を次の学びにつなげる</h3><div class="row">'+(printLink?link("#work-report/"+t.id,"体験レポートを印刷する →","guide-primary"):"")+map+(course?link("#career-reflect/"+course,"学習ポートフォリオに結びつける →","career-secondary"):"")+'</div><p class="muted">振り返り画面で体験作品を保存できます。</p></div>';
+ }
  function checkedPlan(t,result){
   if(t.type==="shelf")return '<div class="lab-snapshot"><strong>選んだ本の順番</strong>'+orderPreview(t,result)+'</div>';
   if(t.type==="route")return '<div class="lab-snapshot"><strong>選んだ訪問順</strong><p>S → '+result.selections.map(esc).join(" → ")+' → S</p>'+orderPreview(t,result)+'</div>';
@@ -65,7 +71,7 @@ export function createWorkLabUI({main,esc,page,getJob,getStage,getState,setState
    $("#lab-controls").innerHTML=controls(t,p);
    $("#lab-check").disabled=!e.ready;
    $("#lab-condition").textContent=e.ready?"結果を確認できます。条件が合わない場合も考え直せます。":t.type==="lesson"?"導入・活動・振り返りを一つずつ選ぼう。":"すべてのカードを選ぶと結果を確認できます。";
-   $("#lab-result").innerHTML=r?'<article class="card lab-feedback"><div class="eyebrow">LAST CHECK / '+esc(r.date||"確認日未記録")+'</div><h2>前回確認した結果'+(same?"（今の計画）":"（編集前の計画）")+'</h2>'+checkedPlan(t,r)+explanation(t,r)+'<p class="lab-saved-note">記録した考え： '+esc(r.reflection||"未記入")+'</p></article>':"";
+   $("#lab-result").innerHTML=r?'<article class="card lab-feedback"><div class="eyebrow">LAST CHECK / '+esc(r.date||"確認日未記録")+'</div><h2>前回確認した結果'+(same?"（今の計画）":"（編集前の計画）")+'</h2>'+checkedPlan(t,r)+explanation(t,r)+'<p class="lab-saved-note">記録した考え： '+esc(r.reflection||"未記入")+'</p>'+resultActions(t)+'</article>':"";
    status();
   }
   main.querySelector(".lab-workspace").addEventListener("click",e=>{
@@ -81,7 +87,13 @@ export function createWorkLabUI({main,esc,page,getJob,getStage,getState,setState
  }
  function records(){
   const s=state(),entries=WORK_TASKS.filter(t=>s.results[t.id]);
-  main.innerHTML=back("#work-lab","おしごと体験ラボ")+page("おしごとラボの記録","最後に確認した計画と振り返り。仕事の適性や成績を表すものではありません。")+(entries.map(t=>{const r=s.results[t.id],g=workGroup(t.group);return '<article class="card lab-feedback"><small>'+esc(r.date)+' / '+title(getJob(g.job))+'</small><h2>'+esc(getName(t))+'</h2>'+checkedPlan(t,r)+explanation(t,r)+'<p class="lab-saved-note">自分の考え： '+esc(r.reflection||"未記入")+'</p>'+link("#work-task/"+t.id,"もう一度考える →","career-secondary")+'</article>';}).join("")||'<p>まだ確認した結果はありません。仕事体験を始めてみよう。</p>')+link("#work-lab","課題を選ぶ →","guide-primary");
+  main.innerHTML=back("#work-lab","おしごと体験ラボ")+page("おしごとラボの記録","最後に確認した計画と振り返り。仕事の適性や成績を表すものではありません。")+(entries.map(t=>{const r=s.results[t.id],g=workGroup(t.group);return '<article class="card lab-feedback"><small>'+esc(r.date)+' / '+title(getJob(g.job))+'</small><h2>'+esc(getName(t))+'</h2>'+checkedPlan(t,r)+explanation(t,r)+'<p class="lab-saved-note">自分の考え： '+esc(r.reflection||"未記入")+'</p>'+link("#work-task/"+t.id,"もう一度考える →","career-secondary")+resultActions(t)+'</article>';}).join("")||'<p>まだ確認した結果はありません。仕事体験を始めてみよう。</p>')+link("#work-lab","課題を選ぶ →","guide-primary");
  }
- return {hub,task,records,panel,recordPanel};
+ function report(id){
+  const t=workTask(id),r=savedWorkResult(state(),id);if(!t||!r)return missing();
+  const g=workGroup(t.group);
+  main.innerHTML='<div class="no-print lab-report-toolbar">'+back("#work-records","体験の記録")+page("A4体験レポート","最後に確認した計画を印刷・PDF保存できます。編集途中の内容ではありません。印刷前に個人情報の有無を確認してください。")+'<button id="lab-report-print" type="button" class="guide-primary">印刷・PDF保存</button></div><article class="lab-report-paper"><div class="lab-report-heading"><div class="eyebrow">MANABITANE / WORK LAB</div><h1>'+esc(t.name)+'</h1><p>職業：'+title(getJob(g.job))+' ／ '+esc(t.level)+' ／ 確認日：'+esc(r.date||"未記録")+'</p><p>架空の学習条件に基づく体験レポート。実際の仕事の手順・成績・適性を示すものではありません。</p></div><section><h2>今回の課題</h2><p>'+esc(t.intro)+'</p></section><section><h2>自分で考えた計画</h2>'+checkedPlan(t,r)+'</section><section><h2>結果と考え方</h2>'+explanation(t,r)+'</section><section><h2>自分の振り返り</h2><p>'+esc(t.question)+'</p><p class="lab-saved-note">'+esc(r.reflection||"未記入")+'</p></section><p class="lab-report-foot">まなびたね｜みらいのたね</p></article>'+resultActions(t,false);
+  main.querySelector("#lab-report-print").addEventListener("click",()=>window.print());
+ }
+ return {hub,task,records,panel,recordPanel,report};
 }

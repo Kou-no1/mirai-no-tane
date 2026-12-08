@@ -1,4 +1,4 @@
-import {WORK_LAB_GUIDE} from "./work-lab.mjs";
+import {WORK_LAB_GUIDE,cleanLabResult,savedWorkResult} from "./work-lab.mjs";
 // Developmental recommendations, not official grade-specific curriculum assignments.
 export const CAREER_GUIDE=[
   {
@@ -226,7 +226,12 @@ export function cleanCareerGuide(raw){
   for(const key of ["learned","evidence","next"]){const v=typeof source[key]==="string"?source[key].slice(0,REFLECTION_LIMIT):"";if(v.trim())record[key]=v;}
   if(Object.keys(record).length)reflections[c.id]=record;
  }
- return Object.keys(reflections).length?{stages,reflections}:{stages};
+ const workEvidence={};
+ for(const [id,taskId] of Object.entries(WORK_LAB_GUIDE)){
+  const record=raw?.workEvidence?.[id];if(record?.taskId!==taskId)continue;
+  const result=cleanLabResult(taskId,record);if(result)workEvidence[id]={taskId,...result};
+ }
+ return {stages,...(Object.keys(reflections).length?{reflections}:{}),...(Object.keys(workEvidence).length?{workEvidence}:{})};
 }
 export function guideProgress(s,stage){return cleanCareerGuide(s).stages[stage]||{last:"",done:[]};}
 export function startGuide(s,id){
@@ -566,12 +571,28 @@ export function completeGuide(s,id){
 export function guidePortfolio(s,stage){
  const g=guideStage(stage);if(!g)return null;
  const p=guideProgress(s,g.id);
- const courses=g.courses.map(c=>{const reflection=guideReflection(s,c.id);return {...c,done:p.done.includes(c.id),reflection,hasReflection:Object.values(reflection).some(v=>v.trim())};});
- return {stage:g.id,label:g.label,courses,done:courses.filter(c=>c.done).length,written:courses.filter(c=>c.hasReflection).length};
+ const courses=g.courses.map(c=>{const reflection=guideReflection(s,c.id);return {...c,done:p.done.includes(c.id),reflection,workEvidence:guideWorkEvidence(s,c.id),hasReflection:Object.values(reflection).some(v=>v.trim())};});
+ return {stage:g.id,label:g.label,courses,done:courses.filter(c=>c.done).length,written:courses.filter(c=>c.hasReflection).length,attached:courses.filter(c=>c.workEvidence).length};
 }
 export function guideReturnAllowed(id,route){
  const prompt=GUIDE_PROMPTS[id];
  if(!guideCourse(id)||typeof route!=="string")return false;
  if(route.startsWith("work-task/"))return WORK_LAB_GUIDE[id]===route.split("/")[1];
  return !!prompt?.routes.includes(route.split("/")[0]);
+}
+
+export function guideWorkEvidence(s,id){
+ const taskId=WORK_LAB_GUIDE[id],record=s?.workEvidence?.[id];if(typeof taskId!=="string"||record?.taskId!==taskId)return null;
+ const result=cleanLabResult(taskId,record);return result?{taskId,...result}:null;
+}
+export function attachGuideWork(s,id,workLab){
+ const taskId=WORK_LAB_GUIDE[id];if(!guideCourse(id)||typeof taskId!=="string")return s;
+ const result=savedWorkResult(workLab,taskId);if(!result)return s;
+ const record={taskId,...result};
+ if(JSON.stringify(guideWorkEvidence(s,id))===JSON.stringify(record))return s;
+ return cleanCareerGuide({...s,workEvidence:{...s.workEvidence,[id]:record}});
+}
+export function removeGuideWork(s,id){
+ if(!guideWorkEvidence(s,id))return s;
+ const evidence={...s.workEvidence};delete evidence[id];return cleanCareerGuide({...s,workEvidence:evidence});
 }

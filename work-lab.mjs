@@ -458,3 +458,28 @@ export function labSummary(s){
  const clean=cleanWorkLab(s);
  return {checked:Object.keys(clean.results).length,met:WORK_TASKS.filter(t=>clean.results[t.id]&&evaluateWork(t.id,clean.results[t.id]).met).length,total:WORK_TASKS.length};
 }
+
+export function cleanLabResult(id,raw){
+ const t=workTask(id);if(!t||!raw||typeof raw!=="object")return null;
+ const p=cleanLabDraft(t,raw);return evaluateWork(id,p).ready?{...p,date:text(raw.date,40)}:null;
+}
+export function savedWorkResult(s,id){return cleanLabResult(id,s?.results?.[id]);}
+export function guideCourseForTask(taskId){return Object.keys(WORK_LAB_GUIDE).find(id=>WORK_LAB_GUIDE[id]===taskId)||null;}
+export function workResultsForJob(s,job){
+ return WORK_TASKS.filter(t=>workGroup(t.group)?.job===job).flatMap(t=>{const result=savedWorkResult(s,t.id);return result?[{task:t,result}]:[];});
+}
+export function describeWorkResult(id,raw){
+ const t=workTask(id),r=cleanLabResult(id,raw);if(!t||!r)return null;
+ const e=evaluateWork(id,r);let plan="",metric="";
+ if(t.type==="shelf"){
+  plan=r.selections.map(id=>{const b=t.items.find(x=>x.id===id);return String(b.code).padStart(2,"0")+(b.section?"-"+b.section:"")+" "+b.label;}).join(" → ");
+  metric="棚のルールと同じ位置にある本 "+e.correct+" / "+e.total+"冊";
+ }else if(t.type==="route"){
+  plan="S → "+r.selections.join(" → ")+" → S";
+  metric="移動距離 "+e.distance+"ポイント（条件を満たす最短例 "+e.bestDistance+"ポイント）／"+(e.conditions?"依頼条件を満たした":"依頼条件を見直す");
+ }else{
+  plan=t.phases.map((p,i)=>{const o=p.options.find(x=>x.id===r.selections[i]);return p.label+"："+o.label+"（"+o.minutes+"分）";}).join(" → ");
+  metric="活動時間 "+e.minutes+" / "+e.budget+"分／"+(e.met?"今回の学習条件を満たした":"時間・学び方の条件を見直す");
+ }
+ return {taskId:id,title:t.name,job:workGroup(t.group).job,plan,metric,reflection:r.reflection,date:r.date};
+}
