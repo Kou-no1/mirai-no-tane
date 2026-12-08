@@ -14,7 +14,7 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
-      - run: node --check app.mjs && node --check core.mjs && node --check compass-v3.mjs && node --check compass-bank.mjs && node --check learning-map.mjs && node --check adventure-data.mjs && node --check adventure.mjs && node --check town-art.mjs && node --check visuals.mjs && node --check visual-manifest.mjs && node --check practice-games.mjs && node --check career-simulations.mjs && node --check school-data.mjs && node --check school.mjs && node --check school-ui.mjs && node --check path-data.mjs && node --check path-state.mjs && node --check path-ui.mjs && node --check life-data.mjs && node --check life-state.mjs && node --check life-ui.mjs && node --check future-data.mjs && node --check future-ui.mjs && node --check future-meeting-data.mjs && node --check future-meeting.mjs && node --check future-meeting-ui.mjs && node --check future-studio-data.mjs && node --check future-studio.mjs && node --check future-studio-ui.mjs && node --check future-classroom-data.mjs && node --check future-classroom-ui.mjs && node --check job-deep-data.mjs && node --check job-deep-ui.mjs && node --check job-deep-visuals.mjs && node --check tools/export-deep-art.mjs && node --check career-entry-data.mjs && node --check career-entry-ui.mjs && node --check career-map.mjs && node --check career-guide.mjs && node --check career-guide-ui.mjs && node --check work-lab.mjs && node --check work-lab-ui.mjs && node --check career-tour.mjs && node --check career-tour-ui.mjs && node --check town-stations.mjs && node --check town-stations-ui.mjs && node --check sw.js
+      - run: node --check app.mjs && node --check core.mjs && node --check compass-v3.mjs && node --check compass-bank.mjs && node --check learning-map.mjs && node --check adventure-data.mjs && node --check adventure.mjs && node --check town-art.mjs && node --check visuals.mjs && node --check visual-manifest.mjs && node --check practice-games.mjs && node --check career-simulations.mjs && node --check school-data.mjs && node --check school.mjs && node --check school-ui.mjs && node --check path-data.mjs && node --check path-state.mjs && node --check path-ui.mjs && node --check life-data.mjs && node --check life-state.mjs && node --check life-ui.mjs && node --check future-data.mjs && node --check future-ui.mjs && node --check future-meeting-data.mjs && node --check future-meeting.mjs && node --check future-meeting-ui.mjs && node --check future-studio-data.mjs && node --check future-studio.mjs && node --check future-studio-ui.mjs && node --check future-classroom-data.mjs && node --check future-classroom-ui.mjs && node --check job-deep-data.mjs && node --check job-deep-ui.mjs && node --check job-deep-visuals.mjs && node --check tools/export-deep-art.mjs && node --check career-entry-data.mjs && node --check career-entry-ui.mjs && node --check career-map.mjs && node --check career-guide.mjs && node --check career-guide-ui.mjs && node --check work-lab.mjs && node --check work-lab-ui.mjs && node --check career-tour.mjs && node --check career-tour-ui.mjs && node --check town-stations.mjs && node --check town-stations-ui.mjs && node --check town-passport.mjs && node --check town-passport-ui.mjs && node --check sw.js
       - run: node --check tools/audit-images.mjs
       - run: node tools/audit-images.mjs
       - run: node tools/audit-visuals.mjs
@@ -58,6 +58,16 @@ jobs:
       - run: node tests/browser/career-tour-smoke.mjs
       - run: node tests/browser/town-stations-smoke.mjs
       - run: node tests/browser/town-tickets-smoke.mjs
+      - run: node tests/browser/town-passport-smoke.mjs
+        env:
+          MIRAI_TOWN_EVIDENCE: ${{ runner.temp }}/mirai-town-evidence
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: mirai-town-preview
+          path: ${{ runner.temp }}/mirai-town-evidence/
+          if-no-files-found: warn
+          retention-days: 30
 
 
   cta-evidence:
