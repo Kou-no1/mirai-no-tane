@@ -36,19 +36,8 @@ export function createCareerTourUI({main,esc,page,getState,setState,getJob,getSt
   main.querySelector("#tour-save").addEventListener("click",()=>{const s=state(),next=saveTour(s,id,new Date().toLocaleDateString("ja-JP"));if(next===s.careerTour)return;setState(next);draw();onRecorded(id);const result=main.querySelector("#tour-result");result.setAttribute("tabindex","-1");result.focus({preventScroll:true});result.scrollIntoView({block:"nearest",behavior:"instant"});});
   draw();
  }
- function collection(){
-  const all=collectionCards(state()),s=summary();let filter="all";
-  main.innerHTML=back("explore","しごと探検タウン")+page("職業カードコレクション","体験できる仕事を集めたカード図鑑。職業図鑑の閲覧と、体験の記録を区別して表示します。")+'<p class="tour-progress-label">体験記録のある職業 '+s.count+' / '+s.total+'種類</p><div class="row">'+link("town-passport","探検パスポートを開く →","career-secondary")+'</div><p class="tour-note">既存のミッション・操作ゲーム・設計ラボ・職業体験の保存記録を引き継ぎます。図鑑を読んだだけでは体験済みになりません。体験の記録は正解・適性・成績を示しません。</p><div class="row tour-filter" role="group" aria-label="職業カードを絞り込む">'+[["all","すべて"],["experienced","体験記録あり"],["discovered","図鑑を読んだ・未体験"],["new","これから"]].map(([v,l])=>button(l,"filter",'data-value="'+v+'" aria-pressed="'+(filter===v)+'"',"career-secondary")).join("")+'</div><p id="tour-collection-count" aria-live="polite"></p><div class="tour-collection-grid" id="tour-collection-grid"></div>';
-  function draw(){
-   const list=all.filter(c=>filter==="all"||filter==="experienced"&&c.completed||filter==="discovered"&&c.discovered&&!c.completed||filter==="new"&&!c.discovered&&!c.completed).sort((a,b)=>Number(!!b.completed)-Number(!!a.completed)||Number(b.discovered)-Number(a.discovered));
-   main.querySelector("#tour-collection-count").textContent=list.length+"種類";
-   main.querySelector("#tour-collection-grid").innerHTML=list.map(c=>{const j=getJob(c.job);return '<article class="card tour-collection-card">'+pic(j.id)+'<span class="tour-card-status">'+(c.completed?"✓ 体験記録あり":c.discovered?"図鑑を読んだ":"これから")+'</span><h2>'+title(j)+'</h2><p>体験記録 '+c.completed+' / '+c.activities.length+'件</p><div class="tour-activity-list">'+c.activities.map(a=>link(a.route,(a.done?"✓ ":"＋ ")+a.label+" →","career-secondary")).join("")+'</div>'+link("job/"+j.id,"職業図鑑を見る →","career-secondary")+'</article>';}).join("")||"<p>この条件のカードはまだありません。</p>";
-   main.querySelectorAll('[data-tour-action="filter"]').forEach(b=>b.setAttribute("aria-pressed",String(b.dataset.value===filter)));
-  }
-  main.querySelectorAll('[data-tour-action="filter"]').forEach(b=>b.addEventListener("click",()=>{filter=b.dataset.value;draw();}));draw();
- }
  function returnMarkup(route){
   const t=activeReturn(state(),route);return t?'<aside class="tour-return"><span>周遊中：'+esc(name(t))+'</span>'+link("career-tour/"+t.id,"ツアーに戻る →","career-secondary")+'</aside>':"";
  }
- return {panel,hub,tour,collection,returnMarkup};
+ return {panel,hub,tour,returnMarkup};
 }
