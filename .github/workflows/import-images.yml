@@ -84,6 +84,7 @@ jobs:
           node tests/browser/career-cards-smoke.mjs
           node tests/browser/town-projects-smoke.mjs
           node tests/browser/town-classroom-smoke.mjs
+          node tests/browser/learning-pathways-smoke.mjs
           node tests/browser/town-passport-smoke.mjs
       - name: Commit only validated image changes to main
         env:
