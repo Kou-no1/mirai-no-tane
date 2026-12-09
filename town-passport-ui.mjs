@@ -1,7 +1,7 @@
 import {passportOverview,savedTourReport} from "./town-passport.mjs";
 import {tourById,sourceByRoute} from "./career-tour.mjs";
 import {stationKindLabel} from "./town-stations.mjs";
-export function createTownPassportUI({main,esc,page,getState,getJob,missing}){
+export function createTownPassportUI({main,esc,page,getState,getJob,missing,projectRows=()=>""}){
  const link=(r,l,cls="career-secondary")=>'<a href="#'+r+'" class="'+cls+'">'+esc(l)+'</a>';
  const back=(r,l)=>link(r,"← "+l,"future-back");
  const jobName=id=>esc(getJob(id)?.name||id);
@@ -27,7 +27,7 @@ export function createTownPassportUI({main,esc,page,getState,getJob,missing}){
  function printBind(){main.querySelector("#passport-print").addEventListener("click",()=>window.print());}
  function passport(print=false){
   const p=passportOverview(getState());
-  const content='<div class="passport-metrics"><span>訪問施設 <b>'+p.town.visited+' / '+p.town.places+'</b></span><span>確認した体験 <b>'+p.town.checked+' / '+p.town.total+'</b></span><span>体験記録のある職業 <b>'+p.experienced+' / '+p.occupations+'</b></span><span>協力ミッションの記録 <b>'+p.recordedTours+' / '+p.tours.length+'</b></span></div><section class="passport-section"><h2>1. 訪問した施設</h2>'+zoneCards(p,print)+'</section><section class="passport-section"><h2>2. 周遊ツアーの記録</h2>'+tourRows(p,print)+'</section><section class="passport-section"><h2>3. 確認した体験</h2>'+activityRows(p,print)+'</section>';
+  const content='<div class="passport-metrics"><span>訪問施設 <b>'+p.town.visited+' / '+p.town.places+'</b></span><span>確認した体験 <b>'+p.town.checked+' / '+p.town.total+'</b></span><span>体験記録のある職業 <b>'+p.experienced+' / '+p.occupations+'</b></span><span>協力ミッションの記録 <b>'+p.recordedTours+' / '+p.tours.length+'</b></span></div><section class="passport-section"><h2>1. 訪問した施設</h2>'+zoneCards(p,print)+'</section><section class="passport-section"><h2>2. 周遊ツアーの記録</h2>'+tourRows(p,print)+'</section><section class="passport-section"><h2>3. 確認した体験</h2>'+activityRows(p,print)+'</section>'+projectRows(print);
   if(print){
    main.innerHTML=printToolbar("town-passport","現在の探検状況を印刷できます。個人の振り返り文章は含めません。記録が多い場合は複数ページになります。")+'<article class="passport-paper">'+head("探検記録の一覧","わたしのしごと探検パスポート")+content+'<p class="passport-foot">まなびたね｜みらいのたね</p></article>';printBind();return;
   }
