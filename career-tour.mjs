@@ -206,6 +206,210 @@ export const CAREER_TOURS=[
       }
     ],
     "reflection": "観察・研究・環境の計画をつなげると、どんなことを新しく調べたくなる？"
+  },
+  {
+    "id": "manufacturing",
+    "title": "使いやすい商品を届けよう",
+    "easy": "つかいやすい ものを とどけよう",
+    "theme": "ものづくりと経済",
+    "intro": "町の人が使いやすい商品を考えよう。設計、品質の確認、お店の計画をつなぎ、使う人の声も大切にする。別々の架空の商品や条件で練習し、共通する工夫を見つけよう。",
+    "stops": [
+      {
+        "source": "simulation/product",
+        "place": "factory",
+        "role": "使う人に合わせる",
+        "why": "材料やふたを選び、使いやすさと費用を比べる。"
+      },
+      {
+        "source": "game/sorting",
+        "place": "factory",
+        "role": "品質を確かめる",
+        "why": "練習用の測定値を比べ、確認が必要な部品を見つける。"
+      },
+      {
+        "source": "simulation/shop",
+        "place": "market",
+        "role": "販売を計画する",
+        "why": "架空のパン店で価格や仕入れ数、売れ残りを考える。"
+      }
+    ],
+    "questions": [
+      {
+        "label": "設計する人と品質を確かめる人は、どんな情報を共有するとよい？",
+        "options": [
+          [
+            "look",
+            "商品の色だけ"
+          ],
+          [
+            "criteria",
+            "商品の目的・確認する項目・測定の条件"
+          ],
+          [
+            "skip",
+            "確認しなくてもよいという思い込み"
+          ]
+        ],
+        "answer": "criteria",
+        "reason": "何を確かめるのかを共有すると、同じ条件で記録を比べ、気づいた点を設計に生かしやすくなる。実際の商品には個別の基準がある。"
+      },
+      {
+        "label": "お店で使う人の声を聞いたら、どう生かすとよい？",
+        "options": [
+          [
+            "feedback",
+            "困った点や希望を整理して、設計や品質の担当者に伝える"
+          ],
+          [
+            "profit",
+            "売上の数字だけを見て決める"
+          ],
+          [
+            "promise",
+            "確認していない性能を約束する"
+          ]
+        ],
+        "answer": "feedback",
+        "reason": "利用者の声と記録を伝えることで、設計や商品の案内を見直す材料になる。費用、使いやすさ、品質を合わせて考えよう。"
+      }
+    ],
+    "reflection": "ものを作る人・確かめる人・販売する人が協力すると、どんなよいことがある？"
+  },
+  {
+    "id": "resilience",
+    "title": "安心して暮らせる町を考えよう",
+    "easy": "あんしんして くらせる まち",
+    "theme": "地域と防災",
+    "intro": "町の安心を支える仕事を調べよう。水の観測、地域の防災、駅の案内から、情報の確かめ方と伝え方を考える。実際の災害時の行動を決める教材ではないよ。",
+    "stops": [
+      {
+        "source": "game/water-data",
+        "place": "cityhall",
+        "role": "変化を見つける",
+        "why": "架空の測定記録から確認が必要な値を見つける。"
+      },
+      {
+        "source": "mission/disaster-map",
+        "place": "cityhall",
+        "role": "地域の課題を考える",
+        "why": "防災を考えるときの地域情報や人への配慮を学ぶ。"
+      },
+      {
+        "source": "mission/railway-guide",
+        "place": "station",
+        "role": "分かりやすく伝える",
+        "why": "駅を利用する人の立場で案内の工夫を考える。"
+      }
+    ],
+    "questions": [
+      {
+        "label": "いつもと異なる測定値を見つけたとき、他の仕事の人に何を伝える？",
+        "options": [
+          [
+            "alarm",
+            "確かめる前に危険だと断定する"
+          ],
+          [
+            "omit",
+            "違う値を記録から消す"
+          ],
+          [
+            "evidence",
+            "測定した時・条件・値と、まだ確認できていない点"
+          ]
+        ],
+        "answer": "evidence",
+        "reason": "条件や不確かな点を分けて伝えると、関係者が追加確認を考えやすい。学習用の値で実際の安全性は判断できない。"
+      },
+      {
+        "label": "地域や駅の案内を考えるとき、どんな工夫が役立つ？",
+        "options": [
+          [
+            "small",
+            "小さい文字だけで説明する"
+          ],
+          [
+            "access",
+            "情報の出どころを確かめ、文字・音声など複数の方法を考える"
+          ],
+          [
+            "guess",
+            "確認していない情報も急いで伝える"
+          ]
+        ],
+        "answer": "access",
+        "reason": "利用する人によって必要な情報や伝わりやすい方法が違う。実際の緊急時には自治体や交通機関などの公式情報を確認する。"
+      }
+    ],
+    "reflection": "町の人に大切な情報が伝わるために、3つの仕事はどんな協力ができる？"
+  },
+  {
+    "id": "information",
+    "title": "町の発見をみんなに伝えよう",
+    "easy": "まちの はっけんを つたえよう",
+    "theme": "情報と文化",
+    "intro": "町の魅力を紹介する架空のデジタル展示を考えよう。資料を探す仕事、展示を考える仕事、アプリを改善する仕事の力を合わせる。",
+    "stops": [
+      {
+        "source": "mission/library-search",
+        "place": "library",
+        "role": "資料を探す",
+        "why": "目的に合う資料を探すための考え方を学ぶ。"
+      },
+      {
+        "source": "mission/museum-display",
+        "place": "library",
+        "role": "展示を考える",
+        "why": "見る人に分かりやすく情報を伝える工夫を考える。"
+      },
+      {
+        "source": "mission/software-bug",
+        "place": "studio",
+        "role": "使いやすくする",
+        "why": "アプリの不具合を調べて改善につなげる。"
+      }
+    ],
+    "questions": [
+      {
+        "label": "資料を探す人から展示を考える人へ、どんな情報を渡すとよい？",
+        "options": [
+          [
+            "source",
+            "資料の名前・出どころ・分かったこと・まだ不明なこと"
+          ],
+          [
+            "picture",
+            "見た目がよい資料だけ"
+          ],
+          [
+            "rumor",
+            "うわさを確かめずにまとめたもの"
+          ]
+        ],
+        "answer": "source",
+        "reason": "資料の出どころと内容を一緒に整理すると、展示を作る人も根拠を確かめられる。使う資料の権利にも注意する。"
+      },
+      {
+        "label": "デジタル展示の使いにくいところを見つけたら、どう伝える？",
+        "options": [
+          [
+            "blame",
+            "誰かのせいにする"
+          ],
+          [
+            "delete",
+            "理由を調べず展示を全部消す"
+          ],
+          [
+            "reproduce",
+            "どの画面で何をしたか、起きたことと期待したことを伝える"
+          ]
+        ],
+        "answer": "reproduce",
+        "reason": "操作と起きたことを具体的に伝えると、不具合や使いづらさを確認し、改善を考える助けになる。"
+      }
+    ],
+    "reflection": "町の魅力を正確に、分かりやすく伝えるため、3つの仕事は何を共有したい？"
   }
 ];
 export const TOUR_NOTE_LIMIT=600;
@@ -273,4 +477,12 @@ export function saveTour(state,id,date){
 export function activeReturn(state,route){
  const t=tourById(state?.careerTour?.active);
  return t?.stops.some(s=>s.source===route||(s.source.startsWith("work-task/")&&route==="work-report/"+s.source.split("/")[1]))?t:null;
+}
+
+export const TOUR_STAGE_RECOMMENDATIONS={p12:["food","learning"],p34:["food","resilience","information"],p56:["nature","manufacturing","information"],junior:["manufacturing","resilience","nature"],senior:["manufacturing","information","resilience"]};
+export function tourReport(state,id,blank=false){
+ const t=tourById(id);if(!t)return null;
+ const r=blank?null:state?.careerTour?.results?.[id];
+ if(!blank&&!r)return null;
+ return {id:t.id,title:t.title,intro:t.intro,stops:t.stops.map(s=>({role:s.role,why:s.why,job:sourceByRoute(s.source).job,activity:sourceByRoute(s.source).label})),questions:t.questions.map((q,i)=>({label:q.label,choices:q.options.map(o=>o[1]),selected:r?q.options.find(o=>o[0]===r.answers[i])?.[1]||"":""})),prompt:t.reflection,reflection:r?.reflection||"",date:r?.date||"",blank};
 }
