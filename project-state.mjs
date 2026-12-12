@@ -1,3 +1,4 @@
+import {cleanJourney} from "./journey-state.mjs";
 import {cleanDecisions} from "./decision-state.mjs";
 import {cleanAudit} from "./project-audit-state.mjs";
 import {PROJECTS,PROJECT_ROLES,PROJECT_FIELDS,PROJECT_STAGES,projectById} from "./project-data.mjs";
@@ -13,7 +14,7 @@ export function cleanProjects(raw){
   const r=raw?.results?.[p.id];
   if(r&&typeof r==="object"){const d=projectDraft(p,r);if(d.roles.every(Boolean))results[p.id]={...d,date:clip(r.date,40)};}
  }
- return {drafts,results,audit:cleanAudit(raw?.audit),decisions:cleanDecisions(raw?.decisions),active:projectById(raw?.active)?raw.active:""};
+ return {drafts,results,audit:cleanAudit(raw?.audit),decisions:cleanDecisions(raw?.decisions),journey:cleanJourney(raw?.journey),active:projectById(raw?.active)?raw.active:""};
 }
 export function editProject(s,id,action,value,index){
  const p=projectById(id);if(!p)return s;

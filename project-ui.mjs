@@ -16,7 +16,7 @@ export function createProjectUI({main,esc,page,getState,setState,getJob,getJobs,
  const statusLabel={new:"これから",started:"途中から",saved:"記録あり"};
  const savedCount=()=>PROJECTS.filter(p=>projectStatus(state(),p.id)==="saved").length;
  function panel(kind=""){
-  return '<section class="card project-panel"><div class="eyebrow">MIRAI / FUTURE PROJECT</div><h2>'+esc(kind==="school"?"未来探究・授業パック":"未来社会の探究ラボ")+'</h2><p>'+esc(kind==="school"?"12テーマを学年別の指導案・白紙ワークシートに。":"仕事を調べ、AIと人の協力を考え、自分の未来の学びへつなげよう。")+'</p><div class="row">'+link("projects",kind==="school"?"探究テーマを見る →":"12の未来ミッション →","guide-primary")+link("project-teachers","先生・保護者向け →")+link("project-media","職場イラストを探す →")+link("project-records","保存した記録 "+savedCount()+"件 →")+link("project-audits","AI回答検証ラボ →")+link("decisions","仕事の作戦会議 →")+'</div></section>';
+  return '<section class="card project-panel"><div class="eyebrow">MIRAI / FUTURE PROJECT</div><h2>'+esc(kind==="school"?"未来探究・授業パック":"未来社会の探究ラボ")+'</h2><p>'+esc(kind==="school"?"12テーマを学年別の指導案・白紙ワークシートに。":"仕事を調べ、AIと人の協力を考え、自分の未来の学びへつなげよう。")+'</p><div class="row">'+link("projects",kind==="school"?"探究テーマを見る →":"12の未来ミッション →","guide-primary")+link("project-teachers","先生・保護者向け →")+link("project-media","職場イラストを探す →")+link("project-records","保存した記録 "+savedCount()+"件 →")+link("project-audits","AI回答検証ラボ →")+link("decisions","仕事の作戦会議 →")+link("interviews","職場インタビュー →")+link("roadmaps","未来学習ロードマップ →")+link("journeys","探究ポートフォリオ →")+'</div></section>';
  }
  function hub(){
   let grade=PROJECT_STAGES.includes(getStage())?getStage():"",filter="all";

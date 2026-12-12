@@ -58,6 +58,7 @@ jobs:
       - run: node tests/browser/career-tour-smoke.mjs
       - run: node tests/browser/project-audit-smoke.mjs
       - run: node tests/browser/decision-smoke.mjs
+      - run: node tests/browser/journey-smoke.mjs
 
 
   cta-evidence:
