@@ -207,3 +207,5 @@ GitHub Pages: Settings → Pages → Deploy from a branch → main / (root)。�
 
 ## v0.16.5
 - 開発ブランチ専用の画像ZIP入稿。ファイル・ハッシュ・Chromiumデコード・テストを通過した素材だけstaged登録。mainに反映しない。追加生成の一覧画像は参考のみ。パン職人の実素材登録と承認はまだ行っていない。
+
+- 画像の目視レビュー用HTMLをリポジトリ外に生成する `tools/export-image-review.mjs` を追加。実際の審査と画像入稿は別工程。
