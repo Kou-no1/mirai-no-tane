@@ -10,7 +10,7 @@ export function videoMetadataValid(v,jobIds){
  if(!textOK(v.title,120)||!textOK(v.transcript,10000)||!textOK(v.credit,300)||!textOK(v.rights,300)||!textOK(v.reviewer,120)||!/^\d{4}-\d{2}-\d{2}$/.test(v.reviewedAt||"")||!["ai-illustration","animation","live-action"].includes(v.kind))return false;
  if(!Number.isFinite(v.duration)||v.duration<VIDEO_SPEC.minDuration||v.duration>VIDEO_SPEC.maxDuration)return false;
  const a=v.asset;if(!a||!hashOK(a.sha256)||!hashOK(a.captionSha256)||!bytesOK(a.bytes,VIDEO_SPEC.maxBytes)||!bytesOK(a.captionBytes,VIDEO_SPEC.maxCaptionBytes)||!Number.isInteger(a.width)||!Number.isInteger(a.height)||a.width<VIDEO_SPEC.minWidth||a.height<VIDEO_SPEC.minHeight||Math.abs(a.width*9-a.height*16)>16)return false;
- return v.review?.passed===true&&["content","rights","caption-sync","accessibility","safety","visual-quality"].every(k=>v.review?.checks?.includes(k));
+ return v.review?.passed===true&&Array.isArray(v.review.checks)&&["content","rights","caption-sync","accessibility","safety","visual-quality"].every(k=>v.review?.checks?.includes(k));
 }
 export function approvedVideos(rows=CAREER_VIDEOS,jobIds=[]){
  const known=new Set(jobIds),seen=new Set(),hashes=new Set();
