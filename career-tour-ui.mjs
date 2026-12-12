@@ -12,10 +12,18 @@ export function createCareerTourUI({main,esc,page,getState,setState,getJob,getSt
   const s=summary();return '<section class="tour-entry"><div class="eyebrow">MIRAI TOWN / CAREER TOUR</div><h2>仕事をつないで、まちをめぐろう</h2><p>3つの仕事を体験して、みんなが協力する仕組みを考えよう。</p><div class="tour-entry-stats"><span>体験した仕事 '+s.count+' / '+s.total+'種類</span><span>周遊の記録 '+s.tours+' / '+CAREER_TOURS.length+'件</span></div><div class="row">'+link("career-tours","周遊ミッションを選ぶ →","guide-primary")+link("career-collection","職業カードコレクション →","career-secondary")+'</div></section>';
  }
  function hub(){
-  main.innerHTML=back("explore","しごと探検タウン")+page("しごと探検ツアー","3つの仕事をつないで、町の課題を考えよう。順番は自由。過去に保存した体験も使えます。")+'<p class="tour-note">架空の町の学習ミッションです。順位や制限時間はありません。体験の確認結果を記録したことを進み具合に使い、職業の適性・習熟度は判定しません。</p><div class="tour-grid">'+CAREER_TOURS.map(t=>{
+  let filter="all";
+  main.innerHTML=back("explore","しごと探検タウン")+page("しごと探検ツアー","3つの仕事をつないで、町の課題を考えよう。順番は自由。過去に保存した体験も使えます。")+'<p class="tour-note">架空の町の学習ミッションです。順位や制限時間はありません。体験の確認結果を記録したことを進み具合に使い、職業の適性・習熟度は判定しません。</p><div class="row tour-filter" role="group" aria-label="ツアーを絞り込む">'+[["all","すべて"],["started","途中から"],["new","これから"],["saved","記録あり"]].map(([v,l])=>button(l,"hub-filter",'data-value="'+v+'" aria-pressed="'+(filter===v)+'"',"career-secondary")).join("")+'</div><p id="tour-hub-count" aria-live="polite"></p><div class="tour-grid" id="tour-hub-grid"></div>'+link("career-collection","集めた職業カードを見る →","career-secondary");
+  function draw(){
+   const list=CAREER_TOURS.filter(t=>{const p=tourProgress(state(),t.id),d=tourDraft(store(),t.id),saved=!!store().results[t.id],started=p.done>0||d.answers.some(Boolean)||!!d.reflection.trim()||store().active===t.id;return filter==="all"||filter==="saved"&&saved||filter==="started"&&!saved&&started||filter==="new"&&!saved&&!started;});
+   main.querySelector("#tour-hub-count").textContent=list.length+" / "+CAREER_TOURS.length+"コース";
+   main.querySelector("#tour-hub-grid").innerHTML=list.map(t=>{
    const p=tourProgress(state(),t.id),r=store().results[t.id];
    return '<article class="card tour-card"><div class="eyebrow">'+esc(t.theme)+'</div><h2>'+esc(name(t))+'</h2><p>'+esc(t.intro)+'</p><div class="tour-mini-steps">'+p.stops.map((s,i)=>'<div>'+pic(s.activity.job)+'<span>'+String(i+1).padStart(2,"0")+' / '+esc(s.role)+'</span><strong>'+title(getJob(s.activity.job))+'</strong><small>'+(s.done?"✓ 体験記録あり":"これから")+'</small></div>').join("")+'</div><p class="tour-progress-label">体験 '+p.done+' / '+p.total+'件'+(r?" ／ 周遊の記録あり":"")+'</p>'+link("career-tour/"+t.id,r?"記録を見直す →":p.done?"つづきから →":"ツアーを見る →","guide-primary")+'</article>';
-  }).join("")+'</div>'+link("career-collection","集めた職業カードを見る →","career-secondary");
+  }).join("")||"<p>この条件のツアーはまだありません。</p>";
+   main.querySelectorAll('[data-tour-action="hub-filter"]').forEach(b=>b.setAttribute("aria-pressed",String(b.dataset.value===filter)));
+  }
+  main.querySelectorAll('[data-tour-action="hub-filter"]').forEach(b=>b.addEventListener("click",()=>{filter=b.dataset.value;draw();}));draw();
  }
  function tour(id){
   const t=tourById(id);if(!t)return missing();
