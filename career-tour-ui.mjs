@@ -58,5 +58,12 @@ export function createCareerTourUI({main,esc,page,getState,setState,getJob,getSt
  function returnMarkup(route){
   const t=activeReturn(state(),route);return t?'<aside class="tour-return"><span>周遊中：'+esc(name(t))+'</span>'+link("career-tour/"+t.id,"ツアーに戻る →","career-secondary")+'</aside>':"";
  }
- return {panel,hub,tour,collection,returnMarkup};
+
+ function paper(id,blank=false){
+  const r=tourReport(state(),id,blank);if(!r)return missing();
+  const field=(label,value)=>'<section class="tour-paper-field"><h2>'+esc(label)+'</h2>'+(blank?'<div class="tour-paper-lines" aria-label="記入欄"></div>':'<p>'+esc(value||"未記入")+'</p>')+'</section>';
+  main.innerHTML='<div class="row no-print">'+back("career-tour/"+id,"ツアーに戻る")+'<button type="button" class="guide-primary" id="tour-print">印刷・PDF保存</button></div><article class="tour-paper"><div class="eyebrow">MIRAI / CAREER TOUR</div><h1>'+esc(r.title)+'</h1><p>'+esc(blank?"白紙ワークシート":"協力ミッションの保存レポート"+(r.date?" ／ "+r.date:""))+'</p><p>'+esc(r.intro)+'</p><section><h2>3つの仕事と体験</h2><ol>'+r.stops.map(s=>'<li><strong>'+title(getJob(s.job))+' ／ '+esc(s.role)+'</strong><p>'+esc(s.activity)+'：'+esc(s.why)+'</p></li>').join("")+'</ol></section>'+r.questions.map(q=>field(q.label,q.selected)).join("")+field(r.prompt,r.reflection)+'<small>架空の学習課題です。職業適性・成績を示しません。氏名や個人情報を記入する必要はありません。</small></article>';
+  main.querySelector("#tour-print").addEventListener("click",()=>window.print());
+ }
+ return {panel,hub,tour,collection,returnMarkup,paper};
 }

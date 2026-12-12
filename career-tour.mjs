@@ -478,3 +478,11 @@ export function activeReturn(state,route){
  const t=tourById(state?.careerTour?.active);
  return t?.stops.some(s=>s.source===route||(s.source.startsWith("work-task/")&&route==="work-report/"+s.source.split("/")[1]))?t:null;
 }
+
+export const TOUR_STAGE_RECOMMENDATIONS={p12:["food","learning"],p34:["food","resilience","information"],p56:["nature","manufacturing","information"],junior:["manufacturing","resilience","nature"],senior:["manufacturing","information","resilience"]};
+export function tourReport(state,id,blank=false){
+ const t=tourById(id);if(!t)return null;
+ const r=blank?null:state?.careerTour?.results?.[id];
+ if(!blank&&!r)return null;
+ return {id:t.id,title:t.title,intro:t.intro,stops:t.stops.map(s=>({role:s.role,why:s.why,job:sourceByRoute(s.source).job,activity:sourceByRoute(s.source).label})),questions:t.questions.map((q,i)=>({label:q.label,choices:q.options.map(o=>o[1]),selected:r?q.options.find(o=>o[0]===r.answers[i])?.[1]||"":""})),prompt:t.reflection,reflection:r?.reflection||"",date:r?.date||"",blank};
+}
