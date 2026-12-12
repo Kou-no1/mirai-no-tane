@@ -10,7 +10,7 @@ export function createLearningHubUI({main,esc,page,getState,getJob,getStage,titl
  const label=s=>word(s.easy||s.label,s.label);
  const note='<p class="project-note">架空の学習体験です。時間制限・順位はありません。保存の有無を表示し、職業の適性・成績・実際の職務能力は判定しません。</p>';
  function homePanel(){
-  return '<section class="card learning-home-panel"><div class="row space"><div><h2>'+word("なにを したい？","学びを選ぶ")+'</h2><p>'+word("すきな まなびから はじめよう。","目的からすべての学習機能を探せます。")+'</p></div>'+link("learning-directory","全機能を見る →","guide-primary")+'</div><div class="learning-home-links">'+[["experience-hub","しごとを たいけん","仕事体験センター"],["workplace-observations","しごとばを みる","職場観察"],["projects","みらいを かんがえる","未来探究"],["discovery-passport","はっけんを みる","発見パスポート"]].map(([r,a,b])=>link(r,word(a,b)+" →")).join("")+'</div></section>';
+  return '<section class="card learning-home-panel workplace-home"><div class="row space"><div><h2>'+word("なにを したい？","学びを選ぶ")+'</h2><p>'+word("すきな まなびから はじめよう。","目的からすべての学習機能を探せます。")+'</p></div>'+link("learning-directory","全機能を見る →","guide-primary")+'</div><div class="learning-home-links">'+[["experience-hub","しごとを たいけん","仕事体験センター"],["workplace-observations","しごとばを みる","職場観察"],["projects","みらいを かんがえる","未来探究"],["discovery-passport","はっけんを みる","発見パスポート"],["journeys","たんきゅうの きろく","探究ポートフォリオ"]].map(([r,a,b])=>link(r,word(a,b)+" →")).join("")+'</div></section>';
  }
  function directory(){
   let group="all",query="";
