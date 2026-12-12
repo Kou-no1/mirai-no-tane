@@ -1,0 +1,4 @@
+import test from "node:test";import assert from "node:assert/strict";
+import {approvedVideos,CAREER_VIDEOS} from "../career-video.mjs";
+const v={id:"teacher-intro",job:"teacher",status:"approved",path:"assets/videos/teacher-intro.mp4",captions:"assets/videos/teacher-intro.vtt",title:"仕事の紹介",transcript:"説明文",credit:"まなびたね",rights:"使用権確認済み",reviewedAt:"2026-12-12",duration:15};
+test("approved local video manifest only; no synthetic assets",()=>{assert.deepEqual(approvedVideos(CAREER_VIDEOS,["teacher"]),[]);assert.deepEqual(approvedVideos([v,v],["teacher"]),[v]);for(const patch of [{status:"pending"},{path:"https://example.org/x.mp4"},{path:"assets/videos/../x.mp4"},{captions:"assets/videos/c.mp4"},{rights:""},{duration:0},{job:"bad"},{transcript:""}])assert.deepEqual(approvedVideos([{...v,...patch}],["teacher"]),[]);});

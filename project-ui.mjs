@@ -1,3 +1,4 @@
+import {approvedVideos} from "./career-video.mjs";
 import {PROJECTS,PROJECT_ROLES,PROJECT_FIELDS,PROJECT_STAGES,projectById} from "./project-data.mjs";
 import {projectDraft,editProject,saveProject,projectStatus,projectList,projectPaper,projectLesson,STAGE_LABELS} from "./project-state.mjs";
 import {JOB_DEEP_PROFILES} from "./job-deep-data.mjs";
@@ -71,8 +72,8 @@ export function createProjectUI({main,esc,page,getState,setState,getJob,getJobs,
   main.querySelectorAll('[data-project-action="lesson-stage"]').forEach(b=>b.addEventListener("click",()=>{grade=b.dataset.value;draw();}));draw();
  }
  function gallery(){
-  const all=getJobs(),approved=all.filter(j=>j.image?.status==="approved"),deepCount=deepVisualCounts();
-  main.innerHTML=back("projects","探究ラボ")+page("職場イラスト・観察ギャラリー","承認済み素材だけを表示します。AI制作のイラストは写真ではありません。")+'<p class="project-note">職業イラスト '+approved.length+' / '+all.length+'件 ／ 職場・場面・道具の専用画像 '+deepCount.approved+' / '+deepCount.total+'件。新規の動画・画像は制作・審査・実ファイル登録後に扱います。未登録の動画や画像は表示しません。</p><h2>職業イラスト</h2><div class="project-grid">'+approved.map(j=>'<article class="card project-card">'+art(j)+'<h3>'+title(j)+'</h3>'+link("job/"+j.id,"職業図鑑 →")+(deep(j.id)?link("job-deep/"+j.id,"職場を観察する →"):"")+'</article>').join("")+'</div><h2>職場・道具の観察</h2><div class="project-grid">'+JOB_DEEP_PROFILES.map(p=>{const j=getJob(p.job),c=deepVisualCounts(p.job);return '<article class="card project-card"><h3>'+title(j)+'</h3><p>専用画像 '+c.approved+' / '+c.total+'件掲載</p>'+link("job-deep/"+p.job,"職場探検 →")+'</article>';}).join("")+'</div>';
+  const all=getJobs(),approved=all.filter(j=>j.image?.status==="approved"),deepCount=deepVisualCounts(),videos=approvedVideos(undefined,all.map(j=>j.id));
+  main.innerHTML=back("projects","探究ラボ")+page("職場イラスト・観察ギャラリー","承認済み素材だけを表示します。AI制作のイラストは写真ではありません。")+'<p class="project-note">職業イラスト '+approved.length+' / '+all.length+'件 ／ 職場・場面・道具の専用画像 '+deepCount.approved+' / '+deepCount.total+'件。動画は制作・審査・実ファイル登録後に表示します。未登録の動画や画像は表示しません。</p><h2>職場紹介動画（'+videos.length+'件）</h2><div class="project-grid project-video-grid">'+(videos.map(v=>'<article class="card project-card"><h3>'+esc(v.title)+'</h3><video controls playsinline preload="none" src="./'+esc(v.path)+'" aria-label="'+esc(v.title)+'"><track kind="captions" srclang="ja" label="日本語" src="./'+esc(v.captions)+'" default></video><p>'+esc(v.credit)+'</p><details><summary>文字で読む</summary><p class="project-output">'+esc(v.transcript)+'</p></details>'+link("job/"+v.job,"関連する職業図鑑 →")+'</article>').join("")||"<p>承認済みの動画はまだありません。職場図鑑やイラストから学べます。</p>")+'</div><h2>職業イラスト</h2><div class="project-grid">'+approved.map(j=>'<article class="card project-card">'+art(j)+'<h3>'+title(j)+'</h3>'+link("job/"+j.id,"職業図鑑 →")+(deep(j.id)?link("job-deep/"+j.id,"職場を観察する →"):"")+'</article>').join("")+'</div><h2>職場・道具の観察</h2><div class="project-grid">'+JOB_DEEP_PROFILES.map(p=>{const j=getJob(p.job),c=deepVisualCounts(p.job);return '<article class="card project-card"><h3>'+title(j)+'</h3><p>専用画像 '+c.approved+' / '+c.total+'件掲載</p>'+link("job-deep/"+p.job,"職場探検 →")+'</article>';}).join("")+'</div>';
  }
  return {panel,hub,task,records,paper,teachers,lesson,gallery};
 }
