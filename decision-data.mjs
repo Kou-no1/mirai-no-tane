@@ -977,7 +977,7 @@ export const DECISIONS=[
       "学び方の選択"
     ],
     "budget": 7,
-    "time": 7,
+    "time": 6,
     "groups": [
       {
         "id": "g0",
