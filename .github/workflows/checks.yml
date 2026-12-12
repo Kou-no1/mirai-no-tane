@@ -61,6 +61,7 @@ jobs:
       - run: node tests/browser/journey-smoke.mjs
       - run: node tests/browser/growth-smoke.mjs
       - run: node tests/browser/workplace-smoke.mjs
+      - run: node tests/browser/discovery-passport-smoke.mjs
 
 
   cta-evidence:
