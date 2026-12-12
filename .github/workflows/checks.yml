@@ -66,6 +66,7 @@ jobs:
       - run: node tests/browser/discovery-passport-smoke.mjs
       - run: node tests/browser/media-quality-smoke.mjs
       - run: node tests/browser/learning-hub-smoke.mjs
+      - run: node tests/browser/storage-offline-smoke.mjs
 
 
   cta-evidence:
