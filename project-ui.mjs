@@ -1,3 +1,4 @@
+import {setProjectGuide,projectReturn,auditProgress} from "./project-audit-state.mjs";
 import {approvedVideos} from "./career-video.mjs";
 import {PROJECTS,PROJECT_ROLES,PROJECT_FIELDS,PROJECT_STAGES,projectById} from "./project-data.mjs";
 import {projectDraft,editProject,saveProject,projectStatus,projectList,projectPaper,projectLesson,STAGE_LABELS} from "./project-state.mjs";
@@ -15,7 +16,7 @@ export function createProjectUI({main,esc,page,getState,setState,getJob,getJobs,
  const statusLabel={new:"これから",started:"途中から",saved:"記録あり"};
  const savedCount=()=>PROJECTS.filter(p=>projectStatus(state(),p.id)==="saved").length;
  function panel(kind=""){
-  return '<section class="card project-panel"><div class="eyebrow">MIRAI / FUTURE PROJECT</div><h2>'+esc(kind==="school"?"未来探究・授業パック":"未来社会の探究ラボ")+'</h2><p>'+esc(kind==="school"?"12テーマを学年別の指導案・白紙ワークシートに。":"仕事を調べ、AIと人の協力を考え、自分の未来の学びへつなげよう。")+'</p><div class="row">'+link("projects",kind==="school"?"探究テーマを見る →":"12の未来ミッション →","guide-primary")+link("project-teachers","先生・保護者向け →")+link("project-media","職場イラストを探す →")+link("project-records","保存した記録 "+savedCount()+"件 →")+'</div></section>';
+  return '<section class="card project-panel"><div class="eyebrow">MIRAI / FUTURE PROJECT</div><h2>'+esc(kind==="school"?"未来探究・授業パック":"未来社会の探究ラボ")+'</h2><p>'+esc(kind==="school"?"12テーマを学年別の指導案・白紙ワークシートに。":"仕事を調べ、AIと人の協力を考え、自分の未来の学びへつなげよう。")+'</p><div class="row">'+link("projects",kind==="school"?"探究テーマを見る →":"12の未来ミッション →","guide-primary")+link("project-teachers","先生・保護者向け →")+link("project-media","職場イラストを探す →")+link("project-records","保存した記録 "+savedCount()+"件 →")+link("project-audits","AI回答検証ラボ →")+'</div></section>';
  }
  function hub(){
   let grade=PROJECT_STAGES.includes(getStage())?getStage():"",filter="all";
@@ -32,6 +33,10 @@ export function createProjectUI({main,esc,page,getState,setState,getJob,getJobs,
   const p=projectById(id);if(!p)return missing();const d=projectDraft(p,state().drafts[id]);
   const cards=jobs(p).map(j=>'<article class="card project-job">'+media(j)+'<h3>'+title(j)+'</h3>'+link("job/"+j.id,"図鑑で調べる →")+(deep(j.id)?link("job-deep/"+j.id,"職場を探検する →"):"")+button("調べた", "review",j.id,d.reviewed.includes(j.id))+'</article>').join("");
   main.innerHTML=back("projects","探究ラボ")+page(esc(name(p)),esc(p.intro))+'<p class="project-note">架空の学習課題です。実際の専門判断やAIの利用可否を示しません。役割の選択に点数や適性判定はありません。</p><section class="project-section"><h2>1. 仕事を調べる</h2><p>3つの仕事を図鑑で見て、分かったことを考えよう。</p><div class="project-job-grid">'+cards+'</div>'+link(p.route,"関連する仕事を体験する →","guide-primary")+'</section><section class="project-section"><h2>2. AIと人の役割を考える</h2><p>作業ごとに中心になる役割を選ぼう。どの選択でも人の確認や責任が大切です。</p>'+p.tasks.map((t,i)=>'<fieldset class="project-task"><legend>'+String(i+1)+'. '+esc(t.label)+'</legend><div class="project-filter">'+PROJECT_ROLES.map(([v,l])=>button(l,"role",v,d.roles[i]===v,i)).join("")+'</div><div class="project-feedback" id="project-feedback-'+i+'"></div></fieldset>').join("")+'</section><section class="project-section"><h2>3. 自分の学びにつなげる</h2><p>調べた資料や、自分の考え、次にしたいことを残そう。名前・学校・住所などの個人情報は書かないでね。</p><div class="row">'+link("study","学びの地図 →")+link("path","進路の地図 →")+link("future","未来の仕事図鑑 →")+link("career-map","未来マップ →")+'</div>'+PROJECT_FIELDS.map(([k,l])=>'<label class="project-field" for="project-'+k+'">'+esc(l)+'<textarea id="project-'+k+'" rows="4" maxlength="1200" data-project-field="'+k+'">'+esc(d[k])+'</textarea></label>').join("")+'<p id="project-storage" role="status"></p><p id="project-ready" aria-live="polite"></p><button type="button" id="project-save" class="guide-primary">考えを記録する →</button></section><section id="project-result"></section><div class="row">'+link("project-sheet/"+id,"白紙ワークシート →")+link("project-lesson/"+id,"先生用指導案 →")+'</div>';
+  main.insertAdjacentHTML("afterbegin",'<aside class="card project-guide no-print"><p>図鑑や体験を調べた後、この探究へ戻る案内を表示できます。</p><button type="button" class="project-choice" id="project-guide-toggle"></button></aside>');
+  const guide=main.querySelector("#project-guide-toggle");
+  const showGuide=()=>{const active=state().active===id;guide.setAttribute("aria-pressed",String(active));guide.textContent=active?"案内中 ✓（終了する）":"この探究の案内をオンにする";};
+  guide.addEventListener("click",()=>{setState(setProjectGuide(state(),state().active===id?"":id));showGuide();});showGuide();
   function draw(){
    const v=projectDraft(p,state().drafts[id]),r=state().results[id];
    main.querySelectorAll('[data-project-action="review"]').forEach(b=>{const yes=v.reviewed.includes(b.dataset.value);b.setAttribute("aria-pressed",String(yes));b.textContent=yes?"✓ 調べた（取り消す）":"調べた";});
@@ -75,5 +80,9 @@ export function createProjectUI({main,esc,page,getState,setState,getJob,getJobs,
   const all=getJobs(),approved=all.filter(j=>j.image?.status==="approved"),deepCount=deepVisualCounts(),videos=approvedVideos(undefined,all.map(j=>j.id));
   main.innerHTML=back("projects","探究ラボ")+page("職場イラスト・観察ギャラリー","承認済み素材だけを表示します。AI制作のイラストは写真ではありません。")+'<p class="project-note">職業イラスト '+approved.length+' / '+all.length+'件 ／ 職場・場面・道具の専用画像 '+deepCount.approved+' / '+deepCount.total+'件。動画は制作・審査・実ファイル登録後に表示します。未登録の動画や画像は表示しません。</p><h2>職場紹介動画（'+videos.length+'件）</h2><div class="project-grid project-video-grid">'+(videos.map(v=>'<article class="card project-card"><h3>'+esc(v.title)+'</h3><video controls playsinline preload="none" src="./'+esc(v.path)+'" aria-label="'+esc(v.title)+'"><track kind="captions" srclang="ja" label="日本語" src="./'+esc(v.captions)+'" default></video><p>'+esc(v.credit)+'</p><details><summary>文字で読む</summary><p class="project-output">'+esc(v.transcript)+'</p></details>'+link("job/"+v.job,"関連する職業図鑑 →")+'</article>').join("")||"<p>承認済みの動画はまだありません。職場図鑑やイラストから学べます。</p>")+'</div><h2>職業イラスト</h2><div class="project-grid">'+approved.map(j=>'<article class="card project-card">'+art(j)+'<h3>'+title(j)+'</h3>'+link("job/"+j.id,"職業図鑑 →")+(deep(j.id)?link("job-deep/"+j.id,"職場を観察する →"):"")+'</article>').join("")+'</div><h2>職場・道具の観察</h2><div class="project-grid">'+JOB_DEEP_PROFILES.map(p=>{const j=getJob(p.job),c=deepVisualCounts(p.job);return '<article class="card project-card"><h3>'+title(j)+'</h3><p>専用画像 '+c.approved+' / '+c.total+'件掲載</p>'+link("job-deep/"+p.job,"職場探検 →")+'</article>';}).join("")+'</div>';
  }
- return {panel,hub,task,records,paper,teachers,lesson,gallery};
+ function returnMarkup(route){
+  const p=projectReturn(getState(),route);
+  return p?'<aside class="tour-return project-return no-print"><span>探究中：'+esc(name(p))+'</span>'+link("project/"+p.id,"探究に戻る →","guide-primary")+'</aside>':"";
+ }
+ return {panel,hub,task,records,paper,teachers,lesson,gallery,returnMarkup};
 }

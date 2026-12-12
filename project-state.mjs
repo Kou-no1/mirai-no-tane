@@ -1,3 +1,4 @@
+import {cleanAudit} from "./project-audit-state.mjs";
 import {PROJECTS,PROJECT_ROLES,PROJECT_FIELDS,PROJECT_STAGES,projectById} from "./project-data.mjs";
 const clip=(v,n)=>typeof v==="string"?v.slice(0,n):"";
 const knownRole=v=>PROJECT_ROLES.some(r=>r[0]===v);
@@ -11,7 +12,7 @@ export function cleanProjects(raw){
   const r=raw?.results?.[p.id];
   if(r&&typeof r==="object"){const d=projectDraft(p,r);if(d.roles.every(Boolean))results[p.id]={...d,date:clip(r.date,40)};}
  }
- return {drafts,results};
+ return {drafts,results,audit:cleanAudit(raw?.audit),active:projectById(raw?.active)?raw.active:""};
 }
 export function editProject(s,id,action,value,index){
  const p=projectById(id);if(!p)return s;
