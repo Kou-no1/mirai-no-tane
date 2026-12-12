@@ -60,6 +60,7 @@ jobs:
       - run: node tests/browser/decision-smoke.mjs
       - run: node tests/browser/journey-smoke.mjs
       - run: node tests/browser/growth-smoke.mjs
+      - run: node tests/browser/workplace-smoke.mjs
 
 
   cta-evidence:

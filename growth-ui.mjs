@@ -6,7 +6,7 @@ export function createGrowthUI({main,esc,page,getState,setGrowth,getJobs,getJob,
  const back=(r,l)=>link(r,"← "+l,"future-back");
  const state=()=>getState();
  const kindLabel=k=>GROWTH_KINDS.find(x=>x[0]===k)?.[1]||"振り返り";
- const countLabel=m=>[m.discovered?"図鑑を読んだ":"",m.experienced?"体験 "+m.experienced+"件":"",m.hasNote?"研究ノートあり":"",m.favorite?"気になる仕事":"",m.entries.length?"振り返り "+m.entries.length+"件":""].filter(Boolean).join(" ／ ")||"関連する保存記録あり";
+ const countLabel=m=>[m.discovered?"図鑑を読んだ":"",m.experienced?"体験 "+m.experienced+"件":"",m.hasNote?"研究ノートあり":"",m.favorite?"気になる仕事":"",m.entries.length?"振り返り "+m.entries.length+"件":"",m.observation?"職場観察の保存記録あり":""].filter(Boolean).join(" ／ ")||"関連する保存記録あり";
  const summary=(m)=>'<p>'+esc(countLabel(m))+'</p>';
  function panel(){return '<section class="card growth-panel"><h2>仕事を学んだ記録</h2><p>図鑑で見つけた仕事、体験、研究ノート、自分の発見を仕事ごとに見返そう。</p><div class="row">'+link("job-histories","職業別の学習履歴 →","guide-primary")+link("career-curriculum","学年別の探究ナビ →")+'</div></section>';}
  function jobPanel(id){const m=jobLearning(state(),id);return '<section class="card growth-panel"><h2>この仕事の学びの記録</h2>'+summary(m)+link("job-history/"+id,"発見・考えの変化を記録する →","guide-primary")+'</section>';}
@@ -22,7 +22,7 @@ export function createGrowthUI({main,esc,page,getState,setGrowth,getJobs,getJob,
   const input=main.querySelector("#growth-text"),saveButton=main.querySelector("#growth-save");
   function ready(){const m=jobLearning(state(),id),full=m.entries.length>=GROWTH_ENTRY_LIMIT||!m.entries.length&&Object.keys(state().careerGrowth.entries).length>=GROWTH_JOB_LIMIT;saveButton.disabled=full||!input.value.trim();main.querySelector("#growth-status").textContent=full?"保存上限に達しました。必要な記録をバックアップしてから整理してください。":storageOK()?"記録はこの端末内に保存されます。":"端末保存に失敗しました。設定からバックアップしてください。";}
   function draw(){
-   const m=jobLearning(state(),id);main.querySelector("#growth-summary").innerHTML=summary(m)+(m.discovered?'<p>図鑑を最初に開いた日：'+esc(m.discovered.date||"未記録")+'</p>':"");
+   const m=jobLearning(state(),id);main.querySelector("#growth-summary").innerHTML=summary(m)+(m.observation?link("workplace-paper/"+id,"職場観察の保存記録 →"):"")+(m.discovered?'<p>図鑑を最初に開いた日：'+esc(m.discovered.date||"未記録")+'</p>':"");
    main.querySelector("#growth-entries").innerHTML='<h3>保存済みの振り返り（'+m.entries.length+' / '+GROWTH_ENTRY_LIMIT+'件）</h3>'+m.entries.map((r,i)=>({r,i})).reverse().map(({r,i})=>'<article class="growth-entry"><small>'+esc(r.date||"日付未記録")+(r.stage?" ／ "+esc(STAGE_LABELS[r.stage]):"")+'</small><h4>'+esc(kindLabel(r.kind))+'</h4><p class="project-output">'+esc(r.text)+'</p><button type="button" class="career-secondary" data-growth-remove="'+i+'">この振り返りを削除</button></article>').join("")+(m.entries.length?"":"<p>まだ振り返りがありません。</p>");
    main.querySelector("#growth-activities").innerHTML=m.activities.map(a=>'<article class="growth-activity"><h3>'+esc(a.label)+'</h3><p>'+ (a.done?"体験記録あり："+esc(a.date||"日付未記録"):"これから")+'</p>'+link(a.route,"体験を見る →")+'</article>').join("")||"<p>この仕事専用の操作体験はまだありません。図鑑から学べます。</p>";
    main.querySelector("#growth-related").innerHTML=m.interviews.map(i=>'<article class="growth-activity"><h3>'+esc(i.title)+'</h3><p>'+(i.record?"会話例の保存記録あり":"架空の会話例")+'</p>'+link("interview/"+i.id,"インタビュー →")+'</article>').join("")+m.related.map(p=>'<article class="growth-activity"><h3>'+esc(p.title)+'</h3><p>'+(p.reviewed?"探究でこの仕事を調べた記録あり":"関連するテーマ")+'</p>'+link("project/"+p.id,"探究する →")+link("journey/"+p.id,"成果を見る →")+'</article>').join("")||"<p>関連する探究テーマはまだありません。</p>";

@@ -41,12 +41,13 @@ export function jobLearning(state,id){
  const interviews=INTERVIEWS.filter(i=>i.job===id).map(i=>({id:i.id,title:i.title,record:state?.projects?.journey?.interviewResults?.[i.id]||null}));
  const entries=state?.careerGrowth?.entries?.[id]||[],favorite=state?.favorites?.includes(id)===true;
  const experienced=activities.filter(x=>x.done).length;
- const hasRecord=!!(discovered||hasNote||favorite||experienced||related.some(x=>x.reviewed)||interviews.some(x=>x.record)||entries.length);
- return {id,discovered,activities,experienced,hasNote,favorite,related,interviews,entries,hasRecord};
+ const observation=state?.workplaceObservation?.results?.[id]||null;
+ const hasRecord=!!(discovered||hasNote||favorite||experienced||related.some(x=>x.reviewed)||interviews.some(x=>x.record)||entries.length||observation);
+ return {id,discovered,activities,experienced,hasNote,favorite,related,interviews,entries,observation,hasRecord};
 }
 export function learningIndex(state,jobs){
  // Candidates are actual personal records; project associations alone do not imply learning.
- const candidates=new Set([...(state?.favorites||[]),...(state?.adventure?.discovered||[]).map(x=>x.id),...Object.keys(state?.notes||{}),...Object.keys(state?.careerGrowth?.entries||{})]);
+ const candidates=new Set([...(state?.favorites||[]),...(state?.adventure?.discovered||[]).map(x=>x.id),...Object.keys(state?.notes||{}),...Object.keys(state?.careerGrowth?.entries||{}),...Object.keys(state?.workplaceObservation?.results||{})]);
  for(const a of EXPERIENCE_SOURCES)if(sourceStatus(state,a.route).done)candidates.add(a.job);
  for(const p of PROJECTS)for(const id of state?.projects?.results?.[p.id]?.reviewed||[])candidates.add(id);
  for(const i of INTERVIEWS)if(state?.projects?.journey?.interviewResults?.[i.id])candidates.add(i.job);
