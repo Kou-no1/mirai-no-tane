@@ -313,6 +313,13 @@ export const LEARNING_GROUPS=[
         "keywords": "授業,家庭,使い方"
       },
       {
+        "route": "quality",
+        "title": "教材の確認状況・実践検証",
+        "easy": "きょうざいの かくにん",
+        "description": "資料照合の範囲、素材掲載状況、実践検証用の白紙教材。",
+        "keywords": "出典,校閲,品質,実践,確認"
+      },
+      {
         "route": "settings",
         "title": "設定・記録管理",
         "easy": "せってい",

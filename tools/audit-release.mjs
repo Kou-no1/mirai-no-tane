@@ -1,3 +1,4 @@
+import {editorialIssues,editorialSummary} from "../editorial-status.mjs";
 import fs from "node:fs";
 import path from "node:path";
 import {fileURLToPath,pathToFileURL} from "node:url";
@@ -33,6 +34,7 @@ export function auditRelease(root=ROOT){
  for(const e of EXPERIENCE_SOURCES)if(!ids.has(e.job))issues.push("Experience has unknown occupation: "+e.route);
  if(new Set(EXPERIENCE_SOURCES.map(x=>x.route)).size!==EXPERIENCE_SOURCES.length)issues.push("Duplicate experience route");
  const media={jobs:jobs.length,approvedJobImages:jobs.filter(j=>j.image?.status==="approved").length,deepImages:VISUAL_ASSETS.filter(v=>v.id.startsWith("deep-")).length,approvedDeepImages:VISUAL_ASSETS.filter(v=>v.id.startsWith("deep-")&&v.status==="approved").length,approvedVideos:approvedVideos(CAREER_VIDEOS,[...ids]).length};
- return {version,directory:directory.length,experiences:EXPERIENCE_SOURCES.length,precachedModules:visited.size,media,issues,manualGates:["個別職業情報の校閲","新規画像・動画の実制作と目視確認","iOS・Android・学校端末の実機確認","授業・家庭での利用実測と代替比較","公開設定と権利確認"]};
+ issues.push(...editorialIssues(jobs));
+ return {version,directory:directory.length,experiences:EXPERIENCE_SOURCES.length,precachedModules:visited.size,media,editorial:editorialSummary(jobs),issues,manualGates:["個別職業情報の校閲","新規画像・動画の実制作と目視確認","iOS・Android・学校端末の実機確認","授業・家庭での利用実測と代替比較","公開設定と権利確認"]};
 }
 if(process.argv[1]&&import.meta.url===pathToFileURL(path.resolve(process.argv[1])).href){const report=auditRelease();console.log(JSON.stringify(report,null,2));if(report.issues.length)process.exitCode=1;}

@@ -67,6 +67,7 @@ jobs:
       - run: node tests/browser/media-quality-smoke.mjs
       - run: node tests/browser/learning-hub-smoke.mjs
       - run: node tests/browser/storage-offline-smoke.mjs
+      - run: node tests/browser/editorial-smoke.mjs
 
 
   cta-evidence:
