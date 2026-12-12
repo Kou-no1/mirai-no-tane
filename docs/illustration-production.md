@@ -34,3 +34,6 @@ ZIPを展開したフォルダに batch.json と images/job/<職業ID>.webp ま�
 
 ## Phase 9B 職場・場面・道具の128制作枠
 `visual-manifest.mjs` の `deep-place-*`、`deep-scene-*`、`deep-tool-*` を使用する。専用の `deep` メタデータを持つ枠の承認は一括登録で行い、従来の目視チェックに加え tools / safety / anatomy / stereotypes を必須にする。`node tools/export-deep-art.mjs <repo外の出力先>` で制作指示と確認用TSVを出せる。非公開原版はリポジトリ外に保管し、公開用WebPのZIPに混入させない。詳しくは docs/phase9b-visual.md。
+
+## 開発ブランチ専用入稿 v0.16.5
+`phase10h-career-tour-expansion` の `incoming-preview-images/staged/` に正しいZIPを1つアップロードすると、検証後に開発ブランチへstaged登録する。既存main用image-inboxとは別。レビュー済みへの自動昇格はしない。詳細は当フォルダのREADME。
