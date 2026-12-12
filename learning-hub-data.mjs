@@ -306,6 +306,13 @@ export const LEARNING_GROUPS=[
         "keywords": "授業,学校"
       },
       {
+        "route": "use-guide",
+        "title": "学校・家庭での使い方",
+        "easy": "せんせい・おうちの かたへ",
+        "description": "授業と家庭での学習例・端末の準備。",
+        "keywords": "授業,家庭,使い方"
+      },
+      {
         "route": "settings",
         "title": "設定・記録管理",
         "easy": "せってい",

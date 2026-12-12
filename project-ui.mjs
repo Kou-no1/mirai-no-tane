@@ -67,8 +67,8 @@ export function createProjectUI({main,esc,page,getState,setState,getJob,getJobs,
  function teachers(){
   main.innerHTML=back("school","学校・探究")+page("先生・保護者向け 未来探究教材","授業準備・家庭学習に使える12テーマ。学年を選んで印刷できます。")+'<section class="card"><h2>授業・家庭での使い方</h2><p>児童の興味に合わせて課題を選択 → 図鑑・体験で調査 → 役割を考える → 振り返りと発表。紙だけでも取り組めます。家庭では短い会話と一つの仕事調べから始められます。</p><p>指導案は独自の提案で正式な教科配当ではありません。児童の名前を入力させず、共有端末では保存の扱いに注意してください。ブラウザーの印刷からPDF保存できます。</p></section><div class="project-grid">'+PROJECTS.map(p=>'<article class="card project-card"><small>'+esc(p.subjects)+'</small><h2>'+esc(p.title)+'</h2><p>'+esc(p.goal)+'</p><div class="row">'+link("project-lesson/"+p.id,"学年別指導案・見取り →","guide-primary")+link("project-sheet/"+p.id,"白紙教材 →")+link("project/"+p.id,"学習画面 →")+'</div></article>').join("")+'</div>';
  }
- function lesson(id){
-  const p=projectById(id);if(!p)return missing();let grade=PROJECT_STAGES.includes(getStage())?getStage():"p56";
+ function lesson(id,initialStage){
+  const p=projectById(id);if(!p)return missing();let grade=PROJECT_STAGES.includes(initialStage)?initialStage:PROJECT_STAGES.includes(getStage())?getStage():"p56";
   main.innerHTML=printBar("project-teachers","教材一覧")+'<div class="project-filter no-print" role="group" aria-label="指導案の学年">'+PROJECT_STAGES.map(s=>button(STAGE_LABELS[s],"lesson-stage",s,grade===s)).join("")+'</div><article class="project-paper" id="project-lesson-paper"></article>';bindPrint();
   function draw(){
    const l=projectLesson(id,grade);

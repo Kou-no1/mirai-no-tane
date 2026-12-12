@@ -212,3 +212,6 @@
 
 /* Phase 16B: record safety */
 #storage-warning{overflow-wrap:anywhere}#storage-warning a{font-weight:bold;text-decoration:underline}.restore-review{margin-top:12px;border:1px solid #9badb7;border-radius:10px;padding:12px;background:#eef4f6;overflow-wrap:anywhere}.restore-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,130px),1fr));gap:6px}.restore-grid>div{display:flex;flex-direction:column;padding:8px;border:1px solid #9badb7;border-radius:8px;background:white}.restore-review .row{flex-wrap:wrap;gap:8px}.restore-review button{min-height:48px}@media(max-width:540px){.restore-review .row>*{flex:1 1 100%}}
+
+/* Phase 16C */
+.use-guide-plan .row{flex-wrap:wrap;gap:8px}.use-guide-panel a,.use-guide-plan a{min-height:48px}.use-guide-panel,.use-guide-plan{margin:14px 0;overflow-wrap:anywhere}.use-theme-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,180px),1fr));gap:8px}.use-theme{white-space:normal;min-height:48px;text-align:left}.use-steps{padding-left:1.5rem}.use-steps li{padding:9px 0;border-top:1px solid #b7c5cd}.use-steps li a{display:block;margin-top:5px;max-width:100%;width:max-content}.use-guide-plan a{white-space:normal}@media(max-width:540px){.use-guide-plan .row>*{flex:1 1 100%}}
