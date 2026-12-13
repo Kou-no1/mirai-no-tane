@@ -3,10 +3,10 @@
   "date": "2026-12-13",
   "warning": "Local candidate metadata only. No uploaded assets or visual approval claimed. Keep generated originals outside repository.",
   "archive": {
-    "name": "mirai-workplace-visual-staged-9.zip",
-    "bytes": 3535106,
-    "sha256": "23223cec18a998e73a62fbaa2d36e6bcac06e5780b13cfc577078b0fa0651683",
-    "items": 9
+    "name": "mirai-workplace-visual-staged-10.zip",
+    "bytes": 3870152,
+    "sha256": "283877bc142bdaf583be04d5e721065592a7ee902a680dae4fc658c6d48d151b",
+    "items": 10
   },
   "technicalChecks": {
     "allDecoded": true,
@@ -18,7 +18,7 @@
   "review": {
     "approval": false,
     "githubUpload": false,
-    "notes": "Upper-arm blood pressure monitor candidate depicts monitor, cuff, tubing and blank display. Clinical equipment depiction and usage terms require final review. Progress-report and thermometer collage generations excluded. Nine-image review HTML passed Chromium DOM tests with four viewport widths, image decode, native-size view and all 72 manual check gates; test entries are not actual approval."
+    "notes": "New nurse handover illustration depicts two staff exchanging information, without readable patient records. Subject, clinical accuracy, privacy, anatomy and usage terms still require actual visual review. The attempted nursing record image returned an inaccurate progress infographic and was excluded. Ten-image review HTML verified in Chromium by set_content (direct file URL blocked by environment policy): all 10 images decoded, 80 manual check gates, native-size zoom, widths 320/375/768/1440, incomplete-check and rights gates, test-only batch JSON export. Not actual approval."
   },
   "items": [
     {
@@ -149,6 +149,25 @@
         "sha256": "c335c1b5cf3f83585ab546850081dbcd20f264b3ba1869f8ac9b56e0d14f066a"
       },
       "webpQuality": 95
+    },
+    {
+      "id": "deep-scene-nurse-1",
+      "generationId": "82becf52-ba2e-4d96-b9ec-bd61d01a9f0b",
+      "asset": {
+        "width": 1448,
+        "height": 1086,
+        "bytes": 334720,
+        "sha256": "aebc19be5b1a00de18b35525c694d4883e4e208f7801c0562391609dd288cec6"
+      },
+      "state": "local-candidate-unreviewed",
+      "repositoryStatus": "pending",
+      "original": {
+        "width": 1448,
+        "height": 1086,
+        "format": "PNG",
+        "sha256": "ede3bf065b638f9960d260b882c90997ec1329d33522ca2e48ea565741612466"
+      },
+      "webpQuality": 95
     }
   ],
   "remaining": [
@@ -173,17 +192,6 @@
         "maxBytes": 450000
       },
       "prompt": "まなびたねの児童生徒向け高品質職業百科事典、精密な写実寄りデジタルイラスト。日本の一般的な現代の職場を想定した架空の教育用場面。物の構造・質感・人体・安全装備・職業描写を正確に、自然光、落ち着いた色、適切な空間と遠近。特定企業・実在人物・ロゴ・透かし・読める文字・個人情報・UI・合成コラージュなし。危険作業の操作手順や数値設定は描かない。性別や年齢の固定観念を避ける。 衛生的な小規模ベーカリーの製造室、作業台と業務用設備。業務用パン焼成オーブン、閉じた扉、加熱作業なし。用途：パンを加熱して焼き上げる設備。。単一の道具や設備を主役に、輪郭・材質・形状を観察しやすい構図。 横4:3構図。"
-    },
-    {
-      "id": "deep-scene-nurse-1",
-      "label": "看護師｜引継ぎ",
-      "spec": {
-        "aspectRatio": "4:3",
-        "minWidth": 960,
-        "minHeight": 720,
-        "maxBytes": 550000
-      },
-      "prompt": "まなびたねの児童生徒向け高品質職業百科事典、精密な写実寄りデジタルイラスト。日本の一般的な現代の職場を想定した架空の教育用場面。物の構造・質感・人体・安全装備・職業描写を正確に、自然光、落ち着いた色、適切な空間と遠近。特定企業・実在人物・ロゴ・透かし・読める文字・個人情報・UI・合成コラージュなし。危険作業の操作手順や数値設定は描かない。性別や年齢の固定観念を避ける。 清潔で落ち着いた病棟、医療従事者と患者、尊厳を守る構図。場面のテーマ：引継ぎ。担当する患者の情報をチームで共有する。。手順の指南ではなく、仕事の目的や協力関係が伝わる安全な静止場面。一場面の自然な風景。 横4:3構図。"
     },
     {
       "id": "deep-scene-nurse-3",
