@@ -3,24 +3,22 @@
   "date": "2026-12-13",
   "warning": "Local candidate metadata only. No uploaded assets or visual approval claimed. Keep generated originals outside repository.",
   "archive": {
-    "name": "mirai-workplace-visual-staged-17.zip",
-    "bytes": 6270123,
-    "sha256": "f21aae4883d496ccdfd4c099e88c4ee3e386e3e031b1ebbd1343d2fe128a73df",
-    "items": 17
+    "name": "mirai-workplace-visual-staged-18.zip",
+    "bytes": 6680348,
+    "sha256": "b55d9756a3aea1a637a7a24223ca1988aa2f680dc4ae02c6fdd5961f52bd063b",
+    "items": 18
   },
   "technicalChecks": {
     "allDecoded": true,
-    "dimensionsAndCapacity": true,
     "sha256Matches": true,
     "uniqueHashes": true,
     "zipIntegrity": true,
-    "previous16Unchanged": true,
-    "reviewEmbeddedHashesMatch": true
+    "previous17Unchanged": true
   },
   "review": {
     "approval": false,
     "githubUpload": false,
-    "notes": "Reception interview: woman in mechanic workwear listens to an adult customer at a desk away from the work area. Subject, hands, any uniform marks and usage terms require final visual review. The second generation intended for an empty lift showed a person inspecting a raised vehicle and was excluded from this slot. Local Chromium set_content test passed: 17 images decoded, 136 checks, 1448px original-size zoom, 320/375/768/1440 widths, incomplete-check and rights gates, test-only JSON download and zero page errors. Not actual approval."
+    "notes": "Inspection scene candidate. Check engine cover markings, equipment and safety before approval. Review HTML not updated or browser-tested this turn."
   },
   "items": [
     {
@@ -303,6 +301,25 @@
         "sha256": "e3ef16fa57abbd871f1f43f48f020e40f2bd15b48e4e2f59956e8189d136f581"
       },
       "webpQuality": 95
+    },
+    {
+      "id": "deep-scene-mechanic-2",
+      "generationId": "24d175ce-710a-48d6-89c4-30580f89bd19",
+      "asset": {
+        "width": 1448,
+        "height": 1086,
+        "bytes": 409868,
+        "sha256": "9a4b9d02295acdd38bd2755b21980e2bfaec7c143d06e79ed5b92159de92bcb8"
+      },
+      "state": "local-candidate-unreviewed",
+      "repositoryStatus": "pending",
+      "original": {
+        "width": 1448,
+        "height": 1086,
+        "format": "PNG",
+        "sha256": "6271d02fa4c899c12cf462dc6228e6dafb12c3652c148c105fa6956cd5781a20"
+      },
+      "webpQuality": 95
     }
   ],
   "remaining": [
@@ -426,17 +443,6 @@
         "maxBytes": 550000
       },
       "prompt": "まなびたねの児童生徒向け高品質職業百科事典、精密な写実寄りデジタルイラスト。日本の一般的な現代の職場を想定した架空の教育用場面。物の構造・質感・人体・安全装備・職業描写を正確に、自然光、落ち着いた色、適切な空間と遠近。特定企業・実在人物・ロゴ・透かし・読める文字・個人情報・UI・合成コラージュなし。危険作業の操作手順や数値設定は描かない。性別や年齢の固定観念を避ける。 整理された自動車整備工場、車と点検用機器、作業区画。職場の全体像、作業する場所、道具の配置を見渡す広角構図。職務の安全と利用者の尊厳を尊重する。一場面の自然な風景。 横3:2構図。"
-    },
-    {
-      "id": "deep-scene-mechanic-2",
-      "label": "自動車整備士｜点検",
-      "spec": {
-        "aspectRatio": "4:3",
-        "minWidth": 960,
-        "minHeight": 720,
-        "maxBytes": 550000
-      },
-      "prompt": "まなびたねの児童生徒向け高品質職業百科事典、精密な写実寄りデジタルイラスト。日本の一般的な現代の職場を想定した架空の教育用場面。物の構造・質感・人体・安全装備・職業描写を正確に、自然光、落ち着いた色、適切な空間と遠近。特定企業・実在人物・ロゴ・透かし・読める文字・個人情報・UI・合成コラージュなし。危険作業の操作手順や数値設定は描かない。性別や年齢の固定観念を避ける。 整理された自動車整備工場、車と点検用機器、作業区画。場面のテーマ：点検。車両の状態を専門的に確認し、整備の必要性を判断する。。手順の指南ではなく、仕事の目的や協力関係が伝わる安全な静止場面。一場面の自然な風景。 横4:3構図。"
     },
     {
       "id": "deep-scene-mechanic-3",
@@ -574,7 +580,7 @@
     {
       "job": "mechanic",
       "slots": 8,
-      "candidates": 3
+      "candidates": 4
     },
     {
       "job": "hairdresser",
