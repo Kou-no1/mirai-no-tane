@@ -3,21 +3,22 @@
   "date": "2026-12-13",
   "warning": "Local candidate metadata only. No uploaded assets or visual approval claimed. Keep generated originals outside repository.",
   "archive": {
-    "name": "mirai-workplace-visual-staged-7.zip",
-    "bytes": 2888970,
-    "sha256": "e3e5f24a54e3be5dd7622e194682728807ebd606182dcc37e4d56698d41278b4",
-    "items": 7
+    "name": "mirai-workplace-visual-staged-8.zip",
+    "bytes": 3283667,
+    "sha256": "e6e848efe56e0a01462d610b83daadaec4ea32d886d11da3d3d6dd109f83e6f9",
+    "items": 8
   },
   "technicalChecks": {
     "allDecoded": true,
     "dimensionsAndCapacity": true,
     "sha256Matches": true,
-    "uniqueHashes": true
+    "uniqueHashes": true,
+    "zipIntegrity": true
   },
   "review": {
     "approval": false,
     "githubUpload": false,
-    "notes": "Nurse observation/dialogue image: suitable subject candidate; verify the clinical setting, equipment, hands and privacy, and intended usage terms before approval. Other two generations returned unrelated baker collages and were excluded."
+    "notes": "Nurse ward panorama and bedside dialogue are independent-image candidates. Actual nursing environment, privacy, clinical equipment, anatomy and use terms require visual review. Handoff generation was a collage and excluded."
   },
   "items": [
     {
@@ -110,6 +111,25 @@
         "sha256": "a662f292d4cd02dc4ea7bcf33d441fa34c4e4928f38f6f36f583be7eeaab2aca"
       },
       "webpQuality": 95
+    },
+    {
+      "id": "deep-place-nurse",
+      "generationId": "2415d06f-3059-4d5e-be7e-1d338bb10923",
+      "asset": {
+        "width": 1536,
+        "height": 1024,
+        "bytes": 394340,
+        "sha256": "2a06e6198019679b84a76a13b2495d5eeaa7d90b43f7fcb2ca4694b231f4f8c8"
+      },
+      "state": "local-candidate-unreviewed",
+      "repositoryStatus": "pending",
+      "original": {
+        "width": 1536,
+        "height": 1024,
+        "format": "PNG",
+        "sha256": "37e97c4cacc727bb08ae7ff6034598c05efebba4a525d4ca61d6392368dfffae"
+      },
+      "webpQuality": 95
     }
   ],
   "remaining": [
@@ -134,17 +154,6 @@
         "maxBytes": 450000
       },
       "prompt": "まなびたねの児童生徒向け高品質職業百科事典、精密な写実寄りデジタルイラスト。日本の一般的な現代の職場を想定した架空の教育用場面。物の構造・質感・人体・安全装備・職業描写を正確に、自然光、落ち着いた色、適切な空間と遠近。特定企業・実在人物・ロゴ・透かし・読める文字・個人情報・UI・合成コラージュなし。危険作業の操作手順や数値設定は描かない。性別や年齢の固定観念を避ける。 衛生的な小規模ベーカリーの製造室、作業台と業務用設備。業務用パン焼成オーブン、閉じた扉、加熱作業なし。用途：パンを加熱して焼き上げる設備。。単一の道具や設備を主役に、輪郭・材質・形状を観察しやすい構図。 横4:3構図。"
-    },
-    {
-      "id": "deep-place-nurse",
-      "label": "看護師の職場全景",
-      "spec": {
-        "aspectRatio": "3:2",
-        "minWidth": 1200,
-        "minHeight": 800,
-        "maxBytes": 550000
-      },
-      "prompt": "まなびたねの児童生徒向け高品質職業百科事典、精密な写実寄りデジタルイラスト。日本の一般的な現代の職場を想定した架空の教育用場面。物の構造・質感・人体・安全装備・職業描写を正確に、自然光、落ち着いた色、適切な空間と遠近。特定企業・実在人物・ロゴ・透かし・読める文字・個人情報・UI・合成コラージュなし。危険作業の操作手順や数値設定は描かない。性別や年齢の固定観念を避ける。 清潔で落ち着いた病棟、医療従事者と患者、尊厳を守る構図。職場の全体像、作業する場所、道具の配置を見渡す広角構図。職務の安全と利用者の尊厳を尊重する。一場面の自然な風景。 横3:2構図。"
     },
     {
       "id": "deep-scene-nurse-1",
