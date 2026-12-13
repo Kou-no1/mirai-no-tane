@@ -3,10 +3,10 @@
   "date": "2026-12-13",
   "warning": "Local candidate metadata only. No uploaded assets or visual approval claimed. Keep generated originals outside repository.",
   "archive": {
-    "name": "mirai-workplace-visual-staged-11.zip",
-    "bytes": 4189785,
-    "sha256": "6b6d0deb7eb7a96ff1b6750bf9acd8f7a154570fbb92adfd192fd34791734c65",
-    "items": 11
+    "name": "mirai-workplace-visual-staged-12.zip",
+    "bytes": 4407853,
+    "sha256": "ed89839e9dfa0fc57a4f21631015e024f8d7e266c72b779b082fe61a37fcf18c",
+    "items": 12
   },
   "technicalChecks": {
     "allDecoded": true,
@@ -18,7 +18,7 @@
   "review": {
     "approval": false,
     "githubUpload": false,
-    "notes": "New nurse recordkeeping illustration shows a nurse entering records with the monitor facing away from the viewer; clinical context, privacy, anatomy and usage terms still require actual visual review. Second generation intended for care/team coordination depicts feeding assistance with numeric monitor readings and was excluded. Local Chromium set_content test: 11 images decoded, 88 manual checks, original-size zoom, 320/375/768/1440 widths, incomplete-check and rights gates, test-only JSON export, no page errors. Not actual approval."
+    "notes": "New electronic thermometer candidate depicts a single thermometer with blank display on a tray. Device shape and intended usage terms remain subject to visual review. Two additional nurse-patient scenes did not match nursing-record equipment or distinct collaboration brief, and were excluded. Local Chromium set_content test: 12 images decoded, 96 manual checks, native-size zoom, 320/375/768/1440 widths, incomplete-check and rights gates, test-only JSON download, no page errors. Test-only entries do not constitute approval."
   },
   "items": [
     {
@@ -187,6 +187,25 @@
         "sha256": "30504dfebc60b902ba1283db55e77657d42e6b0f354369d1be8a7e9d38e4703e"
       },
       "webpQuality": 95
+    },
+    {
+      "id": "deep-tool-nurse-1",
+      "generationId": "23278f71-760c-4d35-932e-26a47be53228",
+      "asset": {
+        "width": 1448,
+        "height": 1086,
+        "bytes": 217774,
+        "sha256": "09d67cec14a1c2f6b31fbddad04f305f9644f3c77233125f1d7bbcd9cd644563"
+      },
+      "state": "local-candidate-unreviewed",
+      "repositoryStatus": "pending",
+      "original": {
+        "width": 1448,
+        "height": 1086,
+        "format": "PNG",
+        "sha256": "4bc6da451b41b9c17ceb0953f620b85e3a369f5e4809b8680ec3ea4be7527cf9"
+      },
+      "webpQuality": 95
     }
   ],
   "remaining": [
@@ -222,17 +241,6 @@
         "maxBytes": 550000
       },
       "prompt": "まなびたねの児童生徒向け高品質職業百科事典、精密な写実寄りデジタルイラスト。日本の一般的な現代の職場を想定した架空の教育用場面。物の構造・質感・人体・安全装備・職業描写を正確に、自然光、落ち着いた色、適切な空間と遠近。特定企業・実在人物・ロゴ・透かし・読める文字・個人情報・UI・合成コラージュなし。危険作業の操作手順や数値設定は描かない。性別や年齢の固定観念を避ける。 清潔で落ち着いた病棟、医療従事者と患者、尊厳を守る構図。場面のテーマ：ケア・連携。専門的な判断と指示に沿って看護を行い、医療チームと連携する。。手順の指南ではなく、仕事の目的や協力関係が伝わる安全な静止場面。一場面の自然な風景。 横4:3構図。"
-    },
-    {
-      "id": "deep-tool-nurse-1",
-      "label": "看護師｜体温計",
-      "spec": {
-        "aspectRatio": "4:3",
-        "minWidth": 960,
-        "minHeight": 720,
-        "maxBytes": 450000
-      },
-      "prompt": "まなびたねの児童生徒向け高品質職業百科事典、精密な写実寄りデジタルイラスト。日本の一般的な現代の職場を想定した架空の教育用場面。物の構造・質感・人体・安全装備・職業描写を正確に、自然光、落ち着いた色、適切な空間と遠近。特定企業・実在人物・ロゴ・透かし・読める文字・個人情報・UI・合成コラージュなし。危険作業の操作手順や数値設定は描かない。性別や年齢の固定観念を避ける。 清潔で落ち着いた病棟、医療従事者と患者、尊厳を守る構図。医療用電子体温計、数値や操作手順なし。用途：体温を確認する道具。。単一の道具や設備を主役に、輪郭・材質・形状を観察しやすい構図。 横4:3構図。"
     },
     {
       "id": "deep-tool-nurse-3",
