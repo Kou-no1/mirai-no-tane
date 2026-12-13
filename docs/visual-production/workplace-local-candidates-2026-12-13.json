@@ -3,10 +3,10 @@
   "date": "2026-12-13",
   "warning": "Local candidate metadata only. No uploaded assets or visual approval claimed. Keep generated originals outside repository.",
   "archive": {
-    "name": "mirai-workplace-visual-staged-10.zip",
-    "bytes": 3870152,
-    "sha256": "283877bc142bdaf583be04d5e721065592a7ee902a680dae4fc658c6d48d151b",
-    "items": 10
+    "name": "mirai-workplace-visual-staged-11.zip",
+    "bytes": 4189785,
+    "sha256": "6b6d0deb7eb7a96ff1b6750bf9acd8f7a154570fbb92adfd192fd34791734c65",
+    "items": 11
   },
   "technicalChecks": {
     "allDecoded": true,
@@ -18,7 +18,7 @@
   "review": {
     "approval": false,
     "githubUpload": false,
-    "notes": "New nurse handover illustration depicts two staff exchanging information, without readable patient records. Subject, clinical accuracy, privacy, anatomy and usage terms still require actual visual review. The attempted nursing record image returned an inaccurate progress infographic and was excluded. Ten-image review HTML verified in Chromium by set_content (direct file URL blocked by environment policy): all 10 images decoded, 80 manual check gates, native-size zoom, widths 320/375/768/1440, incomplete-check and rights gates, test-only batch JSON export. Not actual approval."
+    "notes": "New nurse recordkeeping illustration shows a nurse entering records with the monitor facing away from the viewer; clinical context, privacy, anatomy and usage terms still require actual visual review. Second generation intended for care/team coordination depicts feeding assistance with numeric monitor readings and was excluded. Local Chromium set_content test: 11 images decoded, 88 manual checks, original-size zoom, 320/375/768/1440 widths, incomplete-check and rights gates, test-only JSON export, no page errors. Not actual approval."
   },
   "items": [
     {
@@ -168,6 +168,25 @@
         "sha256": "ede3bf065b638f9960d260b882c90997ec1329d33522ca2e48ea565741612466"
       },
       "webpQuality": 95
+    },
+    {
+      "id": "deep-scene-nurse-4",
+      "generationId": "ab1d996d-9374-474a-902c-11cd73955071",
+      "asset": {
+        "width": 1448,
+        "height": 1086,
+        "bytes": 319304,
+        "sha256": "b6be1679746e502d77ce2c8b33d1911d6e34439d44bf22c9de5564a3adfafec7"
+      },
+      "state": "local-candidate-unreviewed",
+      "repositoryStatus": "pending",
+      "original": {
+        "width": 1448,
+        "height": 1086,
+        "format": "PNG",
+        "sha256": "30504dfebc60b902ba1283db55e77657d42e6b0f354369d1be8a7e9d38e4703e"
+      },
+      "webpQuality": 95
     }
   ],
   "remaining": [
@@ -203,17 +222,6 @@
         "maxBytes": 550000
       },
       "prompt": "まなびたねの児童生徒向け高品質職業百科事典、精密な写実寄りデジタルイラスト。日本の一般的な現代の職場を想定した架空の教育用場面。物の構造・質感・人体・安全装備・職業描写を正確に、自然光、落ち着いた色、適切な空間と遠近。特定企業・実在人物・ロゴ・透かし・読める文字・個人情報・UI・合成コラージュなし。危険作業の操作手順や数値設定は描かない。性別や年齢の固定観念を避ける。 清潔で落ち着いた病棟、医療従事者と患者、尊厳を守る構図。場面のテーマ：ケア・連携。専門的な判断と指示に沿って看護を行い、医療チームと連携する。。手順の指南ではなく、仕事の目的や協力関係が伝わる安全な静止場面。一場面の自然な風景。 横4:3構図。"
-    },
-    {
-      "id": "deep-scene-nurse-4",
-      "label": "看護師｜記録",
-      "spec": {
-        "aspectRatio": "4:3",
-        "minWidth": 960,
-        "minHeight": 720,
-        "maxBytes": 550000
-      },
-      "prompt": "まなびたねの児童生徒向け高品質職業百科事典、精密な写実寄りデジタルイラスト。日本の一般的な現代の職場を想定した架空の教育用場面。物の構造・質感・人体・安全装備・職業描写を正確に、自然光、落ち着いた色、適切な空間と遠近。特定企業・実在人物・ロゴ・透かし・読める文字・個人情報・UI・合成コラージュなし。危険作業の操作手順や数値設定は描かない。性別や年齢の固定観念を避ける。 清潔で落ち着いた病棟、医療従事者と患者、尊厳を守る構図。場面のテーマ：記録。観察や支援の内容を記録し、次の担当者と共有する。。手順の指南ではなく、仕事の目的や協力関係が伝わる安全な静止場面。一場面の自然な風景。 横4:3構図。"
     },
     {
       "id": "deep-tool-nurse-1",
