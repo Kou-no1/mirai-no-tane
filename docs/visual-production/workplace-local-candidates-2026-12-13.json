@@ -3,10 +3,10 @@
   "date": "2026-12-13",
   "warning": "Local candidate metadata only. No uploaded assets or visual approval claimed. Keep generated originals outside repository.",
   "archive": {
-    "name": "mirai-workplace-visual-staged-13.zip",
-    "bytes": 4757302,
-    "sha256": "f707fd62d9967f7bc6b4cc34049542d6c224b488eeb876d898a19430550310ae",
-    "items": 13
+    "name": "mirai-workplace-visual-staged-14.zip",
+    "bytes": 5189013,
+    "sha256": "b2ab09c8669bf232d20bffc390a265dc04e9ae2b9a7e81964d7147f846f78ebd",
+    "items": 14
   },
   "technicalChecks": {
     "allDecoded": true,
@@ -18,7 +18,7 @@
   "review": {
     "approval": false,
     "githubUpload": false,
-    "notes": "New nursing record equipment illustration: blank paper, blue closed file and pen; no readable patient information. Final educational accuracy and usage terms require review. Two additional care/team collaboration attempts depicted IV procedures and numerical displays, one also visible text; both excluded. Local Chromium set_content test: 13 images decoded, 104 manual checks, original-size view, 320/375/768/1440 widths, incomplete-check and rights gates, test-only JSON download and zero page errors. No actual approval."
+    "notes": "New care/team coordination illustration shows a wheelchair user discussing daily-life needs with a nurse and a rehabilitation staff member around a table, without medical procedures or numeric displays. All eight nurse slots now have independent local image candidates, not approved assets. Two attempts intended for an auto workshop instead generated hospital scenes and were excluded. Chromium set_content test: 14 images decoded, 112 manual checks, original-size view, 320/375/768/1440 widths, incomplete-check and rights gates, test-only JSON download and zero page errors. Actual content, clinical accuracy, usage terms and GitHub upload still pending."
   },
   "items": [
     {
@@ -225,6 +225,25 @@
         "sha256": "c71757a54752c49ebf10ab0f886cd7f7845e1ccc0e84f86817ddbb2ff998e29e"
       },
       "webpQuality": 95
+    },
+    {
+      "id": "deep-scene-nurse-3",
+      "generationId": "f3a2df82-25a6-455e-a50b-d92788b4f9a3",
+      "asset": {
+        "width": 1448,
+        "height": 1086,
+        "bytes": 431350,
+        "sha256": "44b7300ed7a1d90c4fae8d7ec853ffaa7a67cffa84fd37116b4abeb29653522d"
+      },
+      "state": "local-candidate-unreviewed",
+      "repositoryStatus": "pending",
+      "original": {
+        "width": 1448,
+        "height": 1086,
+        "format": "PNG",
+        "sha256": "5cfa27e9e3869be69cce538e3b481639525970cfda5d81255b7d9023e606ee3f"
+      },
+      "webpQuality": 95
     }
   ],
   "remaining": [
@@ -249,17 +268,6 @@
         "maxBytes": 450000
       },
       "prompt": "まなびたねの児童生徒向け高品質職業百科事典、精密な写実寄りデジタルイラスト。日本の一般的な現代の職場を想定した架空の教育用場面。物の構造・質感・人体・安全装備・職業描写を正確に、自然光、落ち着いた色、適切な空間と遠近。特定企業・実在人物・ロゴ・透かし・読める文字・個人情報・UI・合成コラージュなし。危険作業の操作手順や数値設定は描かない。性別や年齢の固定観念を避ける。 衛生的な小規模ベーカリーの製造室、作業台と業務用設備。業務用パン焼成オーブン、閉じた扉、加熱作業なし。用途：パンを加熱して焼き上げる設備。。単一の道具や設備を主役に、輪郭・材質・形状を観察しやすい構図。 横4:3構図。"
-    },
-    {
-      "id": "deep-scene-nurse-3",
-      "label": "看護師｜ケア・連携",
-      "spec": {
-        "aspectRatio": "4:3",
-        "minWidth": 960,
-        "minHeight": 720,
-        "maxBytes": 550000
-      },
-      "prompt": "まなびたねの児童生徒向け高品質職業百科事典、精密な写実寄りデジタルイラスト。日本の一般的な現代の職場を想定した架空の教育用場面。物の構造・質感・人体・安全装備・職業描写を正確に、自然光、落ち着いた色、適切な空間と遠近。特定企業・実在人物・ロゴ・透かし・読める文字・個人情報・UI・合成コラージュなし。危険作業の操作手順や数値設定は描かない。性別や年齢の固定観念を避ける。 清潔で落ち着いた病棟、医療従事者と患者、尊厳を守る構図。場面のテーマ：ケア・連携。専門的な判断と指示に沿って看護を行い、医療チームと連携する。。手順の指南ではなく、仕事の目的や協力関係が伝わる安全な静止場面。一場面の自然な風景。 横4:3構図。"
     }
   ]
 }
