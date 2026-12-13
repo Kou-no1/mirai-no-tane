@@ -33,3 +33,5 @@ ZIPを展開後、リポジトリ外のフォルダに次のコマンドで確�
 2026-12-13 第5便：最新の未入稿パックは `mirai-workplace-visual-staged-11.zip`（パン職人6点、看護師5点）。最新候補台帳は `docs/visual-production/workplace-local-candidates-2026-12-13.json`。最新ZIPのみアップロード。画像登録・目視承認は未完了。
 
 2026-12-13 第6便：最新の未入稿パックは `mirai-workplace-visual-staged-12.zip`（パン職人6点、看護師6点）。候補台帳は `docs/visual-production/workplace-local-candidates-2026-12-13.json`。最新ZIPのみアップロード。画像登録・目視承認は未完了。
+
+2026-12-13 第7便：最新の未入稿パックは `mirai-workplace-visual-staged-13.zip`（パン職人6点、看護師7点）。候補台帳は `docs/visual-production/workplace-local-candidates-2026-12-13.json`。最新ZIPのみ使用。実画像登録・目視承認は未完了。
