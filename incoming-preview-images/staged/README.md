@@ -25,3 +25,5 @@ ZIPを展開後、リポジトリ外のフォルダに次のコマンドで確�
 2026-12-13 更新：パン職人6点と看護師1点をまとめた `mirai-workplace-visual-staged-7.zip` を準備。未入稿の場合は旧6枚版に代えてこのZIPを1点アップロードする。既に6点を登録済みでも同一ハッシュの既存素材を別画像に置換しない。候補台帳は `docs/visual-production/workplace-local-candidates-2026-12-13.json`。実素材の承認・GitHub登録はまだ行っていない。
 
 2026-12-13 第2便：最新の未入稿パックは `mirai-workplace-visual-staged-8.zip`（パン職人6点、看護師2点）。8点の候補台帳は `docs/visual-production/workplace-local-candidates-2026-12-13.json`。旧ZIPと同時にアップロードせず、最新1点だけを使用。目視承認と実入稿は未完了。
+
+2026-12-13 第3便：最新の未入稿パックは `mirai-workplace-visual-staged-9.zip`（パン職人6点、看護師3点）。9点の候補台帳は `docs/visual-production/workplace-local-candidates-2026-12-13.json`。最新ZIPを1点だけアップロード。実画像の登録・目視承認は未完了。

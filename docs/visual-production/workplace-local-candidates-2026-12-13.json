@@ -3,10 +3,10 @@
   "date": "2026-12-13",
   "warning": "Local candidate metadata only. No uploaded assets or visual approval claimed. Keep generated originals outside repository.",
   "archive": {
-    "name": "mirai-workplace-visual-staged-8.zip",
-    "bytes": 3283667,
-    "sha256": "e6e848efe56e0a01462d610b83daadaec4ea32d886d11da3d3d6dd109f83e6f9",
-    "items": 8
+    "name": "mirai-workplace-visual-staged-9.zip",
+    "bytes": 3535106,
+    "sha256": "23223cec18a998e73a62fbaa2d36e6bcac06e5780b13cfc577078b0fa0651683",
+    "items": 9
   },
   "technicalChecks": {
     "allDecoded": true,
@@ -18,7 +18,7 @@
   "review": {
     "approval": false,
     "githubUpload": false,
-    "notes": "Nurse ward panorama and bedside dialogue are independent-image candidates. Actual nursing environment, privacy, clinical equipment, anatomy and use terms require visual review. Handoff generation was a collage and excluded."
+    "notes": "Upper-arm blood pressure monitor candidate depicts monitor, cuff, tubing and blank display. Clinical equipment depiction and usage terms require final review. Progress-report and thermometer collage generations excluded. Nine-image review HTML passed Chromium DOM tests with four viewport widths, image decode, native-size view and all 72 manual check gates; test entries are not actual approval."
   },
   "items": [
     {
@@ -130,6 +130,25 @@
         "sha256": "37e97c4cacc727bb08ae7ff6034598c05efebba4a525d4ca61d6392368dfffae"
       },
       "webpQuality": 95
+    },
+    {
+      "id": "deep-tool-nurse-2",
+      "generationId": "611dfdf1-40c3-4ad6-b9e7-4905b68c3824",
+      "asset": {
+        "width": 1448,
+        "height": 1086,
+        "bytes": 251134,
+        "sha256": "3885fc83c91c253adff81ab4ad3d024ec40406c6c9a1dbfabe7c93f83940fd25"
+      },
+      "state": "local-candidate-unreviewed",
+      "repositoryStatus": "pending",
+      "original": {
+        "width": 1448,
+        "height": 1086,
+        "format": "PNG",
+        "sha256": "c335c1b5cf3f83585ab546850081dbcd20f264b3ba1869f8ac9b56e0d14f066a"
+      },
+      "webpQuality": 95
     }
   ],
   "remaining": [
@@ -198,17 +217,6 @@
         "maxBytes": 450000
       },
       "prompt": "まなびたねの児童生徒向け高品質職業百科事典、精密な写実寄りデジタルイラスト。日本の一般的な現代の職場を想定した架空の教育用場面。物の構造・質感・人体・安全装備・職業描写を正確に、自然光、落ち着いた色、適切な空間と遠近。特定企業・実在人物・ロゴ・透かし・読める文字・個人情報・UI・合成コラージュなし。危険作業の操作手順や数値設定は描かない。性別や年齢の固定観念を避ける。 清潔で落ち着いた病棟、医療従事者と患者、尊厳を守る構図。医療用電子体温計、数値や操作手順なし。用途：体温を確認する道具。。単一の道具や設備を主役に、輪郭・材質・形状を観察しやすい構図。 横4:3構図。"
-    },
-    {
-      "id": "deep-tool-nurse-2",
-      "label": "看護師｜血圧計",
-      "spec": {
-        "aspectRatio": "4:3",
-        "minWidth": 960,
-        "minHeight": 720,
-        "maxBytes": 450000
-      },
-      "prompt": "まなびたねの児童生徒向け高品質職業百科事典、精密な写実寄りデジタルイラスト。日本の一般的な現代の職場を想定した架空の教育用場面。物の構造・質感・人体・安全装備・職業描写を正確に、自然光、落ち着いた色、適切な空間と遠近。特定企業・実在人物・ロゴ・透かし・読める文字・個人情報・UI・合成コラージュなし。危険作業の操作手順や数値設定は描かない。性別や年齢の固定観念を避ける。 清潔で落ち着いた病棟、医療従事者と患者、尊厳を守る構図。上腕式血圧計、カフと本体、具体的な数値・使用手順なし。用途：血圧の測定に使う道具。。単一の道具や設備を主役に、輪郭・材質・形状を観察しやすい構図。 横4:3構図。"
     },
     {
       "id": "deep-tool-nurse-3",
