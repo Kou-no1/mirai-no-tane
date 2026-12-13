@@ -3,10 +3,10 @@
   "date": "2026-12-13",
   "warning": "Local candidate metadata only. No uploaded assets or visual approval claimed. Keep generated originals outside repository.",
   "archive": {
-    "name": "mirai-workplace-visual-staged-15.zip",
-    "bytes": 5525088,
-    "sha256": "692aa46605ab81ef2f77ab70162c97296090501a97051deb3d7e15ca09361ce0",
-    "items": 15
+    "name": "mirai-workplace-visual-staged-16.zip",
+    "bytes": 5956050,
+    "sha256": "0499b0101c0eb6eb80346c36d07e2638ba5b7d9103ad7ca214859cf3ff51c57b",
+    "items": 16
   },
   "technicalChecks": {
     "allDecoded": true,
@@ -14,12 +14,13 @@
     "sha256Matches": true,
     "uniqueHashes": true,
     "zipIntegrity": true,
-    "previous14Unchanged": true
+    "previous15Unchanged": true,
+    "reviewEmbeddedHashesMatch": true
   },
   "review": {
     "approval": false,
     "githubUpload": false,
-    "notes": "Automotive diagnostic device: independent image of a rugged tablet with blank screen and diagnostic cable; verify connector geometry, device depiction and usage terms in final review. Two additional attempts intended for inspection record and empty lift returned collages and were excluded. Local Chromium set_content test: 15 images decoded, 120 manual checks, original-size zoom (1448px), 320/375/768/1440 widths, incomplete-check and rights gates, test-only JSON download and zero page errors. No actual approval."
+    "notes": "Inspection record candidate: blank check sheet on a clipboard, pen and workbench, no real vehicle data. Final subject accuracy and usage terms require human review. Other two attempts showed a child in a work area and a collage, respectively, and were excluded. Chromium set_content test: 16 images decoded, 128 manual checks, 1448px original-size zoom, 320/375/768/1440 widths, incomplete-check and rights gates, test-only JSON download and zero page errors. No actual approval."
   },
   "items": [
     {
@@ -264,6 +265,25 @@
         "sha256": "7fe5ae79a02ba44932e79ffe29736cfc07301d693fe0d93e0c94f6aaf37d1df1"
       },
       "webpQuality": 95
+    },
+    {
+      "id": "deep-tool-mechanic-1",
+      "generationId": "67382c29-113f-4078-9f4d-46a8688787e5",
+      "asset": {
+        "width": 1448,
+        "height": 1086,
+        "bytes": 430598,
+        "sha256": "52d114dc962866308d02ddfc3d15525f6a5dacfc45e01e864d7d1d5e2062894b"
+      },
+      "state": "local-candidate-unreviewed",
+      "repositoryStatus": "pending",
+      "original": {
+        "width": 1448,
+        "height": 1086,
+        "format": "PNG",
+        "sha256": "de5cfa3a404d1e57ecda6df2caa85ef316f33dd67ed9d93d8172403ca4d42d21"
+      },
+      "webpQuality": 95
     }
   ],
   "remaining": [
@@ -433,17 +453,6 @@
       "prompt": "まなびたねの児童生徒向け高品質職業百科事典、精密な写実寄りデジタルイラスト。日本の一般的な現代の職場を想定した架空の教育用場面。物の構造・質感・人体・安全装備・職業描写を正確に、自然光、落ち着いた色、適切な空間と遠近。特定企業・実在人物・ロゴ・透かし・読める文字・個人情報・UI・合成コラージュなし。危険作業の操作手順や数値設定は描かない。性別や年齢の固定観念を避ける。 整理された自動車整備工場、車と点検用機器、作業区画。場面のテーマ：確認・説明。整備後の状態を確認し、内容を利用者に説明する。。手順の指南ではなく、仕事の目的や協力関係が伝わる安全な静止場面。一場面の自然な風景。 横4:3構図。"
     },
     {
-      "id": "deep-tool-mechanic-1",
-      "label": "自動車整備士｜点検記録",
-      "spec": {
-        "aspectRatio": "4:3",
-        "minWidth": 960,
-        "minHeight": 720,
-        "maxBytes": 450000
-      },
-      "prompt": "まなびたねの児童生徒向け高品質職業百科事典、精密な写実寄りデジタルイラスト。日本の一般的な現代の職場を想定した架空の教育用場面。物の構造・質感・人体・安全装備・職業描写を正確に、自然光、落ち着いた色、適切な空間と遠近。特定企業・実在人物・ロゴ・透かし・読める文字・個人情報・UI・合成コラージュなし。危険作業の操作手順や数値設定は描かない。性別や年齢の固定観念を避ける。 整理された自動車整備工場、車と点検用機器、作業区画。架空の点検記録ファイル、実データや文字なし。用途：状態や確認した内容を記録する。。単一の道具や設備を主役に、輪郭・材質・形状を観察しやすい構図。 横4:3構図。"
-    },
-    {
       "id": "deep-tool-mechanic-3",
       "label": "自動車整備士｜リフト",
       "spec": {
@@ -557,7 +566,7 @@
     {
       "job": "mechanic",
       "slots": 8,
-      "candidates": 1
+      "candidates": 2
     },
     {
       "job": "hairdresser",
