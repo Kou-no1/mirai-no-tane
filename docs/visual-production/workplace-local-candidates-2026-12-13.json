@@ -3,22 +3,22 @@
   "date": "2026-12-13",
   "warning": "Local candidate metadata only. No uploaded assets or visual approval claimed. Keep generated originals outside repository.",
   "archive": {
-    "name": "mirai-workplace-visual-staged-18.zip",
-    "bytes": 6680348,
-    "sha256": "b55d9756a3aea1a637a7a24223ca1988aa2f680dc4ae02c6fdd5961f52bd063b",
-    "items": 18
+    "name": "mirai-workplace-visual-staged-19.zip",
+    "bytes": 7036229,
+    "sha256": "f5d5b6e7eb41496e45b72cfc07ef2d167c1d848b0e89b6ff5d564a2138c1baf4",
+    "items": 19
   },
   "technicalChecks": {
     "allDecoded": true,
     "sha256Matches": true,
     "uniqueHashes": true,
     "zipIntegrity": true,
-    "previous17Unchanged": true
+    "previous18Unchanged": true
   },
   "review": {
     "approval": false,
     "githubUpload": false,
-    "notes": "Inspection scene candidate. Check engine cover markings, equipment and safety before approval. Review HTML not updated or browser-tested this turn."
+    "notes": "Empty two-post lift candidate. Final equipment accuracy and rights review pending. Review HTML not updated."
   },
   "items": [
     {
@@ -320,6 +320,25 @@
         "sha256": "6271d02fa4c899c12cf462dc6228e6dafb12c3652c148c105fa6956cd5781a20"
       },
       "webpQuality": 95
+    },
+    {
+      "id": "deep-tool-mechanic-3",
+      "generationId": "aea0a159-c366-4bbf-8642-6c635220f5df",
+      "asset": {
+        "width": 1448,
+        "height": 1086,
+        "bytes": 355542,
+        "sha256": "795a15512382101ec351af3c78b8f0393aeb7e410cee376338abd502e1697f66"
+      },
+      "state": "local-candidate-unreviewed",
+      "repositoryStatus": "pending",
+      "original": {
+        "width": 1448,
+        "height": 1086,
+        "format": "PNG",
+        "sha256": "4e54799519f0583990155e3f43fb03072cb420b3e52e545f7b427357c6d7e790"
+      },
+      "webpQuality": 95
     }
   ],
   "remaining": [
@@ -467,17 +486,6 @@
       "prompt": "まなびたねの児童生徒向け高品質職業百科事典、精密な写実寄りデジタルイラスト。日本の一般的な現代の職場を想定した架空の教育用場面。物の構造・質感・人体・安全装備・職業描写を正確に、自然光、落ち着いた色、適切な空間と遠近。特定企業・実在人物・ロゴ・透かし・読める文字・個人情報・UI・合成コラージュなし。危険作業の操作手順や数値設定は描かない。性別や年齢の固定観念を避ける。 整理された自動車整備工場、車と点検用機器、作業区画。場面のテーマ：確認・説明。整備後の状態を確認し、内容を利用者に説明する。。手順の指南ではなく、仕事の目的や協力関係が伝わる安全な静止場面。一場面の自然な風景。 横4:3構図。"
     },
     {
-      "id": "deep-tool-mechanic-3",
-      "label": "自動車整備士｜リフト",
-      "spec": {
-        "aspectRatio": "4:3",
-        "minWidth": 960,
-        "minHeight": 720,
-        "maxBytes": 450000
-      },
-      "prompt": "まなびたねの児童生徒向け高品質職業百科事典、精密な写実寄りデジタルイラスト。日本の一般的な現代の職場を想定した架空の教育用場面。物の構造・質感・人体・安全装備・職業描写を正確に、自然光、落ち着いた色、適切な空間と遠近。特定企業・実在人物・ロゴ・透かし・読める文字・個人情報・UI・合成コラージュなし。危険作業の操作手順や数値設定は描かない。性別や年齢の固定観念を避ける。 整理された自動車整備工場、車と点検用機器、作業区画。自動車整備用リフト、停止状態、無人、車両の下に人を描かない。用途：車両を持ち上げて整備に必要な場所を確認できる設備。。単一の道具や設備を主役に、輪郭・材質・形状を観察しやすい構図。 横4:3構図。"
-    },
-    {
       "id": "deep-place-hairdresser",
       "label": "美容師の職場全景",
       "spec": {
@@ -580,7 +588,7 @@
     {
       "job": "mechanic",
       "slots": 8,
-      "candidates": 4
+      "candidates": 5
     },
     {
       "job": "hairdresser",
