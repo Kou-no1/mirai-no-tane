@@ -1,0 +1,4 @@
+import test from "node:test";import assert from "node:assert/strict";
+import {PROJECTS,PROJECT_STAGES} from "../project-data.mjs";
+import {usageThemes,usagePlan} from "../usage-guide.mjs";
+test("school and home plans link only appropriate stage themes and sum to intended minutes",()=>{for(const stage of PROJECT_STAGES){const themes=usageThemes(stage);assert.ok(themes.length);for(const p of themes){const plan=usagePlan(p.id,stage);assert.ok(plan);assert.equal(plan.school.reduce((n,s)=>n+s.minutes,0),["junior","senior"].includes(stage)?50:45);assert.equal(plan.family.reduce((n,s)=>n+s.minutes,0),10);assert.equal(plan.lessonRoute,"project-lesson/"+p.id+"/"+stage);assert.equal(plan.sheetRoute,"project-sheet/"+p.id);assert.ok(plan.school.every(s=>s.route&&s.text));assert.ok(plan.challenge);}}assert.deepEqual(usageThemes("bad"),[]);assert.equal(usagePlan("bad","p56"),null);assert.equal(usagePlan("space-observe","p12"),null);});

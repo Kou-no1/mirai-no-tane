@@ -1,0 +1,58 @@
+name: Stage image ZIP on development branch
+on:
+  push:
+    branches: [phase10h-career-tour-expansion]
+    paths:
+      - 'incoming-preview-images/staged/*.zip'
+permissions:
+  contents: read
+concurrency:
+  group: mirai-preview-image-staging
+  cancel-in-progress: false
+jobs:
+  stage:
+    if: github.event_name == 'push' && github.ref == 'refs/heads/phase10h-career-tour-expansion'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.sha }}
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Read one ZIP from the explicit development-branch upload
+        id: inbox
+        run: python3 tools/preview_image_inbox.py --output "$RUNNER_TEMP/mirai-preview-batch"
+      - name: Validate without changing files
+        run: node tools/import-image-batch.mjs "$RUNNER_TEMP/mirai-preview-batch" --dry-run
+      - name: Decode the real images in Chromium
+        run: |
+          npm install --no-save --no-package-lock playwright@1.56.1
+          npx playwright install --with-deps chromium
+          node tools/verify-image-decode.mjs "$RUNNER_TEMP/mirai-preview-batch"
+      - name: Register only staged assets; no approval or replacement
+        run: |
+          node tools/import-image-batch.mjs "$RUNNER_TEMP/mirai-preview-batch"
+          node tools/audit-images.mjs
+          node tools/audit-visuals.mjs
+          node tools/audit-release.mjs
+          python3 -m unittest discover -s tests -p 'test*image_inbox.py'
+          node --test tests/*.test.mjs
+          node tests/browser/deep-smoke.mjs
+          node tests/browser/visual-smoke.mjs
+          node tests/browser/workplace-smoke.mjs
+          node tests/browser/media-quality-smoke.mjs
+      - name: Commit verified changes only to the development branch
+        env:
+          IMPORT_COUNT: ${{ steps.inbox.outputs.count }}
+        run: |
+          test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
+          git add -- data/jobs.json data/illustration-queue.json visual-manifest.mjs sw.js assets/
+          if git diff --cached --quiet; then echo "No asset changes"; exit 0; fi
+          git diff --cached --check
+          git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" commit -m "Stage $IMPORT_COUNT GPT Images assets (development only)"
+          git push origin HEAD:refs/heads/phase10h-career-tour-expansion

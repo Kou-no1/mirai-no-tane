@@ -1,0 +1,118 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-12",
+  "warning": "Local candidate records only. No image file was uploaded to GitHub, no approval or staged registration is claimed. Final visual and educational checks remain necessary.",
+  "archive": {
+    "name": "mirai-baker-visual-staged-6.zip",
+    "bytes": 2501110,
+    "items": 6
+  },
+  "checks": {
+    "localWebPDecode": true,
+    "dimensionsAndSize": true,
+    "sha256Matches": true,
+    "duplicateHashes": false,
+    "githubUpload": false,
+    "visualApproval": false
+  },
+  "items": [
+    {
+      "id": "deep-place-baker",
+      "generationId": "d9957c18-a031-4a85-9194-4ed04a96cf20",
+      "asset": {
+        "width": 1446,
+        "height": 964,
+        "bytes": 444664,
+        "sha256": "75f4a397ca96d14900636734672bba29361702dd07c9db3d768711a6a86e1146"
+      },
+      "state": "local-candidate-unreviewed",
+      "repositoryStatus": "pending"
+    },
+    {
+      "id": "deep-scene-baker-1",
+      "generationId": "e574a8a7-3aee-420c-9933-1958b22b0621",
+      "asset": {
+        "width": 1448,
+        "height": 1086,
+        "bytes": 453486,
+        "sha256": "4e6129d330a2a963c96f8ac6736b02166213c20957a31750985bf5c10e10f00a"
+      },
+      "state": "local-candidate-unreviewed",
+      "repositoryStatus": "pending"
+    },
+    {
+      "id": "deep-scene-baker-2",
+      "generationId": "b992cc9e-5caf-4bc0-ab8b-cc4d2e40acf8",
+      "asset": {
+        "width": 1448,
+        "height": 1086,
+        "bytes": 440274,
+        "sha256": "e7dec51e4c762237e1383ad77be79aed451fadc7236b03a6a25bc01aae8042f1"
+      },
+      "state": "local-candidate-unreviewed",
+      "repositoryStatus": "pending"
+    },
+    {
+      "id": "deep-scene-baker-3",
+      "generationId": "ea672632-bc0d-4e32-9e49-b7dd5a7b4855",
+      "asset": {
+        "width": 1448,
+        "height": 1086,
+        "bytes": 484402,
+        "sha256": "9a93933962c982b92dbe6edac7f99c02191e8b894d482f4a41095dc3ebde533d"
+      },
+      "state": "local-candidate-unreviewed",
+      "repositoryStatus": "pending"
+    },
+    {
+      "id": "deep-tool-baker-1",
+      "generationId": "a93c2523-3a22-4151-af35-d9157a991f7c",
+      "asset": {
+        "width": 1448,
+        "height": 1086,
+        "bytes": 413936,
+        "sha256": "b213270e2b81edb88ddd7f61a61e165647fe30c63660bb03bf7d589736ab0556"
+      },
+      "state": "local-candidate-unreviewed",
+      "repositoryStatus": "pending"
+    },
+    {
+      "id": "deep-tool-baker-2",
+      "generationId": "e473b6a6-999d-4b21-9eac-e9047d0ac893",
+      "asset": {
+        "width": 1448,
+        "height": 1086,
+        "bytes": 261918,
+        "sha256": "2ae4d3153cad912795415958cd710c2acbabf58fe86bd641ad65342e1abedc72"
+      },
+      "state": "local-candidate-unreviewed",
+      "repositoryStatus": "pending"
+    }
+  ],
+  "remaining": [
+    {
+      "id": "deep-scene-baker-4",
+      "label": "パン職人｜仕上げ・衛生",
+      "spec": {
+        "aspectRatio": "4:3",
+        "minWidth": 960,
+        "minHeight": 720,
+        "maxBytes": 550000
+      },
+      "prompt": "まなびたねの児童生徒向け高品質職業百科事典、精密な写実寄りデジタルイラスト。日本の一般的な現代の職場を想定した架空の教育用場面。物の構造・質感・人体・安全装備・職業描写を正確に、自然光、落ち着いた色、適切な空間と遠近。特定企業・実在人物・ロゴ・透かし・読める文字・個人情報・UI・合成コラージュなし。危険作業の操作手順や数値設定は描かない。性別や年齢の固定観念を避ける。 衛生的な小規模ベーカリーの製造室、作業台と業務用設備。場面のテーマ：仕上げ・衛生。商品を整え、原材料や作業場所を管理する。。手順の指南ではなく、仕事の目的や協力関係が伝わる安全な静止場面。一場面の自然な風景。 横4:3構図。",
+      "status": "independent-original-required"
+    },
+    {
+      "id": "deep-tool-baker-3",
+      "label": "パン職人｜オーブン",
+      "spec": {
+        "aspectRatio": "4:3",
+        "minWidth": 960,
+        "minHeight": 720,
+        "maxBytes": 450000
+      },
+      "prompt": "まなびたねの児童生徒向け高品質職業百科事典、精密な写実寄りデジタルイラスト。日本の一般的な現代の職場を想定した架空の教育用場面。物の構造・質感・人体・安全装備・職業描写を正確に、自然光、落ち着いた色、適切な空間と遠近。特定企業・実在人物・ロゴ・透かし・読める文字・個人情報・UI・合成コラージュなし。危険作業の操作手順や数値設定は描かない。性別や年齢の固定観念を避ける。 衛生的な小規模ベーカリーの製造室、作業台と業務用設備。業務用パン焼成オーブン、閉じた扉、加熱作業なし。用途：パンを加熱して焼き上げる設備。。単一の道具や設備を主役に、輪郭・材質・形状を観察しやすい構図。 横4:3構図。",
+      "status": "independent-original-required"
+    }
+  ]
+}

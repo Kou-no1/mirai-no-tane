@@ -1,0 +1,62 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-13",
+  "status": "reference-only",
+  "warning": "Not an import batch. No added or approved asset. Binary originals remain in local reference package.",
+  "package": {
+    "name": "mirai-mechanic-reference-pack-01.zip",
+    "bytes": 11441750,
+    "sha256": "7c556beacab96742c905cdb376144e5865f38cb653167fbeacf8568e96074f88"
+  },
+  "existingIntake": {
+    "items": 14,
+    "sha256": "b2ab09c8669bf232d20bffc390a265dc04e9ae2b9a7e81964d7147f846f78ebd",
+    "decodeAndHashReverified": true
+  },
+  "items": [
+    {
+      "file": "reference-only/01-workshop-overview.png",
+      "generationId": "4e99ea94-f500-4a08-a827-94e413f982c9",
+      "proposedSlot": "deep-place-mechanic",
+      "width": 1536,
+      "height": 1024,
+      "bytes": 3074308,
+      "sha256": "85c96ecc72d27919582cbd21c4ec94e118b0891c58d0748e83464f435644d647",
+      "reason": "メーカー風の車両エンブレム。架空の無銘車両に修正が必要。",
+      "state": "reference-only-not-for-import"
+    },
+    {
+      "file": "reference-only/02-repair-scene.png",
+      "generationId": "bd744013-0cf7-4122-9683-21ed905fb1ca",
+      "proposedSlot": "deep-scene-mechanic-3",
+      "width": 1448,
+      "height": 1086,
+      "bytes": 2933006,
+      "sha256": "1d6ded709e826a282075a04f9213e34c076fab5e0db414d90ea86492422404b6",
+      "reason": "診断機器の単体ではなく整備作業。工具とリフト周辺の安全性に要確認。",
+      "state": "reference-only-not-for-import"
+    },
+    {
+      "file": "reference-only/03-engine-demonstration.png",
+      "generationId": "0ed06a1c-f837-434e-ba79-046374540617",
+      "proposedSlot": null,
+      "width": 1448,
+      "height": 1086,
+      "bytes": 2860035,
+      "sha256": "0597ee069929168a08cc99fbba2c88a476f231e1725ca82480f50db9a2391b1c",
+      "reason": "指定外の題材・文字入り看板・子どもが作業区画にいる構図。",
+      "state": "reference-only-not-for-import"
+    },
+    {
+      "file": "reference-only/04-repair-scene-retry.png",
+      "generationId": "6dbaa00e-7eb1-4746-a0cd-fdcb8f483997",
+      "proposedSlot": "deep-scene-mechanic-3",
+      "width": 1448,
+      "height": 1086,
+      "bytes": 2716671,
+      "sha256": "559d4d13f7e3199fba6d4d3c4936ce283c4ed383dc185b06bdf532d6f143a089",
+      "reason": "全景修正にならず整備作業と文字入り看板。",
+      "state": "reference-only-not-for-import"
+    }
+  ]
+}
