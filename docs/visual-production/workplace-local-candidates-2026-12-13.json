@@ -3,22 +3,22 @@
   "date": "2026-12-13",
   "warning": "Local candidate metadata only. No uploaded assets or visual approval claimed. Keep generated originals outside repository.",
   "archive": {
-    "name": "mirai-workplace-visual-staged-20.zip",
-    "bytes": 7563809,
-    "sha256": "8e18a35a06cf0ba440bba9d4c24c08df5eeb08d9242d00942c1616e86cc416b9",
-    "items": 20
+    "name": "mirai-workplace-visual-staged-21.zip",
+    "bytes": 7993944,
+    "sha256": "7b35792b1cc859a89d5896c30a07834a01f95eb9a9ce5be96acc65d8a50d1cf0",
+    "items": 21
   },
   "technicalChecks": {
     "allDecoded": true,
     "sha256Matches": true,
     "uniqueHashes": true,
     "zipIntegrity": true,
-    "previous19Unchanged": true
+    "previous20Unchanged": true
   },
   "review": {
     "approval": false,
     "githubUpload": false,
-    "notes": "Salon panorama candidate; product labels and mirror geometry require final review. Review HTML not updated."
+    "notes": "Preparation scene candidate; final tool geometry and hygiene review pending. Review HTML not updated."
   },
   "items": [
     {
@@ -358,6 +358,25 @@
         "sha256": "27aeaeceeb5f07837698f7d35a3e08d011e54f13febb303ba01437cd6fdd3fe3"
       },
       "webpQuality": 95
+    },
+    {
+      "id": "deep-scene-hairdresser-1",
+      "generationId": "97e391a5-baa8-4282-847f-200522f986f4",
+      "asset": {
+        "width": 1448,
+        "height": 1086,
+        "bytes": 429762,
+        "sha256": "89537a49edcdfd774adfb61a2f044e6e8ab841109a4d2bfe0b39bd3d238fcb35"
+      },
+      "state": "local-candidate-unreviewed",
+      "repositoryStatus": "pending",
+      "original": {
+        "width": 1448,
+        "height": 1086,
+        "format": "PNG",
+        "sha256": "e872ca824198e9c32ad278eb7f0db03d091c8ea5db01782abfa4123cd8d150b3"
+      },
+      "webpQuality": 95
     }
   ],
   "remaining": [
@@ -505,17 +524,6 @@
       "prompt": "まなびたねの児童生徒向け高品質職業百科事典、精密な写実寄りデジタルイラスト。日本の一般的な現代の職場を想定した架空の教育用場面。物の構造・質感・人体・安全装備・職業描写を正確に、自然光、落ち着いた色、適切な空間と遠近。特定企業・実在人物・ロゴ・透かし・読める文字・個人情報・UI・合成コラージュなし。危険作業の操作手順や数値設定は描かない。性別や年齢の固定観念を避ける。 整理された自動車整備工場、車と点検用機器、作業区画。場面のテーマ：確認・説明。整備後の状態を確認し、内容を利用者に説明する。。手順の指南ではなく、仕事の目的や協力関係が伝わる安全な静止場面。一場面の自然な風景。 横4:3構図。"
     },
     {
-      "id": "deep-scene-hairdresser-1",
-      "label": "美容師｜準備",
-      "spec": {
-        "aspectRatio": "4:3",
-        "minWidth": 960,
-        "minHeight": 720,
-        "maxBytes": 550000
-      },
-      "prompt": "まなびたねの児童生徒向け高品質職業百科事典、精密な写実寄りデジタルイラスト。日本の一般的な現代の職場を想定した架空の教育用場面。物の構造・質感・人体・安全装備・職業描写を正確に、自然光、落ち着いた色、適切な空間と遠近。特定企業・実在人物・ロゴ・透かし・読める文字・個人情報・UI・合成コラージュなし。危険作業の操作手順や数値設定は描かない。性別や年齢の固定観念を避ける。 明るい美容室、鏡と椅子、衛生管理された道具。場面のテーマ：準備。予約や道具、衛生状態を確認する。。手順の指南ではなく、仕事の目的や協力関係が伝わる安全な静止場面。一場面の自然な風景。 横4:3構図。"
-    },
-    {
       "id": "deep-scene-hairdresser-2",
       "label": "美容師｜相談",
       "spec": {
@@ -601,7 +609,7 @@
     {
       "job": "hairdresser",
       "slots": 8,
-      "candidates": 1
+      "candidates": 2
     },
     {
       "job": "teacher",
