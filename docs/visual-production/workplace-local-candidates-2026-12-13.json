@@ -1,24 +1,26 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-13",
+  "date": "2026-12-15",
   "warning": "Local candidate metadata only. No uploaded assets or visual approval claimed. Keep generated originals outside repository.",
   "archive": {
-    "name": "mirai-workplace-visual-staged-22.zip",
-    "bytes": 8337928,
-    "sha256": "f7ff1ef5f1cb288c7707872dd7914e03440ef205d1be1bb77d692a98a9d38e14",
-    "items": 22
+    "name": "mirai-workplace-visual-staged-40.zip",
+    "bytes": 15392874,
+    "sha256": "45ddb998f623a0de798885db85f7a951f96ff6a413576d93bd1f50f71f606045",
+    "items": 40
   },
   "technicalChecks": {
     "allDecoded": true,
     "sha256Matches": true,
     "uniqueHashes": true,
     "zipIntegrity": true,
-    "previous21Unchanged": true
+    "previous22Unchanged": true,
+    "reviewEmbeddedHashesMatch": true,
+    "reviewGateSimulatedDom": true
   },
   "review": {
     "approval": false,
     "githubUpload": false,
-    "notes": "Salon consultation candidate. Final visual and rights review pending. Review HTML not updated."
+    "notes": "40候補・全件未承認。独立生成18枚追加、既存22枚はバイト一致。縮小一覧目視確認済みだが道具カット（美容師の鏡、小学校教員の黒板・学習記録）は人物を含むため、道具の主役性・反射整合性・職業描写を原寸で要確認。ブラウザ実機試験は環境に実行バイナリがなく未実施。Nodeの模擬DOMで承認ゲートと出力、拡大ハンドラを試験。画像のGitHub入稿・公開なし。"
   },
   "items": [
     {
@@ -396,213 +398,356 @@
         "sha256": "d4ca2c072b212c756e3b5224024b63492d0788744c6f7bea0e5491cc435a6355"
       },
       "webpQuality": 95
-    }
-  ],
-  "remaining": [
-    {
-      "id": "deep-place-teacher",
-      "label": "小学校教員の職場全景",
-      "spec": {
-        "aspectRatio": "3:2",
-        "minWidth": 1200,
-        "minHeight": 800,
-        "maxBytes": 550000
-      },
-      "prompt": "まなびたねの児童生徒向け高品質職業百科事典、精密な写実寄りデジタルイラスト。日本の一般的な現代の職場を想定した架空の教育用場面。物の構造・質感・人体・安全装備・職業描写を正確に、自然光、落ち着いた色、適切な空間と遠近。特定企業・実在人物・ロゴ・透かし・読める文字・個人情報・UI・合成コラージュなし。危険作業の操作手順や数値設定は描かない。性別や年齢の固定観念を避ける。 明るい日本の小学校の教室、机、椅子、黒板、提示教材。職場の全体像、作業する場所、道具の配置を見渡す広角構図。職務の安全と利用者の尊厳を尊重する。一場面の自然な風景。 横3:2構図。"
-    },
-    {
-      "id": "deep-scene-teacher-1",
-      "label": "小学校教員｜準備",
-      "spec": {
-        "aspectRatio": "4:3",
-        "minWidth": 960,
-        "minHeight": 720,
-        "maxBytes": 550000
-      },
-      "prompt": "まなびたねの児童生徒向け高品質職業百科事典、精密な写実寄りデジタルイラスト。日本の一般的な現代の職場を想定した架空の教育用場面。物の構造・質感・人体・安全装備・職業描写を正確に、自然光、落ち着いた色、適切な空間と遠近。特定企業・実在人物・ロゴ・透かし・読める文字・個人情報・UI・合成コラージュなし。危険作業の操作手順や数値設定は描かない。性別や年齢の固定観念を避ける。 明るい日本の小学校の教室、机、椅子、黒板、提示教材。場面のテーマ：準備。学習のねらいを確かめ、教材や教室の環境を整える。。手順の指南ではなく、仕事の目的や協力関係が伝わる安全な静止場面。一場面の自然な風景。 横4:3構図。"
-    },
-    {
-      "id": "deep-scene-teacher-2",
-      "label": "小学校教員｜授業",
-      "spec": {
-        "aspectRatio": "4:3",
-        "minWidth": 960,
-        "minHeight": 720,
-        "maxBytes": 550000
-      },
-      "prompt": "まなびたねの児童生徒向け高品質職業百科事典、精密な写実寄りデジタルイラスト。日本の一般的な現代の職場を想定した架空の教育用場面。物の構造・質感・人体・安全装備・職業描写を正確に、自然光、落ち着いた色、適切な空間と遠近。特定企業・実在人物・ロゴ・透かし・読める文字・個人情報・UI・合成コラージュなし。危険作業の操作手順や数値設定は描かない。性別や年齢の固定観念を避ける。 明るい日本の小学校の教室、机、椅子、黒板、提示教材。場面のテーマ：授業。子どもの反応を見ながら説明や活動を工夫する。。手順の指南ではなく、仕事の目的や協力関係が伝わる安全な静止場面。一場面の自然な風景。 横4:3構図。"
-    },
-    {
-      "id": "deep-scene-teacher-3",
-      "label": "小学校教員｜交流・支援",
-      "spec": {
-        "aspectRatio": "4:3",
-        "minWidth": 960,
-        "minHeight": 720,
-        "maxBytes": 550000
-      },
-      "prompt": "まなびたねの児童生徒向け高品質職業百科事典、精密な写実寄りデジタルイラスト。日本の一般的な現代の職場を想定した架空の教育用場面。物の構造・質感・人体・安全装備・職業描写を正確に、自然光、落ち着いた色、適切な空間と遠近。特定企業・実在人物・ロゴ・透かし・読める文字・個人情報・UI・合成コラージュなし。危険作業の操作手順や数値設定は描かない。性別や年齢の固定観念を避ける。 明るい日本の小学校の教室、机、椅子、黒板、提示教材。場面のテーマ：交流・支援。休み時間や相談の場で子どもの様子を確かめ、必要な支援を考える。。手順の指南ではなく、仕事の目的や協力関係が伝わる安全な静止場面。一場面の自然な風景。 横4:3構図。"
-    },
-    {
-      "id": "deep-scene-teacher-4",
-      "label": "小学校教員｜記録・連携",
-      "spec": {
-        "aspectRatio": "4:3",
-        "minWidth": 960,
-        "minHeight": 720,
-        "maxBytes": 550000
-      },
-      "prompt": "まなびたねの児童生徒向け高品質職業百科事典、精密な写実寄りデジタルイラスト。日本の一般的な現代の職場を想定した架空の教育用場面。物の構造・質感・人体・安全装備・職業描写を正確に、自然光、落ち着いた色、適切な空間と遠近。特定企業・実在人物・ロゴ・透かし・読める文字・個人情報・UI・合成コラージュなし。危険作業の操作手順や数値設定は描かない。性別や年齢の固定観念を避ける。 明るい日本の小学校の教室、机、椅子、黒板、提示教材。場面のテーマ：記録・連携。学びを振り返り、同僚と相談して次の授業に生かす。。手順の指南ではなく、仕事の目的や協力関係が伝わる安全な静止場面。一場面の自然な風景。 横4:3構図。"
-    },
-    {
-      "id": "deep-tool-teacher-1",
-      "label": "小学校教員｜黒板・提示教材",
-      "spec": {
-        "aspectRatio": "4:3",
-        "minWidth": 960,
-        "minHeight": 720,
-        "maxBytes": 450000
-      },
-      "prompt": "まなびたねの児童生徒向け高品質職業百科事典、精密な写実寄りデジタルイラスト。日本の一般的な現代の職場を想定した架空の教育用場面。物の構造・質感・人体・安全装備・職業描写を正確に、自然光、落ち着いた色、適切な空間と遠近。特定企業・実在人物・ロゴ・透かし・読める文字・個人情報・UI・合成コラージュなし。危険作業の操作手順や数値設定は描かない。性別や年齢の固定観念を避ける。 明るい日本の小学校の教室、机、椅子、黒板、提示教材。黒板と図や形の提示教材、文字なし。用途：考えや図を見える形にして、みんなで共有する。。単一の道具や設備を主役に、輪郭・材質・形状を観察しやすい構図。 横4:3構図。"
-    },
-    {
-      "id": "deep-tool-teacher-2",
-      "label": "小学校教員｜ICT端末",
-      "spec": {
-        "aspectRatio": "4:3",
-        "minWidth": 960,
-        "minHeight": 720,
-        "maxBytes": 450000
-      },
-      "prompt": "まなびたねの児童生徒向け高品質職業百科事典、精密な写実寄りデジタルイラスト。日本の一般的な現代の職場を想定した架空の教育用場面。物の構造・質感・人体・安全装備・職業描写を正確に、自然光、落ち着いた色、適切な空間と遠近。特定企業・実在人物・ロゴ・透かし・読める文字・個人情報・UI・合成コラージュなし。危険作業の操作手順や数値設定は描かない。性別や年齢の固定観念を避ける。 明るい日本の小学校の教室、机、椅子、黒板、提示教材。児童用タブレット端末と保護ケース、画面は抽象的。用途：資料を見せたり、児童の考えを共有したりする。。単一の道具や設備を主役に、輪郭・材質・形状を観察しやすい構図。 横4:3構図。"
-    },
-    {
-      "id": "deep-tool-teacher-3",
-      "label": "小学校教員｜学習記録",
-      "spec": {
-        "aspectRatio": "4:3",
-        "minWidth": 960,
-        "minHeight": 720,
-        "maxBytes": 450000
-      },
-      "prompt": "まなびたねの児童生徒向け高品質職業百科事典、精密な写実寄りデジタルイラスト。日本の一般的な現代の職場を想定した架空の教育用場面。物の構造・質感・人体・安全装備・職業描写を正確に、自然光、落ち着いた色、適切な空間と遠近。特定企業・実在人物・ロゴ・透かし・読める文字・個人情報・UI・合成コラージュなし。危険作業の操作手順や数値設定は描かない。性別や年齢の固定観念を避ける。 明るい日本の小学校の教室、机、椅子、黒板、提示教材。架空の学習記録用ノート、文字や実データを描かない。用途：学習の様子を整理し、次の授業や支援を考える。。単一の道具や設備を主役に、輪郭・材質・形状を観察しやすい構図。 横4:3構図。"
-    },
-    {
-      "id": "deep-scene-baker-4",
-      "label": "パン職人｜仕上げ・衛生",
-      "spec": {
-        "aspectRatio": "4:3",
-        "minWidth": 960,
-        "minHeight": 720,
-        "maxBytes": 550000
-      },
-      "prompt": "まなびたねの児童生徒向け高品質職業百科事典、精密な写実寄りデジタルイラスト。日本の一般的な現代の職場を想定した架空の教育用場面。物の構造・質感・人体・安全装備・職業描写を正確に、自然光、落ち着いた色、適切な空間と遠近。特定企業・実在人物・ロゴ・透かし・読める文字・個人情報・UI・合成コラージュなし。危険作業の操作手順や数値設定は描かない。性別や年齢の固定観念を避ける。 衛生的な小規模ベーカリーの製造室、作業台と業務用設備。場面のテーマ：仕上げ・衛生。商品を整え、原材料や作業場所を管理する。。手順の指南ではなく、仕事の目的や協力関係が伝わる安全な静止場面。一場面の自然な風景。 横4:3構図。"
-    },
-    {
-      "id": "deep-tool-baker-3",
-      "label": "パン職人｜オーブン",
-      "spec": {
-        "aspectRatio": "4:3",
-        "minWidth": 960,
-        "minHeight": 720,
-        "maxBytes": 450000
-      },
-      "prompt": "まなびたねの児童生徒向け高品質職業百科事典、精密な写実寄りデジタルイラスト。日本の一般的な現代の職場を想定した架空の教育用場面。物の構造・質感・人体・安全装備・職業描写を正確に、自然光、落ち着いた色、適切な空間と遠近。特定企業・実在人物・ロゴ・透かし・読める文字・個人情報・UI・合成コラージュなし。危険作業の操作手順や数値設定は描かない。性別や年齢の固定観念を避ける。 衛生的な小規模ベーカリーの製造室、作業台と業務用設備。業務用パン焼成オーブン、閉じた扉、加熱作業なし。用途：パンを加熱して焼き上げる設備。。単一の道具や設備を主役に、輪郭・材質・形状を観察しやすい構図。 横4:3構図。"
-    },
-    {
-      "id": "deep-place-mechanic",
-      "label": "自動車整備士の職場全景",
-      "spec": {
-        "aspectRatio": "3:2",
-        "minWidth": 1200,
-        "minHeight": 800,
-        "maxBytes": 550000
-      },
-      "prompt": "まなびたねの児童生徒向け高品質職業百科事典、精密な写実寄りデジタルイラスト。日本の一般的な現代の職場を想定した架空の教育用場面。物の構造・質感・人体・安全装備・職業描写を正確に、自然光、落ち着いた色、適切な空間と遠近。特定企業・実在人物・ロゴ・透かし・読める文字・個人情報・UI・合成コラージュなし。危険作業の操作手順や数値設定は描かない。性別や年齢の固定観念を避ける。 整理された自動車整備工場、車と点検用機器、作業区画。職場の全体像、作業する場所、道具の配置を見渡す広角構図。職務の安全と利用者の尊厳を尊重する。一場面の自然な風景。 横3:2構図。"
-    },
-    {
-      "id": "deep-scene-mechanic-3",
-      "label": "自動車整備士｜整備",
-      "spec": {
-        "aspectRatio": "4:3",
-        "minWidth": 960,
-        "minHeight": 720,
-        "maxBytes": 550000
-      },
-      "prompt": "まなびたねの児童生徒向け高品質職業百科事典、精密な写実寄りデジタルイラスト。日本の一般的な現代の職場を想定した架空の教育用場面。物の構造・質感・人体・安全装備・職業描写を正確に、自然光、落ち着いた色、適切な空間と遠近。特定企業・実在人物・ロゴ・透かし・読める文字・個人情報・UI・合成コラージュなし。危険作業の操作手順や数値設定は描かない。性別や年齢の固定観念を避ける。 整理された自動車整備工場、車と点検用機器、作業区画。場面のテーマ：整備。定められた範囲・手順に従い、必要な整備を行う。。手順の指南ではなく、仕事の目的や協力関係が伝わる安全な静止場面。一場面の自然な風景。 横4:3構図。"
-    },
-    {
-      "id": "deep-scene-mechanic-4",
-      "label": "自動車整備士｜確認・説明",
-      "spec": {
-        "aspectRatio": "4:3",
-        "minWidth": 960,
-        "minHeight": 720,
-        "maxBytes": 550000
-      },
-      "prompt": "まなびたねの児童生徒向け高品質職業百科事典、精密な写実寄りデジタルイラスト。日本の一般的な現代の職場を想定した架空の教育用場面。物の構造・質感・人体・安全装備・職業描写を正確に、自然光、落ち着いた色、適切な空間と遠近。特定企業・実在人物・ロゴ・透かし・読める文字・個人情報・UI・合成コラージュなし。危険作業の操作手順や数値設定は描かない。性別や年齢の固定観念を避ける。 整理された自動車整備工場、車と点検用機器、作業区画。場面のテーマ：確認・説明。整備後の状態を確認し、内容を利用者に説明する。。手順の指南ではなく、仕事の目的や協力関係が伝わる安全な静止場面。一場面の自然な風景。 横4:3構図。"
     },
     {
       "id": "deep-scene-hairdresser-3",
-      "label": "美容師｜施術",
-      "spec": {
-        "aspectRatio": "4:3",
-        "minWidth": 960,
-        "minHeight": 720,
-        "maxBytes": 550000
+      "generationId": "23342067-2b09-4ce0-bfa9-2fcc4603b170",
+      "asset": {
+        "width": 1448,
+        "height": 1086,
+        "bytes": 389678,
+        "sha256": "7d692b276e5aefd46371cf7b242bf39dad851e91079f989549a9f9c668bf58ef"
       },
-      "prompt": "まなびたねの児童生徒向け高品質職業百科事典、精密な写実寄りデジタルイラスト。日本の一般的な現代の職場を想定した架空の教育用場面。物の構造・質感・人体・安全装備・職業描写を正確に、自然光、落ち着いた色、適切な空間と遠近。特定企業・実在人物・ロゴ・透かし・読める文字・個人情報・UI・合成コラージュなし。危険作業の操作手順や数値設定は描かない。性別や年齢の固定観念を避ける。 明るい美容室、鏡と椅子、衛生管理された道具。場面のテーマ：施術。専門的な技能を用いて、希望と状態に合う施術を行う。。手順の指南ではなく、仕事の目的や協力関係が伝わる安全な静止場面。一場面の自然な風景。 横4:3構図。"
+      "state": "local-candidate-unreviewed",
+      "repositoryStatus": "pending",
+      "original": {
+        "width": 1448,
+        "height": 1086,
+        "format": "PNG",
+        "sha256": "44d7e12938992d7bb1d55409310e0fc803face906c0fa48dd6f5fbd2eb077c50"
+      },
+      "webpQuality": 95
     },
     {
       "id": "deep-scene-hairdresser-4",
-      "label": "美容師｜仕上げ・片付け",
-      "spec": {
-        "aspectRatio": "4:3",
-        "minWidth": 960,
-        "minHeight": 720,
-        "maxBytes": 550000
+      "generationId": "08999c9c-9c99-4e95-bf24-bdd8f8bab690",
+      "asset": {
+        "width": 1448,
+        "height": 1086,
+        "bytes": 395566,
+        "sha256": "793c993e574198b837497381edbe60889a68aca56c8532f5d83afe4e6b68c7e4"
       },
-      "prompt": "まなびたねの児童生徒向け高品質職業百科事典、精密な写実寄りデジタルイラスト。日本の一般的な現代の職場を想定した架空の教育用場面。物の構造・質感・人体・安全装備・職業描写を正確に、自然光、落ち着いた色、適切な空間と遠近。特定企業・実在人物・ロゴ・透かし・読める文字・個人情報・UI・合成コラージュなし。危険作業の操作手順や数値設定は描かない。性別や年齢の固定観念を避ける。 明るい美容室、鏡と椅子、衛生管理された道具。場面のテーマ：仕上げ・片付け。仕上がりを確認し、使用した道具や場所を整える。。手順の指南ではなく、仕事の目的や協力関係が伝わる安全な静止場面。一場面の自然な風景。 横4:3構図。"
+      "state": "local-candidate-unreviewed",
+      "repositoryStatus": "pending",
+      "original": {
+        "width": 1448,
+        "height": 1086,
+        "format": "PNG",
+        "sha256": "c8f78fd445feb3af028143739f97cf905709a7adf70b434e9cf193895918cebc"
+      },
+      "webpQuality": 95
     },
     {
       "id": "deep-tool-hairdresser-1",
-      "label": "美容師｜はさみ",
-      "spec": {
-        "aspectRatio": "4:3",
-        "minWidth": 960,
-        "minHeight": 720,
-        "maxBytes": 450000
+      "generationId": "29689415-5b52-493d-b663-284984427717",
+      "asset": {
+        "width": 1448,
+        "height": 1086,
+        "bytes": 377758,
+        "sha256": "e62581c4eabe68cc3ae89db7bf67e91de5dc8a2f2864c8335cc846b237985d6a"
       },
-      "prompt": "まなびたねの児童生徒向け高品質職業百科事典、精密な写実寄りデジタルイラスト。日本の一般的な現代の職場を想定した架空の教育用場面。物の構造・質感・人体・安全装備・職業描写を正確に、自然光、落ち着いた色、適切な空間と遠近。特定企業・実在人物・ロゴ・透かし・読める文字・個人情報・UI・合成コラージュなし。危険作業の操作手順や数値設定は描かない。性別や年齢の固定観念を避ける。 明るい美容室、鏡と椅子、衛生管理された道具。美容師用のはさみ、閉じた状態で台に置く。用途：髪の形を整えるための専門用具。。単一の道具や設備を主役に、輪郭・材質・形状を観察しやすい構図。 横4:3構図。"
+      "state": "local-candidate-unreviewed",
+      "repositoryStatus": "pending",
+      "original": {
+        "width": 1448,
+        "height": 1086,
+        "format": "PNG",
+        "sha256": "b9696a440b182e4cd7e816b2058034efbe45b0a44feb841ee2cadc6870a0fe28"
+      },
+      "webpQuality": 95
     },
     {
       "id": "deep-tool-hairdresser-2",
-      "label": "美容師｜くし",
-      "spec": {
-        "aspectRatio": "4:3",
-        "minWidth": 960,
-        "minHeight": 720,
-        "maxBytes": 450000
+      "generationId": "9e65d02c-db3d-4e23-941b-b676ffa3347b",
+      "asset": {
+        "width": 1448,
+        "height": 1086,
+        "bytes": 387170,
+        "sha256": "5019a69b2337f40591e4d6d58fc2bb03bce0b83c3872d23c453af98c829af66d"
       },
-      "prompt": "まなびたねの児童生徒向け高品質職業百科事典、精密な写実寄りデジタルイラスト。日本の一般的な現代の職場を想定した架空の教育用場面。物の構造・質感・人体・安全装備・職業描写を正確に、自然光、落ち着いた色、適切な空間と遠近。特定企業・実在人物・ロゴ・透かし・読める文字・個人情報・UI・合成コラージュなし。危険作業の操作手順や数値設定は描かない。性別や年齢の固定観念を避ける。 明るい美容室、鏡と椅子、衛生管理された道具。美容室のくし、歯の形と素材がわかる。用途：髪を整え、分けたり方向をそろえたりする。。単一の道具や設備を主役に、輪郭・材質・形状を観察しやすい構図。 横4:3構図。"
+      "state": "local-candidate-unreviewed",
+      "repositoryStatus": "pending",
+      "original": {
+        "width": 1448,
+        "height": 1086,
+        "format": "PNG",
+        "sha256": "9a677c9667ee5dcb66e51ba52de13c47b72558519a4a438dd682a5937ca60fb0"
+      },
+      "webpQuality": 95
     },
     {
       "id": "deep-tool-hairdresser-3",
-      "label": "美容師｜鏡",
-      "spec": {
-        "aspectRatio": "4:3",
-        "minWidth": 960,
-        "minHeight": 720,
-        "maxBytes": 450000
+      "generationId": "af6065fe-1913-4cf6-ac2b-107b4eedfed2",
+      "asset": {
+        "width": 1448,
+        "height": 1086,
+        "bytes": 420404,
+        "sha256": "5e0b81241ac37d41231c891d7c03ab1a874abdd62d4810aced5abbd40e240ad6"
       },
-      "prompt": "まなびたねの児童生徒向け高品質職業百科事典、精密な写実寄りデジタルイラスト。日本の一般的な現代の職場を想定した架空の教育用場面。物の構造・質感・人体・安全装備・職業描写を正確に、自然光、落ち着いた色、適切な空間と遠近。特定企業・実在人物・ロゴ・透かし・読める文字・個人情報・UI・合成コラージュなし。危険作業の操作手順や数値設定は描かない。性別や年齢の固定観念を避ける。 明るい美容室、鏡と椅子、衛生管理された道具。美容室の大きな鏡と整えられた台。用途：お客さんと仕上がりや途中の状態を確認する。。単一の道具や設備を主役に、輪郭・材質・形状を観察しやすい構図。 横4:3構図。"
+      "state": "local-candidate-unreviewed",
+      "repositoryStatus": "pending",
+      "original": {
+        "width": 1448,
+        "height": 1086,
+        "format": "PNG",
+        "sha256": "fd1093081bdf22ebe51c64071c62e17482d5921ea360befeeefd4737b2062923"
+      },
+      "webpQuality": 95
+    },
+    {
+      "id": "deep-scene-baker-4",
+      "generationId": "e7e46c2f-aa98-49f3-b5ac-0a1229147e13",
+      "asset": {
+        "width": 1448,
+        "height": 1086,
+        "bytes": 411600,
+        "sha256": "ff0995b26b269539bba3155d2fbe509335a4fb285dc1cd5a93606dccaab7016c"
+      },
+      "state": "local-candidate-unreviewed",
+      "repositoryStatus": "pending",
+      "original": {
+        "width": 1448,
+        "height": 1086,
+        "format": "PNG",
+        "sha256": "b1b259731a8e27ff01184bf2113954a733bc1fe20b8dd2fbe7329da7a85e182a"
+      },
+      "webpQuality": 95
+    },
+    {
+      "id": "deep-tool-baker-3",
+      "generationId": "40e2cda2-d148-4f0f-853c-7dc1a5bebee6",
+      "asset": {
+        "width": 1448,
+        "height": 1086,
+        "bytes": 333898,
+        "sha256": "b41fee7a7d7122746308979826ece9d226d3f003773340c58c3d18c2b7e7531b"
+      },
+      "state": "local-candidate-unreviewed",
+      "repositoryStatus": "pending",
+      "original": {
+        "width": 1448,
+        "height": 1086,
+        "format": "PNG",
+        "sha256": "7cb27842458837f34f816803a01806810afe46a7505706934f4ea454d0ceeb2e"
+      },
+      "webpQuality": 95
+    },
+    {
+      "id": "deep-place-mechanic",
+      "generationId": "d5954486-54c7-4e44-bfb2-a3bdf769a9db",
+      "asset": {
+        "width": 1536,
+        "height": 1024,
+        "bytes": 534182,
+        "sha256": "e3c369c1c16e0fcb7441efe98ac1b4295e1f9d7dc56745efca303af7f87b2831"
+      },
+      "state": "local-candidate-unreviewed",
+      "repositoryStatus": "pending",
+      "original": {
+        "width": 1536,
+        "height": 1024,
+        "format": "PNG",
+        "sha256": "4bbb9464a38e364574ac6befce0476e23ae642ff8cecf36e07765fc96bb8fe8b"
+      },
+      "webpQuality": 93
+    },
+    {
+      "id": "deep-scene-mechanic-3",
+      "generationId": "64e90205-4aa5-470f-9658-f05108f64763",
+      "asset": {
+        "width": 1448,
+        "height": 1086,
+        "bytes": 416930,
+        "sha256": "c8950effd66b5b7d081eeaf6fbe2c0ac6d54a3281b18e730c8eacb3b646bd702"
+      },
+      "state": "local-candidate-unreviewed",
+      "repositoryStatus": "pending",
+      "original": {
+        "width": 1448,
+        "height": 1086,
+        "format": "PNG",
+        "sha256": "0d9f82b2e8877c09e653608eceb586e0b992a6e53def1127695155d9444b3e5a"
+      },
+      "webpQuality": 95
+    },
+    {
+      "id": "deep-scene-mechanic-4",
+      "generationId": "db3ec96b-256d-4a53-8994-819d6ddaadf9",
+      "asset": {
+        "width": 1448,
+        "height": 1086,
+        "bytes": 405708,
+        "sha256": "077fa670223a48a38a5256d27d29cffa9988b3c78c8a90f29ec6d641208aee40"
+      },
+      "state": "local-candidate-unreviewed",
+      "repositoryStatus": "pending",
+      "original": {
+        "width": 1448,
+        "height": 1086,
+        "format": "PNG",
+        "sha256": "c48d3b4b08fdeb10c4fd1dfae23949b0a6753f18336116733e19037ce1649e47"
+      },
+      "webpQuality": 95
+    },
+    {
+      "id": "deep-place-teacher",
+      "generationId": "9b229f68-0c9b-4e06-b2ed-44981cc28f02",
+      "asset": {
+        "width": 1536,
+        "height": 1024,
+        "bytes": 405278,
+        "sha256": "570e47a710a35754676a733774d292520105c8dc16601a02f7f39c32e4ad4d8a"
+      },
+      "state": "local-candidate-unreviewed",
+      "repositoryStatus": "pending",
+      "original": {
+        "width": 1536,
+        "height": 1024,
+        "format": "PNG",
+        "sha256": "986b02f34fc0e038ff99acfdfa1715cfcd4f7f44a3c928b2a99b3834a72a95be"
+      },
+      "webpQuality": 95
+    },
+    {
+      "id": "deep-scene-teacher-1",
+      "generationId": "902d7559-d291-4aa6-88e6-5251309ccc88",
+      "asset": {
+        "width": 1448,
+        "height": 1086,
+        "bytes": 375778,
+        "sha256": "6527d9683348655ccb96918bf57a1b3528b5e097b6f3117117cfb30ceaf34841"
+      },
+      "state": "local-candidate-unreviewed",
+      "repositoryStatus": "pending",
+      "original": {
+        "width": 1448,
+        "height": 1086,
+        "format": "PNG",
+        "sha256": "cad743bf2801c14aefaeaef52ecc4d94a7a13895dff304538a9a97e5bc455e18"
+      },
+      "webpQuality": 95
+    },
+    {
+      "id": "deep-scene-teacher-2",
+      "generationId": "ea68a97a-d245-4150-8ff3-d455eb67ba68",
+      "asset": {
+        "width": 1448,
+        "height": 1086,
+        "bytes": 385462,
+        "sha256": "e560f18e0063d9348c7dd891b86056ffe42de60be18e12de04e4b814a0eb19ee"
+      },
+      "state": "local-candidate-unreviewed",
+      "repositoryStatus": "pending",
+      "original": {
+        "width": 1448,
+        "height": 1086,
+        "format": "PNG",
+        "sha256": "059d7f587fce782c52c6b954998e22406bd4b358598c06741a9656ac0765c78f"
+      },
+      "webpQuality": 95
+    },
+    {
+      "id": "deep-scene-teacher-3",
+      "generationId": "7da4524d-2029-41c8-af15-af473fd4aa5e",
+      "asset": {
+        "width": 1448,
+        "height": 1086,
+        "bytes": 345418,
+        "sha256": "bb18d1ec9c93853ed715511827a76a2a84400ff5a1c43bbdb600a622071b8e45"
+      },
+      "state": "local-candidate-unreviewed",
+      "repositoryStatus": "pending",
+      "original": {
+        "width": 1448,
+        "height": 1086,
+        "format": "PNG",
+        "sha256": "0aa9cc78cdce909c67b5684c37d887294b552574b23f80b38bc056a63dd4ebc9"
+      },
+      "webpQuality": 95
+    },
+    {
+      "id": "deep-scene-teacher-4",
+      "generationId": "9415cb94-2bad-4097-b900-abfd71f34ecd",
+      "asset": {
+        "width": 1448,
+        "height": 1086,
+        "bytes": 316918,
+        "sha256": "c1389750752f899118a5c13d61d4e761b518ede9888f0107711ce9a0fea937ff"
+      },
+      "state": "local-candidate-unreviewed",
+      "repositoryStatus": "pending",
+      "original": {
+        "width": 1448,
+        "height": 1086,
+        "format": "PNG",
+        "sha256": "a0c93b6077828051e0a68cedfd42e023a82e4b5dde43211a0c129d7476421478"
+      },
+      "webpQuality": 95
+    },
+    {
+      "id": "deep-tool-teacher-1",
+      "generationId": "007a7288-c7db-4447-962b-6c64132c7278",
+      "asset": {
+        "width": 1448,
+        "height": 1086,
+        "bytes": 400696,
+        "sha256": "af6659fbd54ef08a5b3e41a64eb6284bb50111c6093ba0b352db4223d207a582"
+      },
+      "state": "local-candidate-unreviewed",
+      "repositoryStatus": "pending",
+      "original": {
+        "width": 1448,
+        "height": 1086,
+        "format": "PNG",
+        "sha256": "bf37fe06a11edf81e7e10e52a3f46823ee73fb848c966825902f89e63145914b"
+      },
+      "webpQuality": 95
+    },
+    {
+      "id": "deep-tool-teacher-2",
+      "generationId": "9fba578b-977a-4a1d-a109-a66c9df1e7aa",
+      "asset": {
+        "width": 1448,
+        "height": 1086,
+        "bytes": 369772,
+        "sha256": "8145d86ad503fe6690bd27a2f6b54315b52f3cd3a49d83d8957c34bd892c5277"
+      },
+      "state": "local-candidate-unreviewed",
+      "repositoryStatus": "pending",
+      "original": {
+        "width": 1448,
+        "height": 1086,
+        "format": "PNG",
+        "sha256": "c41ede4bb139bedb5b21b1da8c205fb6d2fd27a8786b6369bcaa22df5207bf88"
+      },
+      "webpQuality": 95
+    },
+    {
+      "id": "deep-tool-teacher-3",
+      "generationId": "ec863a10-cb22-4fff-a8ba-786b88fc1990",
+      "asset": {
+        "width": 1448,
+        "height": 1086,
+        "bytes": 376386,
+        "sha256": "23d08ccf9befbd4a45a18015a11529bf5710e9b51f496b86206491f95b7a837b"
+      },
+      "state": "local-candidate-unreviewed",
+      "repositoryStatus": "pending",
+      "original": {
+        "width": 1448,
+        "height": 1086,
+        "format": "PNG",
+        "sha256": "623df5ed8fdd9d257807282d77b46fdf905ae0b813c4efb96c029e0def48010c"
+      },
+      "webpQuality": 95
     }
   ],
+  "remaining": [],
   "priorityCoverage": [
     {
       "job": "baker",
       "slots": 8,
-      "candidates": 6
+      "candidates": 8
     },
     {
       "job": "nurse",
@@ -612,17 +757,17 @@
     {
       "job": "mechanic",
       "slots": 8,
-      "candidates": 5
+      "candidates": 8
     },
     {
       "job": "hairdresser",
       "slots": 8,
-      "candidates": 3
+      "candidates": 8
     },
     {
       "job": "teacher",
       "slots": 8,
-      "candidates": 0
+      "candidates": 8
     }
   ]
 }
