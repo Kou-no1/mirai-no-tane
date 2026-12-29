@@ -29,3 +29,31 @@ test("reject the entire draft on incompatible or malformed input",()=>{
   assert.throws(()=>restoreDraft(report,current));
  }
 });
+
+const formatError="確認記録の形式または枚数が違います。";
+const fieldsError="確認項目またはメモの形式が違います。";
+for(const [name,mutate,message] of [
+ ["null report",()=>null,formatError],
+ ["null item",r=>{r.items[1]=null;},formatError],
+ ["array checks",r=>{r.items[1].checks=[];},fieldsError],
+ ["numeric note",r=>{r.items[1].note=0;},fieldsError],
+ ["1001 characters",r=>{r.items[1].note="字".repeat(1001);},fieldsError],
+ ["renamed key",r=>{r.items[1].checks={other:true};},fieldsError],
+ ["invalid reviewer",r=>{r.reviewer=[];},formatError],
+ ["long reviewer",r=>{r.reviewer="名".repeat(101);},formatError],
+ ["invalid date type",r=>{r.reviewedAt=0;},formatError],
+ ["long date",r=>{r.reviewedAt="2026-01-011";},formatError],
+ ["changed image",r=>{r.items[0].sha256="x";},"画像が違います（1件）。対象ID：b"],
+ ["all changes",r=>{for(const row of r.items)row.sha256="x";},"画像が違います（2件）。対象ID：a、b"]
+]){
+ test("reject draft: "+name,()=>{
+  const report=fixture();
+  const input=mutate(report);
+  assert.throws(()=>restoreDraft(input===undefined?report:input,current),{message});
+ });
+}
+test("restore a 1000-character note",()=>{
+ const report=fixture();
+ report.items[0].note="字".repeat(1000);
+ assert.equal(restoreDraft(report,current)[1].note,report.items[0].note);
+});
