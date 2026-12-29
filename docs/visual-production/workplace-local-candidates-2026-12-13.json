@@ -1,0 +1,773 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-15",
+  "warning": "Local candidate metadata only. No uploaded assets or visual approval claimed. Keep generated originals outside repository.",
+  "archive": {
+    "name": "mirai-workplace-visual-staged-40.zip",
+    "bytes": 15392874,
+    "sha256": "45ddb998f623a0de798885db85f7a951f96ff6a413576d93bd1f50f71f606045",
+    "items": 40
+  },
+  "technicalChecks": {
+    "allDecoded": true,
+    "sha256Matches": true,
+    "uniqueHashes": true,
+    "zipIntegrity": true,
+    "previous22Unchanged": true,
+    "reviewEmbeddedHashesMatch": true,
+    "reviewGateSimulatedDom": true
+  },
+  "review": {
+    "approval": false,
+    "githubUpload": false,
+    "notes": "40候補・全件未承認。独立生成18枚追加、既存22枚はバイト一致。縮小一覧目視確認済みだが道具カット（美容師の鏡、小学校教員の黒板・学習記録）は人物を含むため、道具の主役性・反射整合性・職業描写を原寸で要確認。ブラウザ実機試験は環境に実行バイナリがなく未実施。Nodeの模擬DOMで承認ゲートと出力、拡大ハンドラを試験。画像のGitHub入稿・公開なし。"
+  },
+  "items": [
+    {
+      "id": "deep-place-baker",
+      "generationId": "d9957c18-a031-4a85-9194-4ed04a96cf20",
+      "asset": {
+        "width": 1446,
+        "height": 964,
+        "bytes": 444664,
+        "sha256": "75f4a397ca96d14900636734672bba29361702dd07c9db3d768711a6a86e1146"
+      },
+      "state": "local-candidate-unreviewed",
+      "repositoryStatus": "pending"
+    },
+    {
+      "id": "deep-scene-baker-1",
+      "generationId": "e574a8a7-3aee-420c-9933-1958b22b0621",
+      "asset": {
+        "width": 1448,
+        "height": 1086,
+        "bytes": 453486,
+        "sha256": "4e6129d330a2a963c96f8ac6736b02166213c20957a31750985bf5c10e10f00a"
+      },
+      "state": "local-candidate-unreviewed",
+      "repositoryStatus": "pending"
+    },
+    {
+      "id": "deep-scene-baker-2",
+      "generationId": "b992cc9e-5caf-4bc0-ab8b-cc4d2e40acf8",
+      "asset": {
+        "width": 1448,
+        "height": 1086,
+        "bytes": 440274,
+        "sha256": "e7dec51e4c762237e1383ad77be79aed451fadc7236b03a6a25bc01aae8042f1"
+      },
+      "state": "local-candidate-unreviewed",
+      "repositoryStatus": "pending"
+    },
+    {
+      "id": "deep-scene-baker-3",
+      "generationId": "ea672632-bc0d-4e32-9e49-b7dd5a7b4855",
+      "asset": {
+        "width": 1448,
+        "height": 1086,
+        "bytes": 484402,
+        "sha256": "9a93933962c982b92dbe6edac7f99c02191e8b894d482f4a41095dc3ebde533d"
+      },
+      "state": "local-candidate-unreviewed",
+      "repositoryStatus": "pending"
+    },
+    {
+      "id": "deep-tool-baker-1",
+      "generationId": "a93c2523-3a22-4151-af35-d9157a991f7c",
+      "asset": {
+        "width": 1448,
+        "height": 1086,
+        "bytes": 413936,
+        "sha256": "b213270e2b81edb88ddd7f61a61e165647fe30c63660bb03bf7d589736ab0556"
+      },
+      "state": "local-candidate-unreviewed",
+      "repositoryStatus": "pending"
+    },
+    {
+      "id": "deep-tool-baker-2",
+      "generationId": "e473b6a6-999d-4b21-9eac-e9047d0ac893",
+      "asset": {
+        "width": 1448,
+        "height": 1086,
+        "bytes": 261918,
+        "sha256": "2ae4d3153cad912795415958cd710c2acbabf58fe86bd641ad65342e1abedc72"
+      },
+      "state": "local-candidate-unreviewed",
+      "repositoryStatus": "pending"
+    },
+    {
+      "id": "deep-scene-nurse-2",
+      "generationId": "47558efe-2f99-4de6-9739-d55bc0d70a9f",
+      "asset": {
+        "width": 1448,
+        "height": 1086,
+        "bytes": 387514,
+        "sha256": "441828b2d3711d127b93f44873e5c86d7331ff5de4059f73007834c2b35a66c2"
+      },
+      "state": "local-candidate-unreviewed",
+      "repositoryStatus": "pending",
+      "original": {
+        "width": 1448,
+        "height": 1086,
+        "format": "PNG",
+        "sha256": "a662f292d4cd02dc4ea7bcf33d441fa34c4e4928f38f6f36f583be7eeaab2aca"
+      },
+      "webpQuality": 95
+    },
+    {
+      "id": "deep-place-nurse",
+      "generationId": "2415d06f-3059-4d5e-be7e-1d338bb10923",
+      "asset": {
+        "width": 1536,
+        "height": 1024,
+        "bytes": 394340,
+        "sha256": "2a06e6198019679b84a76a13b2495d5eeaa7d90b43f7fcb2ca4694b231f4f8c8"
+      },
+      "state": "local-candidate-unreviewed",
+      "repositoryStatus": "pending",
+      "original": {
+        "width": 1536,
+        "height": 1024,
+        "format": "PNG",
+        "sha256": "37e97c4cacc727bb08ae7ff6034598c05efebba4a525d4ca61d6392368dfffae"
+      },
+      "webpQuality": 95
+    },
+    {
+      "id": "deep-tool-nurse-2",
+      "generationId": "611dfdf1-40c3-4ad6-b9e7-4905b68c3824",
+      "asset": {
+        "width": 1448,
+        "height": 1086,
+        "bytes": 251134,
+        "sha256": "3885fc83c91c253adff81ab4ad3d024ec40406c6c9a1dbfabe7c93f83940fd25"
+      },
+      "state": "local-candidate-unreviewed",
+      "repositoryStatus": "pending",
+      "original": {
+        "width": 1448,
+        "height": 1086,
+        "format": "PNG",
+        "sha256": "c335c1b5cf3f83585ab546850081dbcd20f264b3ba1869f8ac9b56e0d14f066a"
+      },
+      "webpQuality": 95
+    },
+    {
+      "id": "deep-scene-nurse-1",
+      "generationId": "82becf52-ba2e-4d96-b9ec-bd61d01a9f0b",
+      "asset": {
+        "width": 1448,
+        "height": 1086,
+        "bytes": 334720,
+        "sha256": "aebc19be5b1a00de18b35525c694d4883e4e208f7801c0562391609dd288cec6"
+      },
+      "state": "local-candidate-unreviewed",
+      "repositoryStatus": "pending",
+      "original": {
+        "width": 1448,
+        "height": 1086,
+        "format": "PNG",
+        "sha256": "ede3bf065b638f9960d260b882c90997ec1329d33522ca2e48ea565741612466"
+      },
+      "webpQuality": 95
+    },
+    {
+      "id": "deep-scene-nurse-4",
+      "generationId": "ab1d996d-9374-474a-902c-11cd73955071",
+      "asset": {
+        "width": 1448,
+        "height": 1086,
+        "bytes": 319304,
+        "sha256": "b6be1679746e502d77ce2c8b33d1911d6e34439d44bf22c9de5564a3adfafec7"
+      },
+      "state": "local-candidate-unreviewed",
+      "repositoryStatus": "pending",
+      "original": {
+        "width": 1448,
+        "height": 1086,
+        "format": "PNG",
+        "sha256": "30504dfebc60b902ba1283db55e77657d42e6b0f354369d1be8a7e9d38e4703e"
+      },
+      "webpQuality": 95
+    },
+    {
+      "id": "deep-tool-nurse-1",
+      "generationId": "23278f71-760c-4d35-932e-26a47be53228",
+      "asset": {
+        "width": 1448,
+        "height": 1086,
+        "bytes": 217774,
+        "sha256": "09d67cec14a1c2f6b31fbddad04f305f9644f3c77233125f1d7bbcd9cd644563"
+      },
+      "state": "local-candidate-unreviewed",
+      "repositoryStatus": "pending",
+      "original": {
+        "width": 1448,
+        "height": 1086,
+        "format": "PNG",
+        "sha256": "4bc6da451b41b9c17ceb0953f620b85e3a369f5e4809b8680ec3ea4be7527cf9"
+      },
+      "webpQuality": 95
+    },
+    {
+      "id": "deep-tool-nurse-3",
+      "generationId": "8f91df14-dbec-4b63-a91e-892d2601ba96",
+      "asset": {
+        "width": 1448,
+        "height": 1086,
+        "bytes": 349116,
+        "sha256": "c365d21997dd4acb1ab0df6327da580679ed2b1e8504221e2365cc4bf5b45ac2"
+      },
+      "state": "local-candidate-unreviewed",
+      "repositoryStatus": "pending",
+      "original": {
+        "width": 1448,
+        "height": 1086,
+        "format": "PNG",
+        "sha256": "c71757a54752c49ebf10ab0f886cd7f7845e1ccc0e84f86817ddbb2ff998e29e"
+      },
+      "webpQuality": 95
+    },
+    {
+      "id": "deep-scene-nurse-3",
+      "generationId": "f3a2df82-25a6-455e-a50b-d92788b4f9a3",
+      "asset": {
+        "width": 1448,
+        "height": 1086,
+        "bytes": 431350,
+        "sha256": "44b7300ed7a1d90c4fae8d7ec853ffaa7a67cffa84fd37116b4abeb29653522d"
+      },
+      "state": "local-candidate-unreviewed",
+      "repositoryStatus": "pending",
+      "original": {
+        "width": 1448,
+        "height": 1086,
+        "format": "PNG",
+        "sha256": "5cfa27e9e3869be69cce538e3b481639525970cfda5d81255b7d9023e606ee3f"
+      },
+      "webpQuality": 95
+    },
+    {
+      "id": "deep-tool-mechanic-2",
+      "generationId": "bbecfacd-1780-47e3-a568-a475396e3150",
+      "asset": {
+        "width": 1448,
+        "height": 1086,
+        "bytes": 335732,
+        "sha256": "33aa3e9fd65db79981ad1cae715a0d90251083e0d5b37c752ec9d80883c09bd9"
+      },
+      "state": "local-candidate-unreviewed",
+      "repositoryStatus": "pending",
+      "original": {
+        "width": 1448,
+        "height": 1086,
+        "format": "PNG",
+        "sha256": "7fe5ae79a02ba44932e79ffe29736cfc07301d693fe0d93e0c94f6aaf37d1df1"
+      },
+      "webpQuality": 95
+    },
+    {
+      "id": "deep-tool-mechanic-1",
+      "generationId": "67382c29-113f-4078-9f4d-46a8688787e5",
+      "asset": {
+        "width": 1448,
+        "height": 1086,
+        "bytes": 430598,
+        "sha256": "52d114dc962866308d02ddfc3d15525f6a5dacfc45e01e864d7d1d5e2062894b"
+      },
+      "state": "local-candidate-unreviewed",
+      "repositoryStatus": "pending",
+      "original": {
+        "width": 1448,
+        "height": 1086,
+        "format": "PNG",
+        "sha256": "de5cfa3a404d1e57ecda6df2caa85ef316f33dd67ed9d93d8172403ca4d42d21"
+      },
+      "webpQuality": 95
+    },
+    {
+      "id": "deep-scene-mechanic-1",
+      "generationId": "7b0b8639-61ad-464e-9774-92c01bae180f",
+      "asset": {
+        "width": 1448,
+        "height": 1086,
+        "bytes": 313742,
+        "sha256": "4fa1e81abbd00c746dd5a75f757f03f6c6b52c10579ff0c1768523dc1a179cf5"
+      },
+      "state": "local-candidate-unreviewed",
+      "repositoryStatus": "pending",
+      "original": {
+        "width": 1448,
+        "height": 1086,
+        "format": "PNG",
+        "sha256": "e3ef16fa57abbd871f1f43f48f020e40f2bd15b48e4e2f59956e8189d136f581"
+      },
+      "webpQuality": 95
+    },
+    {
+      "id": "deep-scene-mechanic-2",
+      "generationId": "24d175ce-710a-48d6-89c4-30580f89bd19",
+      "asset": {
+        "width": 1448,
+        "height": 1086,
+        "bytes": 409868,
+        "sha256": "9a4b9d02295acdd38bd2755b21980e2bfaec7c143d06e79ed5b92159de92bcb8"
+      },
+      "state": "local-candidate-unreviewed",
+      "repositoryStatus": "pending",
+      "original": {
+        "width": 1448,
+        "height": 1086,
+        "format": "PNG",
+        "sha256": "6271d02fa4c899c12cf462dc6228e6dafb12c3652c148c105fa6956cd5781a20"
+      },
+      "webpQuality": 95
+    },
+    {
+      "id": "deep-tool-mechanic-3",
+      "generationId": "aea0a159-c366-4bbf-8642-6c635220f5df",
+      "asset": {
+        "width": 1448,
+        "height": 1086,
+        "bytes": 355542,
+        "sha256": "795a15512382101ec351af3c78b8f0393aeb7e410cee376338abd502e1697f66"
+      },
+      "state": "local-candidate-unreviewed",
+      "repositoryStatus": "pending",
+      "original": {
+        "width": 1448,
+        "height": 1086,
+        "format": "PNG",
+        "sha256": "4e54799519f0583990155e3f43fb03072cb420b3e52e545f7b427357c6d7e790"
+      },
+      "webpQuality": 95
+    },
+    {
+      "id": "deep-place-hairdresser",
+      "generationId": "17d131a7-995f-42ac-a82a-de6f89d1aa4d",
+      "asset": {
+        "width": 1536,
+        "height": 1024,
+        "bytes": 527172,
+        "sha256": "4e4ed607c86b3b87db33ca44150b4b9968c473669af7980a41dc5c7a4b7d8d28"
+      },
+      "state": "local-candidate-unreviewed",
+      "repositoryStatus": "pending",
+      "original": {
+        "width": 1536,
+        "height": 1024,
+        "format": "PNG",
+        "sha256": "27aeaeceeb5f07837698f7d35a3e08d011e54f13febb303ba01437cd6fdd3fe3"
+      },
+      "webpQuality": 95
+    },
+    {
+      "id": "deep-scene-hairdresser-1",
+      "generationId": "97e391a5-baa8-4282-847f-200522f986f4",
+      "asset": {
+        "width": 1448,
+        "height": 1086,
+        "bytes": 429762,
+        "sha256": "89537a49edcdfd774adfb61a2f044e6e8ab841109a4d2bfe0b39bd3d238fcb35"
+      },
+      "state": "local-candidate-unreviewed",
+      "repositoryStatus": "pending",
+      "original": {
+        "width": 1448,
+        "height": 1086,
+        "format": "PNG",
+        "sha256": "e872ca824198e9c32ad278eb7f0db03d091c8ea5db01782abfa4123cd8d150b3"
+      },
+      "webpQuality": 95
+    },
+    {
+      "id": "deep-scene-hairdresser-2",
+      "generationId": "2389a617-0437-4cd1-b2f2-5730bae51c76",
+      "asset": {
+        "width": 1448,
+        "height": 1086,
+        "bytes": 343646,
+        "sha256": "a6b6c2605ef9f50f4ce455e2826d52ff782b9b5390f2bcbfecab33e47db7c0cc"
+      },
+      "state": "local-candidate-unreviewed",
+      "repositoryStatus": "pending",
+      "original": {
+        "width": 1448,
+        "height": 1086,
+        "format": "PNG",
+        "sha256": "d4ca2c072b212c756e3b5224024b63492d0788744c6f7bea0e5491cc435a6355"
+      },
+      "webpQuality": 95
+    },
+    {
+      "id": "deep-scene-hairdresser-3",
+      "generationId": "23342067-2b09-4ce0-bfa9-2fcc4603b170",
+      "asset": {
+        "width": 1448,
+        "height": 1086,
+        "bytes": 389678,
+        "sha256": "7d692b276e5aefd46371cf7b242bf39dad851e91079f989549a9f9c668bf58ef"
+      },
+      "state": "local-candidate-unreviewed",
+      "repositoryStatus": "pending",
+      "original": {
+        "width": 1448,
+        "height": 1086,
+        "format": "PNG",
+        "sha256": "44d7e12938992d7bb1d55409310e0fc803face906c0fa48dd6f5fbd2eb077c50"
+      },
+      "webpQuality": 95
+    },
+    {
+      "id": "deep-scene-hairdresser-4",
+      "generationId": "08999c9c-9c99-4e95-bf24-bdd8f8bab690",
+      "asset": {
+        "width": 1448,
+        "height": 1086,
+        "bytes": 395566,
+        "sha256": "793c993e574198b837497381edbe60889a68aca56c8532f5d83afe4e6b68c7e4"
+      },
+      "state": "local-candidate-unreviewed",
+      "repositoryStatus": "pending",
+      "original": {
+        "width": 1448,
+        "height": 1086,
+        "format": "PNG",
+        "sha256": "c8f78fd445feb3af028143739f97cf905709a7adf70b434e9cf193895918cebc"
+      },
+      "webpQuality": 95
+    },
+    {
+      "id": "deep-tool-hairdresser-1",
+      "generationId": "29689415-5b52-493d-b663-284984427717",
+      "asset": {
+        "width": 1448,
+        "height": 1086,
+        "bytes": 377758,
+        "sha256": "e62581c4eabe68cc3ae89db7bf67e91de5dc8a2f2864c8335cc846b237985d6a"
+      },
+      "state": "local-candidate-unreviewed",
+      "repositoryStatus": "pending",
+      "original": {
+        "width": 1448,
+        "height": 1086,
+        "format": "PNG",
+        "sha256": "b9696a440b182e4cd7e816b2058034efbe45b0a44feb841ee2cadc6870a0fe28"
+      },
+      "webpQuality": 95
+    },
+    {
+      "id": "deep-tool-hairdresser-2",
+      "generationId": "9e65d02c-db3d-4e23-941b-b676ffa3347b",
+      "asset": {
+        "width": 1448,
+        "height": 1086,
+        "bytes": 387170,
+        "sha256": "5019a69b2337f40591e4d6d58fc2bb03bce0b83c3872d23c453af98c829af66d"
+      },
+      "state": "local-candidate-unreviewed",
+      "repositoryStatus": "pending",
+      "original": {
+        "width": 1448,
+        "height": 1086,
+        "format": "PNG",
+        "sha256": "9a677c9667ee5dcb66e51ba52de13c47b72558519a4a438dd682a5937ca60fb0"
+      },
+      "webpQuality": 95
+    },
+    {
+      "id": "deep-tool-hairdresser-3",
+      "generationId": "af6065fe-1913-4cf6-ac2b-107b4eedfed2",
+      "asset": {
+        "width": 1448,
+        "height": 1086,
+        "bytes": 420404,
+        "sha256": "5e0b81241ac37d41231c891d7c03ab1a874abdd62d4810aced5abbd40e240ad6"
+      },
+      "state": "local-candidate-unreviewed",
+      "repositoryStatus": "pending",
+      "original": {
+        "width": 1448,
+        "height": 1086,
+        "format": "PNG",
+        "sha256": "fd1093081bdf22ebe51c64071c62e17482d5921ea360befeeefd4737b2062923"
+      },
+      "webpQuality": 95
+    },
+    {
+      "id": "deep-scene-baker-4",
+      "generationId": "e7e46c2f-aa98-49f3-b5ac-0a1229147e13",
+      "asset": {
+        "width": 1448,
+        "height": 1086,
+        "bytes": 411600,
+        "sha256": "ff0995b26b269539bba3155d2fbe509335a4fb285dc1cd5a93606dccaab7016c"
+      },
+      "state": "local-candidate-unreviewed",
+      "repositoryStatus": "pending",
+      "original": {
+        "width": 1448,
+        "height": 1086,
+        "format": "PNG",
+        "sha256": "b1b259731a8e27ff01184bf2113954a733bc1fe20b8dd2fbe7329da7a85e182a"
+      },
+      "webpQuality": 95
+    },
+    {
+      "id": "deep-tool-baker-3",
+      "generationId": "40e2cda2-d148-4f0f-853c-7dc1a5bebee6",
+      "asset": {
+        "width": 1448,
+        "height": 1086,
+        "bytes": 333898,
+        "sha256": "b41fee7a7d7122746308979826ece9d226d3f003773340c58c3d18c2b7e7531b"
+      },
+      "state": "local-candidate-unreviewed",
+      "repositoryStatus": "pending",
+      "original": {
+        "width": 1448,
+        "height": 1086,
+        "format": "PNG",
+        "sha256": "7cb27842458837f34f816803a01806810afe46a7505706934f4ea454d0ceeb2e"
+      },
+      "webpQuality": 95
+    },
+    {
+      "id": "deep-place-mechanic",
+      "generationId": "d5954486-54c7-4e44-bfb2-a3bdf769a9db",
+      "asset": {
+        "width": 1536,
+        "height": 1024,
+        "bytes": 534182,
+        "sha256": "e3c369c1c16e0fcb7441efe98ac1b4295e1f9d7dc56745efca303af7f87b2831"
+      },
+      "state": "local-candidate-unreviewed",
+      "repositoryStatus": "pending",
+      "original": {
+        "width": 1536,
+        "height": 1024,
+        "format": "PNG",
+        "sha256": "4bbb9464a38e364574ac6befce0476e23ae642ff8cecf36e07765fc96bb8fe8b"
+      },
+      "webpQuality": 93
+    },
+    {
+      "id": "deep-scene-mechanic-3",
+      "generationId": "64e90205-4aa5-470f-9658-f05108f64763",
+      "asset": {
+        "width": 1448,
+        "height": 1086,
+        "bytes": 416930,
+        "sha256": "c8950effd66b5b7d081eeaf6fbe2c0ac6d54a3281b18e730c8eacb3b646bd702"
+      },
+      "state": "local-candidate-unreviewed",
+      "repositoryStatus": "pending",
+      "original": {
+        "width": 1448,
+        "height": 1086,
+        "format": "PNG",
+        "sha256": "0d9f82b2e8877c09e653608eceb586e0b992a6e53def1127695155d9444b3e5a"
+      },
+      "webpQuality": 95
+    },
+    {
+      "id": "deep-scene-mechanic-4",
+      "generationId": "db3ec96b-256d-4a53-8994-819d6ddaadf9",
+      "asset": {
+        "width": 1448,
+        "height": 1086,
+        "bytes": 405708,
+        "sha256": "077fa670223a48a38a5256d27d29cffa9988b3c78c8a90f29ec6d641208aee40"
+      },
+      "state": "local-candidate-unreviewed",
+      "repositoryStatus": "pending",
+      "original": {
+        "width": 1448,
+        "height": 1086,
+        "format": "PNG",
+        "sha256": "c48d3b4b08fdeb10c4fd1dfae23949b0a6753f18336116733e19037ce1649e47"
+      },
+      "webpQuality": 95
+    },
+    {
+      "id": "deep-place-teacher",
+      "generationId": "9b229f68-0c9b-4e06-b2ed-44981cc28f02",
+      "asset": {
+        "width": 1536,
+        "height": 1024,
+        "bytes": 405278,
+        "sha256": "570e47a710a35754676a733774d292520105c8dc16601a02f7f39c32e4ad4d8a"
+      },
+      "state": "local-candidate-unreviewed",
+      "repositoryStatus": "pending",
+      "original": {
+        "width": 1536,
+        "height": 1024,
+        "format": "PNG",
+        "sha256": "986b02f34fc0e038ff99acfdfa1715cfcd4f7f44a3c928b2a99b3834a72a95be"
+      },
+      "webpQuality": 95
+    },
+    {
+      "id": "deep-scene-teacher-1",
+      "generationId": "902d7559-d291-4aa6-88e6-5251309ccc88",
+      "asset": {
+        "width": 1448,
+        "height": 1086,
+        "bytes": 375778,
+        "sha256": "6527d9683348655ccb96918bf57a1b3528b5e097b6f3117117cfb30ceaf34841"
+      },
+      "state": "local-candidate-unreviewed",
+      "repositoryStatus": "pending",
+      "original": {
+        "width": 1448,
+        "height": 1086,
+        "format": "PNG",
+        "sha256": "cad743bf2801c14aefaeaef52ecc4d94a7a13895dff304538a9a97e5bc455e18"
+      },
+      "webpQuality": 95
+    },
+    {
+      "id": "deep-scene-teacher-2",
+      "generationId": "ea68a97a-d245-4150-8ff3-d455eb67ba68",
+      "asset": {
+        "width": 1448,
+        "height": 1086,
+        "bytes": 385462,
+        "sha256": "e560f18e0063d9348c7dd891b86056ffe42de60be18e12de04e4b814a0eb19ee"
+      },
+      "state": "local-candidate-unreviewed",
+      "repositoryStatus": "pending",
+      "original": {
+        "width": 1448,
+        "height": 1086,
+        "format": "PNG",
+        "sha256": "059d7f587fce782c52c6b954998e22406bd4b358598c06741a9656ac0765c78f"
+      },
+      "webpQuality": 95
+    },
+    {
+      "id": "deep-scene-teacher-3",
+      "generationId": "7da4524d-2029-41c8-af15-af473fd4aa5e",
+      "asset": {
+        "width": 1448,
+        "height": 1086,
+        "bytes": 345418,
+        "sha256": "bb18d1ec9c93853ed715511827a76a2a84400ff5a1c43bbdb600a622071b8e45"
+      },
+      "state": "local-candidate-unreviewed",
+      "repositoryStatus": "pending",
+      "original": {
+        "width": 1448,
+        "height": 1086,
+        "format": "PNG",
+        "sha256": "0aa9cc78cdce909c67b5684c37d887294b552574b23f80b38bc056a63dd4ebc9"
+      },
+      "webpQuality": 95
+    },
+    {
+      "id": "deep-scene-teacher-4",
+      "generationId": "9415cb94-2bad-4097-b900-abfd71f34ecd",
+      "asset": {
+        "width": 1448,
+        "height": 1086,
+        "bytes": 316918,
+        "sha256": "c1389750752f899118a5c13d61d4e761b518ede9888f0107711ce9a0fea937ff"
+      },
+      "state": "local-candidate-unreviewed",
+      "repositoryStatus": "pending",
+      "original": {
+        "width": 1448,
+        "height": 1086,
+        "format": "PNG",
+        "sha256": "a0c93b6077828051e0a68cedfd42e023a82e4b5dde43211a0c129d7476421478"
+      },
+      "webpQuality": 95
+    },
+    {
+      "id": "deep-tool-teacher-1",
+      "generationId": "007a7288-c7db-4447-962b-6c64132c7278",
+      "asset": {
+        "width": 1448,
+        "height": 1086,
+        "bytes": 400696,
+        "sha256": "af6659fbd54ef08a5b3e41a64eb6284bb50111c6093ba0b352db4223d207a582"
+      },
+      "state": "local-candidate-unreviewed",
+      "repositoryStatus": "pending",
+      "original": {
+        "width": 1448,
+        "height": 1086,
+        "format": "PNG",
+        "sha256": "bf37fe06a11edf81e7e10e52a3f46823ee73fb848c966825902f89e63145914b"
+      },
+      "webpQuality": 95
+    },
+    {
+      "id": "deep-tool-teacher-2",
+      "generationId": "9fba578b-977a-4a1d-a109-a66c9df1e7aa",
+      "asset": {
+        "width": 1448,
+        "height": 1086,
+        "bytes": 369772,
+        "sha256": "8145d86ad503fe6690bd27a2f6b54315b52f3cd3a49d83d8957c34bd892c5277"
+      },
+      "state": "local-candidate-unreviewed",
+      "repositoryStatus": "pending",
+      "original": {
+        "width": 1448,
+        "height": 1086,
+        "format": "PNG",
+        "sha256": "c41ede4bb139bedb5b21b1da8c205fb6d2fd27a8786b6369bcaa22df5207bf88"
+      },
+      "webpQuality": 95
+    },
+    {
+      "id": "deep-tool-teacher-3",
+      "generationId": "ec863a10-cb22-4fff-a8ba-786b88fc1990",
+      "asset": {
+        "width": 1448,
+        "height": 1086,
+        "bytes": 376386,
+        "sha256": "23d08ccf9befbd4a45a18015a11529bf5710e9b51f496b86206491f95b7a837b"
+      },
+      "state": "local-candidate-unreviewed",
+      "repositoryStatus": "pending",
+      "original": {
+        "width": 1448,
+        "height": 1086,
+        "format": "PNG",
+        "sha256": "623df5ed8fdd9d257807282d77b46fdf905ae0b813c4efb96c029e0def48010c"
+      },
+      "webpQuality": 95
+    }
+  ],
+  "remaining": [],
+  "priorityCoverage": [
+    {
+      "job": "baker",
+      "slots": 8,
+      "candidates": 8
+    },
+    {
+      "job": "nurse",
+      "slots": 8,
+      "candidates": 8
+    },
+    {
+      "job": "mechanic",
+      "slots": 8,
+      "candidates": 8
+    },
+    {
+      "job": "hairdresser",
+      "slots": 8,
+      "candidates": 8
+    },
+    {
+      "job": "teacher",
+      "slots": 8,
+      "candidates": 8
+    }
+  ]
+}

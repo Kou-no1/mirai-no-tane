@@ -1,0 +1,17 @@
+import {editorialSummary,editorialRows,PILOT_TASKS} from "./editorial-status.mjs";
+export function createEditorialUI({main,esc,page,getJobs}){
+ const link=(r,l,cls="career-secondary")=>'<a class="'+cls+'" href="#'+r+'">'+esc(l)+'</a>';
+ const back=(r,l)=>link(r,"← "+l,"future-back");
+ const source=(s,deep)=>'<li><a href="'+esc(s.url)+'" target="_blank" rel="noopener noreferrer">'+esc(s.title)+' ↗</a><p>確認日：'+esc(s.checkedAt)+'</p><p>確認範囲：'+esc(deep?s.scope:s.fields.join("・"))+'</p>'+(deep?"":'<p>'+esc(s.note)+'</p>')+'</li>';
+ function show(){
+  const jobs=getJobs(),s=editorialSummary(jobs),rows=editorialRows(jobs);
+  const items=[["基本図鑑の一部照合",s.partial+" / "+s.total+"件"],["基本図鑑の未照合草案",s.draft+"件"],["詳しい職場図鑑の一部照合",s.deepPartial+" / "+s.deepTotal+"件"],["承認済み職業イラスト",s.jobImages+"点"],["職場専用イラスト",s.deepImages+" / "+s.deepSlots+"点"],["承認済み紹介動画",s.videos+"本"]];
+  const section=(list,deep)=>list.map(r=>'<article class="card editorial-source-card"><h3>'+esc(r.name)+'</h3><ul>'+r.sources.map(s=>source(s,deep)).join("")+'</ul>'+link((deep?"job-deep/":"job/")+r.id,"該当する図鑑へ →")+'</article>').join("")||"<p>個別の資料照合記録はまだありません。</p>";
+  main.innerHTML=back("settings","設定・記録の管理")+page("教材の確認状況","先生・保護者の方へ。資料照合の範囲と未確認事項をお知らせします。")+'<p class="project-note">独自の学習教材です。掲載数は公的な職業分類の数ではありません。一部照合は全項目の校閲、資格要件の確認、専門家監修を意味しません。画像や動画の承認と、文章の資料照合は別です。</p><div class="editorial-metrics">'+items.map(([l,n])=>'<div><small>'+esc(l)+'</small><strong>'+esc(n)+'</strong></div>').join("")+'</div><section class="card"><h2>学習教材としての利用</h2><p>架空の体験・AIの回答例・職場会話例は実際の取材、専門的手順、診断や適性判定ではありません。進路や制度の判断は最新の公式資料で確認してください。</p>'+link("use-guide","学校・家庭での使い方 →")+link("quality-pilot","実践検証用の白紙シート →","guide-primary")+'</section><details class="card"><summary>基本図鑑の個別照合（'+rows.basic.length+'件）</summary><div class="editorial-source-list">'+section(rows.basic,false)+'</div></details><details class="card"><summary>詳しい職場図鑑の個別照合（'+rows.deep.length+'件）</summary><div class="editorial-source-list">'+section(rows.deep,true)+'</div></details><section class="card"><h2>今後の確認</h2><p>全項目の資料照合、画像・動画の制作と目視確認、実際の授業・家庭利用、端末ごとの操作確認が必要です。このページは正式公開の合格証明ではありません。</p><a href="https://shigoto.mhlw.go.jp/User/" target="_blank" rel="noopener noreferrer">厚生労働省 job tag（調べ学習の入口） ↗</a></section>';
+ }
+ function pilot(){
+  main.innerHTML='<div class="row no-print">'+back("quality","教材の確認状況")+'<button type="button" id="pilot-print" class="guide-primary">印刷・PDF保存</button></div><article class="project-paper pilot-paper"><div class="eyebrow">MIRAI / PILOT CHECK</div><h1>みらいのたね 実践検証シート</h1><p>未記入の評価用教材。実践済み・効果実証済みではありません。本人や学校の許可の範囲内で実施し、氏名・学校名・顔写真・個人の記録原本などは集めないでください。</p><section><h2>共通の確認</h2><p>端末・ブラウザー種別：＿＿＿＿＿＿　実施日：＿＿＿＿＿＿</p><p>□ 初見3秒で目的が伝わった　□ 10秒以内に入口を選べた　□ 戻り・再開が分かった</p><p>□ 読みやすい　□ タップしやすい　□ 白黒表示　□ 保存・印刷　□ オフライン時の案内</p><p>失敗時は何をしていたか記録し、結果を推定で埋めない。</p></section>'+PILOT_TASKS.map(t=>'<section class="pilot-task"><h2>'+esc(t.title)+'</h2><p>'+esc(t.minutes)+'。'+esc(t.task)+'</p><p>見る成果：'+esc(t.evidence)+'</p><div class="no-print">'+link(t.start,"学習画面へ →")+'</div><p>実測時間：＿＿＿＿　追加の説明回数：＿＿＿＿　完了：□ はい □ いいえ □ 未実施</p><p>成果・正確さ・使いやすさ／つまずき：</p><div class="project-lines"></div><p>同じ課題を無料代替・汎用AIで行ったときの時間、追加説明、成果の違い（未実施は未記入）：</p><div class="project-lines"></div></section>').join("")+'<section><h2>次に改善する点</h2><div class="project-lines"></div><p>この用紙は学校指定の評価様式やキャリア・パスポートを置き換えません。学力・適性の順位付けには使用しません。</p></section></article>';
+  main.querySelector("#pilot-print").addEventListener("click",()=>window.print());
+ }
+ return {show,pilot};
+}

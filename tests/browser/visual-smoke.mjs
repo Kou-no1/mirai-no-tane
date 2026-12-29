@@ -13,3 +13,6 @@ try{
  await p.setViewportSize({width:360,height:800});await p.goto(origin+"/#home");await p.locator(".hero").waitFor();assert.ok(await p.evaluate(()=>document.documentElement.scrollWidth<=document.documentElement.clientWidth+2));assert.deepEqual(errors,[]);
  console.log("Raster visual smoke passed: six routes, no SVG art, visible registered images and responsive home");
 }finally{if(browser)await browser.close();server.kill();}
+
+// The CI visual suite also covers the standalone offline review page.
+await import("./image-review-smoke.mjs");

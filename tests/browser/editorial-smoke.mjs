@@ -1,0 +1,8 @@
+import assert from "node:assert/strict";import {spawn} from "node:child_process";import {chromium} from "playwright";
+const origin="http://127.0.0.1:8802",server=spawn("python3",["-m","http.server","8802","--bind","127.0.0.1"],{stdio:"ignore"});let browser;
+try{for(let i=0;i<60;i++){try{if((await fetch(origin)).ok)break;}catch{}await new Promise(r=>setTimeout(r,200));}
+browser=await chromium.launch();const p=await browser.newPage({viewport:{width:375,height:812}}),errors=[];p.on("pageerror",e=>errors.push(e.message));
+await p.goto(origin+"/#settings");await p.locator('a[href="#quality"]').click();await p.locator(".editorial-metrics").waitFor();assert.match(await p.locator(".editorial-metrics").innerText(),/7 \/ 1000件/);assert.match(await p.locator(".editorial-metrics").innerText(),/5 \/ 16件/);assert.equal(await p.locator(".editorial-source-card").count(),12);
+await p.locator('details summary').first().click();assert.ok(await p.locator('a[href="#job/baker"]').isVisible());for(const width of [320,375,768,1440]){await p.setViewportSize({width,height:812});assert.ok(await p.evaluate(()=>document.documentElement.scrollWidth<=document.documentElement.clientWidth+2));}
+await p.locator('a[href="#quality-pilot"]').click();await p.locator(".pilot-paper").waitFor();assert.equal(await p.locator(".pilot-task").count(),3);assert.match(await p.locator(".pilot-paper").innerText(),/未記入の評価用教材/);assert.equal((await p.pdf({format:"A4",preferCSSPageSize:true})).subarray(0,4).toString(),"%PDF");assert.deepEqual(errors,[]);console.log("Editorial: source scope, media counts, pilot sheet, mobile and PDF.");
+}finally{if(browser)await browser.close();server.kill();}
